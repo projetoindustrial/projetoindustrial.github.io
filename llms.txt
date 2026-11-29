@@ -21,6 +21,13 @@
 
 - [Qual ferramenta usar](https://projetoindustrial.github.io/qual-ferramenta.html): os 15 blocos agrupados pelo que você quer fazer.
 
+## Famílias (como os sites se complementam)
+- Simulação e cálculo: [Caderno](https://projetoindustrial.github.io/caderno/llms.txt), [Editor de fluxograma](https://projetoindustrial.github.io/editor-fluxograma/llms.txt), [Planta Virtual](https://projetoindustrial.github.io/planta-virtual-site/llms.txt). O Caderno calcula o equipamento ou a tubulação, o Editor monta o fluxograma e a Planta Virtual apresenta a simulação da planta.
+- Equipamentos e manutenção: [Manutenção preditiva](https://projetoindustrial.github.io/manutencao/llms.txt), [Playbooks de Ativo](https://projetoindustrial.github.io/playbooks-de-ativo/llms.txt), [Simulador de Rolamentos](https://projetoindustrial.github.io/bancada-rolamentos/llms.txt), [ID Polímero](https://projetoindustrial.github.io/id-polimero/llms.txt). Dos dados de manutenção ao diagnóstico por equipamento e aos simuladores didáticos.
+- Dados e normas: [Fontes de dados industriais](https://projetoindustrial.github.io/fontes-industriais/llms.txt), [Bancada Industrial](https://projetoindustrial.github.io/umi/llms.txt). As bases abertas que alimentam as demais ferramentas, com licença resumida.
+- Educação e carreira: [IndústriaEDU](https://projetoindustrial.github.io/industriaedu/llms.txt), [Catálogo de cursos gratuitos](https://projetoindustrial.github.io/catalogo-cursos-gratuitos/llms.txt), [Portal Rede Federal](https://projetoindustrial.github.io/portal-rede-federal/llms.txt). Da trilha de carreira ao curso gratuito e à Rede Federal.
+- Vagas e eventos: [Painel de Vagas](https://projetoindustrial.github.io/vagas/llms.txt), [Eventos Industriais](https://projetoindustrial.github.io/eventos-industriais/llms.txt). Onde candidatar-se e onde aprender ao vivo.
+
 ## Catálogo comum (dados)
 - [catalog.json](https://projetoindustrial.github.io/catalog.json): 15 blocos e 13 datasets, com contagens, status e data de verificação (null = desconhecido)
 - [items.jsonl](https://projetoindustrial.github.io/items.jsonl): itens com licença e nível de verificação (Manutenção, Fontes, Bancada, Recursos O&G, Playbooks)

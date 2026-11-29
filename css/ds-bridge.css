@@ -117,4 +117,5 @@
 .intencao ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
 .intencao a { display: flex; align-items: center; min-height: 44px; color: var(--color-text-link); text-decoration: none; font-weight: 600; }
 .intencao a:hover { color: var(--color-text-link-hover); text-decoration: underline; }
+.intencoes-nota { margin: 12px 0 0; font-size: .9rem; color: var(--text-secondary); }
 @media (max-width: 768px) { .intencoes-grid { grid-template-columns: 1fr; } .intencoes { padding: 24px 16px 8px; } }

@@ -19,6 +19,8 @@
 - [Playbooks de ativo](https://projetoindustrial.github.io/playbooks-de-ativo/llms.txt): guia de consulta por equipamento: falhas típicas, diagnóstico, dados abertos e lacunas
 - [Eventos industriais](https://projetoindustrial.github.io/eventos-industriais/llms.txt): fontes de palestras, webinars e eventos de formação técnica (a agenda com datas ainda está em formação)
 
+- [Qual ferramenta usar](https://projetoindustrial.github.io/qual-ferramenta.html): os 15 blocos agrupados pelo que você quer fazer.
+
 ## Catálogo comum (dados)
 - [catalog.json](https://projetoindustrial.github.io/catalog.json): 15 blocos e 13 datasets, com contagens, status e data de verificação (null = desconhecido)
 - [items.jsonl](https://projetoindustrial.github.io/items.jsonl): itens com licença e nível de verificação (Manutenção, Fontes, Bancada, Recursos O&G, Playbooks)

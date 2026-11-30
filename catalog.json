@@ -405,9 +405,9 @@
    ]
   },
   {
-   "id": "sinpac",
+   "id": "sinpac-site",
    "name": "SINPAC",
-   "url": "https://projetoindustrial.github.io/sinpac/",
+   "url": "https://projetoindustrial.github.io/sinpac-site/",
    "fallback_url": null,
    "items_url": null,
    "purpose": "Índice de metadados e resumos de TCCs de graduação (via OAI-PMH), com cobertura e lacunas declaradas. Em desenvolvimento.",

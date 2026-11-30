@@ -110,6 +110,7 @@ blocks=[
  blk('bancada-rolamentos','Simulador de Rolamentos','bancada-rolamentos/','Simulador didático de rolamentos: som, vibração e diagnóstico assistido (dados sintéticos).',{"total":None},status_='experimental',pwa=True),
  blk('playbooks-de-ativo','Playbooks de Ativo','playbooks-de-ativo/','Guia por equipamento: falhas típicas, diagnóstico, dados abertos e lacunas.',{"total":seq['playbooks-de-ativo'],"by_unit":{"playbooks":seq['playbooks-de-ativo'],**{k.replace(' ','_'):v for k,v in cov.items()}}},lv='2026-11-22',status_='experimental',items_url=None),
  blk('eventos-industriais','Eventos Industriais','eventos-industriais/','Agenda e fontes de palestras, webinars e treinamentos para a indústria brasileira.',{"total":0,"by_unit":{"eventos":0,"fontes":106}},status_='experimental'),
+ blk('sinpac','SINPAC','sinpac/','Índice de metadados e resumos de TCCs de graduação (via OAI-PMH), com cobertura e lacunas declaradas. Em desenvolvimento.',{"total":None},status_='experimental'),
 ]
 for b in blocks:
     if b['counts'].get('total') is None: b['counts'].pop('total'); b['counts']['total']=None

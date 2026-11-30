@@ -403,6 +403,25 @@
    "layers": [
     "curated"
    ]
+  },
+  {
+   "id": "sinpac",
+   "name": "SINPAC",
+   "url": "https://projetoindustrial.github.io/sinpac/",
+   "fallback_url": null,
+   "items_url": null,
+   "purpose": "Índice de metadados e resumos de TCCs de graduação (via OAI-PMH), com cobertura e lacunas declaradas. Em desenvolvimento.",
+   "status": "experimental",
+   "pwa": false,
+   "last_verified": null,
+   "valid_until": null,
+   "counts": {
+    "total": null
+   },
+   "datasets": [],
+   "layers": [
+    "curated"
+   ]
   }
  ],
  "datasets": [

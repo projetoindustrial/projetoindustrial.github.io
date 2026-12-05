@@ -370,3 +370,9 @@ a.tema-chip {
 .more-box .btn {
   min-height: 44px;
 }
+
+/* Links dentro de texto corrido: sublinhados, para não depender só da cor (WCAG 1.4.1) */
+.carreiras-nota a,
+.page-breadcrumb a {
+  text-decoration: underline;
+}

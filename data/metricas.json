@@ -1,0 +1,109 @@
+{
+  "schema_version": "1.1",
+  "gerado_em": "2026-11-29",
+  "metricas": [
+    {
+      "id": "cursos_ofertas_atuais",
+      "valor": 4808,
+      "unidade": "cursos",
+      "escopo": "ofertas atuais no catálogo publicado (base catalogo_blocos v12)",
+      "data": "2026-09-21",
+      "fonte": "projetoindustrial/catalogo-cursos-gratuitos README.md",
+      "exibir_em": [
+        "home",
+        "qual-ferramenta"
+      ]
+    },
+    {
+      "id": "cursos_censo_pnp_2023",
+      "valor": 8587,
+      "unidade": "cursos",
+      "escopo": "censo de oferta PNP 2023 (histórico, Rede Federal), incluído no catálogo publicado",
+      "data": "2023-12-31",
+      "fonte": "projetoindustrial/catalogo-cursos-gratuitos README.md; portal-rede-federal/index.html",
+      "exibir_em": [
+        "home",
+        "qual-ferramenta"
+      ]
+    },
+    {
+      "id": "cursos_registros_publicados",
+      "valor": 13395,
+      "unidade": "registros",
+      "escopo": "total publicado = ofertas atuais + censo PNP 2023",
+      "data": "2026-09-21",
+      "fonte": "projetoindustrial/catalogo-cursos-gratuitos README.md; conferido por ecossistema-governanca pacote-v5.5 scripts/conferencias.py",
+      "soma_de": [
+        "cursos_ofertas_atuais",
+        "cursos_censo_pnp_2023"
+      ],
+      "exibir_em": [
+        "home",
+        "qual-ferramenta"
+      ]
+    },
+    {
+      "id": "cursos_d1_v19c",
+      "valor": 16504,
+      "unidade": "registros",
+      "escopo": "tabela cat_cursos do D1 fato-portal-db-v2 (vitrine v19c, usada pelo IndústriaEDU e pelo painel de vagas); inclui o mesmo censo de 8.587",
+      "data": "2026-09-30",
+      "fonte": "painel-vagas-scripts integracao/INTEGRACAO_PORTAL.md; industriaedu portal/views/ViewCatalogoCursos.jsx",
+      "composicao": {
+        "ok": 5096,
+        "ok_fonte_direta": 2364,
+        "publico_federal_sem_campo_direto": 8587,
+        "gratuidade_nao_informada": 457
+      },
+      "motivo_nao_exibir": "versão diferente da publicada; 3.109 registros a mais nas ofertas atuais, ainda não reconciliados na origem; aparece só como aviso em qual-ferramenta",
+      "exibir_em": [
+        "qual-ferramenta"
+      ]
+    },
+    {
+      "id": "caderno_modulos",
+      "valor": 61,
+      "unidade": "módulos",
+      "escopo": "módulos de cálculo do Caderno",
+      "data": "2026-11-29",
+      "fonte": "projetoindustrial/caderno (descrição do repositório)",
+      "exibir_em": [
+        "qual-ferramenta"
+      ]
+    },
+    {
+      "id": "manutencao_fontes",
+      "valor": 157,
+      "unidade": "fontes",
+      "escopo": "fontes de dados de manutenção preditiva e confiabilidade",
+      "data": "2026-11-29",
+      "fonte": "projetoindustrial/manutencao (descrição do repositório)",
+      "exibir_em": [
+        "home",
+        "qual-ferramenta"
+      ]
+    },
+    {
+      "id": "cursos_blocos",
+      "valor": 6,
+      "unidade": "blocos",
+      "escopo": "blocos do catálogo publicado",
+      "data": "2026-09-21",
+      "fonte": "projetoindustrial/catalogo-cursos-gratuitos README.md",
+      "exibir_em": [
+        "home"
+      ]
+    },
+    {
+      "id": "cursos_trilhas",
+      "valor": 62,
+      "unidade": "trilhas",
+      "escopo": "trilhas do catálogo publicado",
+      "data": "2026-09-21",
+      "fonte": "projetoindustrial/catalogo-cursos-gratuitos README.md",
+      "exibir_em": [
+        "home"
+      ]
+    }
+  ]
+}

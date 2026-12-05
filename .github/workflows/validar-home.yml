@@ -1,0 +1,17 @@
+name: Validar home (dados, geração e links)
+on:
+  push:
+    paths: ['data/families.json', 'data/metricas.json', 'tools/**', 'index.html', 'qual-ferramenta.html', 'familias/**', 'shell/nav.json']
+  pull_request:
+    paths: ['data/families.json', 'data/metricas.json', 'tools/**', 'index.html', 'qual-ferramenta.html', 'familias/**', 'shell/nav.json']
+jobs:
+  validar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Páginas geradas estão em dia com os dados
+        run: python3 tools/build_nav.py --root . --check
+      - name: Dados, números, menções e links
+        run: python3 tools/validar_fase1.py data --nav shell/nav.json --home index.html --site .

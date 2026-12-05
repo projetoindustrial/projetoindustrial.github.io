@@ -2,7 +2,7 @@
 
 | Arquivo | O que é |
 |---|---|
-| `catalog.json` | 15 blocos + 13 datasets (contagens conferidas contra os CSV/JSONL públicos) |
+| `catalog.json` | 16 blocos + 13 datasets (contagens conferidas contra os CSV/JSONL públicos) |
 | `items.jsonl` | 1.553 itens: Manutenção 157, Fontes 446, Bancada 569, Recursos O&G 350, Playbooks 31 |
 | `catalog.schema.json` | JSON Schema 2020-12 (v1.3: estado de licença `named`) |
 | `gerar_catalogo.py` | Regenera os dois arquivos a partir dos dados públicos |

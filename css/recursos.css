@@ -360,3 +360,13 @@ a.tema-chip {
 
 /* O atributo hidden perdia para display:flex e o aviso "Nenhum recurso encontrado" aparecia junto dos resultados (rodada 2d) */
 .empty-state[hidden] { display: none; }
+
+/* Paginação da lista */
+.more-box {
+  text-align: center;
+  padding: 20px 0 4px;
+}
+
+.more-box .btn {
+  min-height: 44px;
+}

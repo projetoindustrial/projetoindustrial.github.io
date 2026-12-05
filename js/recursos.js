@@ -5,6 +5,8 @@
   let filtered = [];
   let currentTema = 'todos';
   let paginasTematicas = {};
+  const PAGE = 24;
+  let shown = PAGE;
 
   const grid = document.getElementById('recursosGrid');
   const emptyState = document.getElementById('emptyState');
@@ -17,6 +19,7 @@
   const clearBtn = document.getElementById('clearFilters');
   const resetEmpty = document.getElementById('resetEmpty');
   const tematicasBar = document.getElementById('tematicasBar');
+  const moreBox = document.getElementById('moreBox');
 
   // ===== Load data =====
   async function loadData() {
@@ -52,21 +55,22 @@
 
   // ===== Populate select filters =====
   function populateFilters(filtros) {
-    const addOptions = (select, items) => {
+    const addOptions = (select, items, campo) => {
       if (!select || !items) return;
-      // Keep "Todas/Todos"
+      // Keep "Todas/Todos"; cada opção mostra quantos recursos do catálogo inteiro ela tem
       items.forEach(item => {
         if (!item) return;
+        const n = allRecursos.filter(r => r[campo] === item).length;
         const opt = document.createElement('option');
         opt.value = item;
-        opt.textContent = item;
+        opt.textContent = n ? `${item} (${n})` : item;
         select.appendChild(opt);
       });
     };
 
-    addOptions(filterPlataforma, filtros.plataformas);
-    addOptions(filterTipo, filtros.tipos);
-    addOptions(filterCategoria, filtros.categorias);
+    addOptions(filterPlataforma, filtros.plataformas, 'plataforma');
+    addOptions(filterTipo, filtros.tipos, 'tipo');
+    addOptions(filterCategoria, filtros.categorias, 'categoria');
   }
 
   // ===== Thematic filter logic =====
@@ -117,6 +121,7 @@
 
   // ===== Main filter =====
   function applyFilters() {
+    shown = PAGE;
     const q = (searchInput?.value || '').trim().toLowerCase();
     const plat = filterPlataforma?.value || '';
     const tipo = filterTipo?.value || '';
@@ -155,17 +160,18 @@
   function render() {
     if (!grid) return;
 
-    resultsCount.textContent = `${filtered.length} recurso${filtered.length !== 1 ? 's' : ''} encontrado${filtered.length !== 1 ? 's' : ''}`;
+    resultsCount.textContent = `${filtered.length} recurso${filtered.length !== 1 ? 's' : ''} encontrado${filtered.length !== 1 ? 's' : ''}` + (filtered.length > shown ? ` · exibindo ${shown}` : '');
 
     if (filtered.length === 0) {
       grid.innerHTML = '';
+      if (moreBox) moreBox.innerHTML = '';
       emptyState.hidden = false;
       return;
     }
 
     emptyState.hidden = true;
 
-    grid.innerHTML = filtered.map(r => {
+    grid.innerHTML = filtered.slice(0, shown).map(r => {
       const tagsHtml = (r.tags || []).slice(0, 4).map(t =>
         `<span class="recurso-tag">${escapeHtml(t)}</span>`
       ).join('');
@@ -187,6 +193,13 @@
         </a>
       `;
     }).join('');
+
+    const rest = filtered.length - Math.min(shown, filtered.length);
+    if (moreBox) {
+      moreBox.innerHTML = rest > 0 ? `<button type="button" class="btn btn-secondary" id="moreBtn">Mostrar mais ${Math.min(PAGE, rest)} (restam ${rest})</button>` : '';
+      const mb = document.getElementById('moreBtn');
+      if (mb) mb.addEventListener('click', () => { shown += PAGE; render(); });
+    }
   }
 
   function escapeHtml(str) {

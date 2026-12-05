@@ -151,7 +151,7 @@
           </select>
         </div>
         <div class="filter-group filter-results">
-          <span id="resultsCount">Carregando...</span>
+          <span id="resultsCount" aria-live="polite">Carregando...</span>
         </div>
       </div>
 
@@ -162,6 +162,8 @@
           <p>Carregando recursos...</p>
         </div>
       </div>
+
+      <div class="more-box" id="moreBox"></div>
 
       <!-- Empty state -->
       <div class="empty-state" id="emptyState" hidden>

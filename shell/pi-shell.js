@@ -127,6 +127,13 @@
       });
       document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && root.classList.contains('pi-open')) setOpen(false); });
 
+      /* Rodapé com o mapa dos sites (só no modo full e se a página ainda não tiver um) */
+      if (mode === 'full' && document.body && !document.querySelector('.pi-mapa')) {
+        var ft = document.createElement('nav');
+        ft.className = 'pi-mapa'; ft.setAttribute('aria-label', 'Mapa dos sites');
+        ft.innerHTML = '<a href="/mapa-dos-sites.html">Mapa dos sites</a> · <a href="/">Projeto Industrial</a>';
+        document.body.appendChild(ft);
+      }
       html.classList.add('pi-mode-' + mode);
       if (mode === 'full') html.classList.add('pi-full');
       html.classList.add('pi-ready');

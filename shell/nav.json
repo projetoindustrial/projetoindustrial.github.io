@@ -77,6 +77,48 @@
    "label": "ID Polímero",
    "href": "/id-polimero/",
    "icon": "<path d=\"M9 3h6M10 3v6L4 19a2 2 0 0 0 2 3h12a2 2 0 0 0 2-3l-6-10V3\"/>"
+  },
+  {
+   "id": "mapa-dos-sites",
+   "label": "Mapa dos sites",
+   "href": "/mapa-dos-sites.html",
+   "icon": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18\"/>"
+  },
+  {
+   "id": "radar-inovacao",
+   "label": "Radar de inovação",
+   "href": "/radar-inovacao/",
+   "icon": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18\"/>"
+  },
+  {
+   "id": "eventos-industriais",
+   "label": "Eventos industriais",
+   "href": "/eventos-industriais/",
+   "icon": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18\"/>"
+  },
+  {
+   "id": "playbooks-de-ativo",
+   "label": "Playbooks de ativo",
+   "href": "/playbooks-de-ativo/",
+   "icon": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18\"/>"
+  },
+  {
+   "id": "bancada-rolamentos",
+   "label": "Bancada de rolamentos",
+   "href": "/bancada-rolamentos/",
+   "icon": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18\"/>"
+  },
+  {
+   "id": "simulador-rotas",
+   "label": "Simulador de rotas",
+   "href": "/simulador-rotas/",
+   "icon": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18\"/>"
+  },
+  {
+   "id": "sinpac-site",
+   "label": "SINPAC",
+   "href": "/sinpac-site/",
+   "icon": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18\"/>"
   }
  ],
  "groups": [

@@ -90,7 +90,7 @@ def shell_nav_json(fam):
     def it(x):
         return {"id": x["id"], "label": x["label"], "href": "/" + x["url"], "icon": x["icon"]}
     groups = [{"label": g["label"], "items": [it(x) for x in g["items"]]} for g in nav_model(fam)] + m["grupos_extras"]
-    return json.dumps({"version": 2, "logo": m["logo"], "items": [m["inicio"]], "groups": groups}, ensure_ascii=False, indent=1) + "\n"
+    return json.dumps({"version": 2, "logo": m["logo"], "items": [m["inicio"]] + m.get("extra_itens", []), "groups": groups}, ensure_ascii=False, indent=1) + "\n"
 
 
 def sidebar_nav_html(fam, ativo=None):
@@ -111,6 +111,8 @@ def sidebar_nav_html(fam, ativo=None):
         for x in g["items"]:
             out.append(a(x["id"], x["label"], x["href"].lstrip("/"), x["icon"]))
         out.append("</details>")
+    for x in m.get("extra_itens", []):
+        out.append(a(x["id"], x["label"], x["href"].lstrip("/"), x["icon"]))
     out.append("</nav>")
     return "\n".join(out)
 

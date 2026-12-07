@@ -11,6 +11,12 @@
    "label": "Início",
    "href": "/",
    "icon": "<path d=\"M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z\"/><path d=\"M9 22V12h6v10\"/>"
+  },
+  {
+   "id": "mapa-dos-sites",
+   "label": "Mapa dos sites",
+   "href": "/mapa-dos-sites.html",
+   "icon": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18\"/>"
   }
  ],
  "groups": [
@@ -52,6 +58,12 @@
      "label": "Vagas",
      "href": "/vagas/",
      "icon": "<rect x=\"2\" y=\"7\" width=\"20\" height=\"14\" rx=\"2\"/><path d=\"M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2\"/>"
+    },
+    {
+     "id": "radar-inovacao",
+     "label": "Radar de inovação",
+     "href": "/radar-inovacao/",
+     "icon": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18\"/>"
     }
    ]
   },
@@ -81,6 +93,18 @@
      "label": "Planta Virtual",
      "href": "/planta-virtual-site/",
      "icon": "<circle cx=\"6\" cy=\"6\" r=\"3\"/><circle cx=\"18\" cy=\"6\" r=\"3\"/><circle cx=\"12\" cy=\"18\" r=\"3\"/><path d=\"M8.5 7.5l2 8M15.5 7.5l-2 8M9 6h6\"/>"
+    },
+    {
+     "id": "simulador-rotas",
+     "label": "Simulador de rotas",
+     "href": "/simulador-rotas/",
+     "icon": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18\"/>"
+    },
+    {
+     "id": "laboratorios-virtuais",
+     "label": "Laboratórios Virtuais",
+     "href": "/laboratorios-virtuais/",
+     "icon": "<path d=\"M9 3h6M10 3v6L4 20h16l-6-11V3\"/>"
     }
    ]
   },
@@ -139,6 +163,12 @@
      "label": "Bancada Industrial",
      "href": "/umi/",
      "icon": "<circle cx=\"11\" cy=\"11\" r=\"8\"/><path d=\"M21 21l-4.35-4.35\"/>"
+    },
+    {
+     "id": "sinpac-site",
+     "label": "SINPAC",
+     "href": "/sinpac-site/",
+     "icon": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18\"/>"
     }
    ]
   },

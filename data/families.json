@@ -1,7 +1,7 @@
 {
-  "schema_version": "1.2",
+  "schema_version": "1.3",
   "gerado_em": "2026-11-29",
-  "fonte": "Proposta Grok 2026-11-29 (plano-em-camadas.md, textos/familias.md); tarefas extraídas de qual-ferramenta.html; descrições do campo description de cada repositório projetoindustrial/*; menu e ícones copiados de shell/nav.json (versão 1) em 2026-11-29",
+  "fonte": "Proposta Grok 2026-11-29 (plano-em-camadas.md, textos/familias.md); tarefas extraídas de qual-ferramenta.html; descrições do campo description de cada repositório projetoindustrial/*; menu e ícones copiados de shell/nav.json (versão 1) em 2026-11-29; em 2026-12-06: radar-inovacao, sinpac-site, simulador-rotas e laboratorios-virtuais classificados conforme os grupos A/B/C de mapa-dos-sites.html (A = Vagas e educação; B = Dados e normas; C = Simulação e cálculo) e descrições dos próprios repositórios; item Mapa dos sites vindo de shell/nav.json do main",
   "familias": [
     {
       "id": "vagas-educacao",
@@ -309,6 +309,66 @@
       "texto_qf": "Carreiras, bolsas e portais; grupos e canais de vagas.",
       "ordem_qf": 4,
       "icone": "<rect x=\"2\" y=\"7\" width=\"20\" height=\"14\" rx=\"2\"/><path d=\"M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2\"/>"
+    },
+    {
+      "id": "radar-inovacao",
+      "tipo": "ferramenta",
+      "nome": "Radar de inovação",
+      "url": "radar-inovacao/",
+      "familia": "vagas-educacao",
+      "tarefas": [
+        "eventos"
+      ],
+      "descricao_repo": "Radar de inovação: mapa interativo de problemas da indústria química e petroquímica",
+      "rotulo_qf": "Radar de inovação",
+      "texto_qf": "Mapa interativo de problemas e desafios de inovação da indústria química e petroquímica, com links para as fontes.",
+      "ordem_qf": 2,
+      "icone": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18\"/>"
+    },
+    {
+      "id": "sinpac-site",
+      "tipo": "ferramenta",
+      "nome": "SINPAC",
+      "url": "sinpac-site/",
+      "familia": "dados-normas",
+      "tarefas": [
+        "dados"
+      ],
+      "descricao_repo": "Página pública do SINPAC: índice de TCCs de graduação dos repositórios institucionais (em desenvolvimento)",
+      "rotulo_qf": "SINPAC",
+      "texto_qf": "Índice de metadados e resumos de TCCs de graduação dos repositórios institucionais, com cobertura e lacunas declaradas (em desenvolvimento).",
+      "ordem_qf": 3,
+      "icone": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18\"/>"
+    },
+    {
+      "id": "simulador-rotas",
+      "tipo": "ferramenta",
+      "nome": "Simulador de rotas",
+      "url": "simulador-rotas/",
+      "familia": "simulacao-calculo",
+      "tarefas": [
+        "calcular"
+      ],
+      "descricao_repo": "Simulador de rotas de valorização de resíduos (resultados pré-calculados de modelos verificados)",
+      "rotulo_qf": "Simulador de rotas",
+      "texto_qf": "Resultados de modelos verificados para transformar resíduos plásticos em carbono sólido, carvão ativado e monômeros, com a fonte e o limite de cada número.",
+      "ordem_qf": 4,
+      "icone": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18\"/>"
+    },
+    {
+      "id": "laboratorios-virtuais",
+      "tipo": "ferramenta",
+      "nome": "Laboratórios Virtuais",
+      "url": "laboratorios-virtuais/",
+      "familia": "simulacao-calculo",
+      "tarefas": [
+        "calcular"
+      ],
+      "descricao_repo": "Laboratórios virtuais e simulações interativas em engenharia, eletrônica, robótica, automação, processos e controle",
+      "rotulo_qf": "Laboratórios Virtuais",
+      "texto_qf": "Referências de simulação e projetos interativos em engenharia, eletrônica, robótica, automação, processos e controle.",
+      "ordem_qf": 5,
+      "icone": "<path d=\"M9 3h6M10 3v6L4 20h16l-6-11V3\"/>"
     }
   ],
   "textos": {
@@ -462,6 +522,14 @@
       "carreiras.html",
       "recursos.html",
       "tema.html"
+    ],
+    "extra_itens": [
+      {
+        "id": "mapa-dos-sites",
+        "label": "Mapa dos sites",
+        "href": "/mapa-dos-sites.html",
+        "icon": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18\"/>"
+      }
     ]
   }
 }

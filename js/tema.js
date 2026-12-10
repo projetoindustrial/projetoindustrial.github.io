@@ -39,6 +39,9 @@
   const grid = document.getElementById('recursosGrid');
   const emptyState = document.getElementById('emptyState');
   const resultsCount = document.getElementById('resultsCount');
+  const moreBox = document.getElementById('moreBox');
+  const PAGE = 24;
+  let shown = PAGE;
   const searchInput = document.getElementById('temaSearch');
   const clearBtn = document.getElementById('clearFilters');
   const resetEmpty = document.getElementById('resetEmpty');
@@ -107,36 +110,13 @@
       }
     }
 
-    return matchesKeywords(recurso, temaKey);
-  }
-
-  function matchesKeywords(recurso, temaKey) {
-    const tagsStr = (
-      (recurso.tags || []).join(' ') + ' ' +
-      (recurso.categoria || '') + ' ' +
-      (recurso.area || '') + ' ' +
-      (recurso.tipo || '') + ' ' +
-      (recurso.observacoes || '') + ' ' +
-      (recurso.plataforma || '')
-    ).toLowerCase();
-
-    const keywords = {
-      'vagas-comunidades': ['whatsapp', 'telegram', 'discord', 'grupo whatsapp', 'canal', 'vagas offshore', 'vagas de emprego', 'boarding vacancy', 'grupo de vagas', 'grupo de empregos', 'página de vagas', 'pagina de vagas'],
-      'manutencao-pcm': ['manutenção', 'manutencao', 'pcm', 'confiabilidade', 'gestão de ativos', 'gestao de ativos'],
-      'hse-seguranca': ['hse', 'segurança', 'seguranca', 'sms', 'sesmt', 'segurança do trabalho'],
-      'dados-regulacao': ['anp', 'bsee', 'boem', 'dados', 'regulação', 'regulacao', 'estatíst', 'bdep', 'produção', 'producao'],
-      'empresas-carreiras': ['carreira', 'carreiras', 'vaga', 'emprego', 'portal de carreira', 'recrut', 'trainee', 'estágio'],
-      'normas-certificacao': ['norma', 'normas', 'certificação', 'certificacao', 'acredit', 'iso', 'api', 'classificação'],
-      'subsea-integridade': ['subsea', 'integridade', 'inspeção', 'inspecao', 'poço', 'poco', 'umbilical', 'riser'],
-      'portos-logistica': ['porto', 'portos', 'logística', 'logistica', 'terminal', 'aquaviário', 'cabotagem'],
-      'petroquimica': ['petroquím', 'petroquim', 'química', 'quimica', 'polo petro', 'braskem', 'camaçari']
-    };
-
-    const keys = keywords[temaKey] || [];
-    return keys.some(k => tagsStr.includes(k));
+    // Só vale a regra declarada em data/recursos-og-offshore.json (paginas_tematicas.filtros_sugeridos),
+    // a mesma usada pelas páginas estáticas recursos/tema-*.html.
+    return false;
   }
 
   function applyFilters() {
+    shown = PAGE;
     const q = (searchInput?.value || '').trim().toLowerCase();
 
     filtered = allRecursos.filter(r => {
@@ -157,17 +137,18 @@
   function render() {
     if (!grid) return;
     if (resultsCount) {
-      resultsCount.textContent = `${filtered.length} recurso${filtered.length !== 1 ? 's' : ''}`;
+      resultsCount.textContent = `${filtered.length} recurso${filtered.length !== 1 ? 's' : ''}` + (filtered.length > shown ? ` · exibindo ${shown}` : '');
     }
 
     if (filtered.length === 0) {
       grid.innerHTML = '';
+      if (moreBox) moreBox.innerHTML = '';
       if (emptyState) emptyState.hidden = false;
       return;
     }
     if (emptyState) emptyState.hidden = true;
 
-    grid.innerHTML = filtered.map(r => {
+    grid.innerHTML = filtered.slice(0, shown).map(r => {
       const tagsHtml = (r.tags || []).slice(0, 4).map(t =>
         `<span class="recurso-tag">${escapeHtml(t)}</span>`
       ).join('');
@@ -188,6 +169,13 @@
         </a>
       `;
     }).join('');
+
+    const rest = filtered.length - Math.min(shown, filtered.length);
+    if (moreBox) {
+      moreBox.innerHTML = rest > 0 ? `<button type="button" class="btn btn-secondary" id="moreBtn">Mostrar mais ${Math.min(PAGE, rest)} (restam ${rest})</button>` : '';
+      const mb = document.getElementById('moreBtn');
+      if (mb) mb.addEventListener('click', () => { shown += PAGE; render(); });
+    }
   }
 
   function escapeHtml(str) {

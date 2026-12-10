@@ -1,0 +1,535 @@
+{
+  "schema_version": "1.3",
+  "gerado_em": "2026-11-29",
+  "fonte": "Proposta Grok 2026-11-29 (plano-em-camadas.md, textos/familias.md); tarefas extraídas de qual-ferramenta.html; descrições do campo description de cada repositório projetoindustrial/*; menu e ícones copiados de shell/nav.json (versão 1) em 2026-11-29; em 2026-12-06: radar-inovacao, sinpac-site, simulador-rotas e laboratorios-virtuais classificados conforme os grupos A/B/C de mapa-dos-sites.html (A = Vagas e educação; B = Dados e normas; C = Simulação e cálculo) e descrições dos próprios repositórios; item Mapa dos sites vindo de shell/nav.json do main",
+  "familias": [
+    {
+      "id": "vagas-educacao",
+      "ordem": 1,
+      "titulo": "Vagas e educação",
+      "descricao": "Cursos, carreira e vagas da indústria química e O&G."
+    },
+    {
+      "id": "simulacao-calculo",
+      "ordem": 2,
+      "titulo": "Simulação e cálculo",
+      "descricao": "Calcule o equipamento, desenhe o fluxograma e simule a planta."
+    },
+    {
+      "id": "equipamentos-manutencao",
+      "ordem": 3,
+      "titulo": "Equipamentos e manutenção",
+      "descricao": "Diagnóstico, dados de manutenção e simuladores didáticos."
+    },
+    {
+      "id": "dados-normas",
+      "ordem": 4,
+      "titulo": "Dados e normas",
+      "descricao": "Bases abertas, ferramentas e normas com licença resumida."
+    }
+  ],
+  "tarefas": [
+    {
+      "id": "emprego",
+      "ordem": 1,
+      "titulo": "Procurar emprego ou vaga"
+    },
+    {
+      "id": "curso",
+      "ordem": 2,
+      "titulo": "Fazer um curso gratuito",
+      "nota": "As {m:cursos_censo_pnp_2023} linhas do censo PNP 2023 aparecem nos dois; não some os números."
+    },
+    {
+      "id": "calcular",
+      "ordem": 3,
+      "titulo": "Calcular e aprender processos"
+    },
+    {
+      "id": "planta",
+      "ordem": 4,
+      "titulo": "Desenhar ou simular uma planta",
+      "nota": "O Editor monta e exporta o fluxograma; a Planta Virtual apresenta o projeto de simulação, cujos motores não são públicos."
+    },
+    {
+      "id": "manutencao",
+      "ordem": 5,
+      "titulo": "Cuidar de equipamentos e manutenção"
+    },
+    {
+      "id": "dados",
+      "ordem": 6,
+      "titulo": "Achar dados e normas"
+    },
+    {
+      "id": "eventos",
+      "ordem": 7,
+      "titulo": "Saber o que vem por aí"
+    }
+  ],
+  "itens": [
+    {
+      "id": "catalogo-cursos-gratuitos",
+      "tipo": "ferramenta",
+      "nome": "Catálogo de cursos",
+      "url": "catalogo-cursos-gratuitos/",
+      "familia": "vagas-educacao",
+      "tarefas": [
+        "curso"
+      ],
+      "descricao_repo": "Catálogo de cursos gratuitos e abertos: 13.395 cursos em 6 blocos e 62 trilhas, com busca. Fonte: catalogo_blocos v12 (21/09/2026).",
+      "rotulo_qf": "Catálogo de cursos gratuitos",
+      "texto_qf": "Cursos gratuitos em 6 blocos e 62 trilhas (ofertas atuais + censo PNP 2023).",
+      "ordem_qf": 1,
+      "icone": "<path d=\"M22 10L12 5 2 10l10 5 10-5z\"/><path d=\"M6 12v5c3 2 9 2 12 0v-5\"/>"
+    },
+    {
+      "id": "portal-rede-federal",
+      "tipo": "ferramenta",
+      "nome": "Portal Rede Federal",
+      "url": "portal-rede-federal/",
+      "familia": "vagas-educacao",
+      "tarefas": [
+        "curso"
+      ],
+      "descricao_repo": "Portal de Cursos da Rede Federal (EPCT): compare cursos, instituições e regiões com dados do MEC (PNP 2023).",
+      "rotulo_qf": "Portal Rede Federal",
+      "texto_qf": "Cursos e matrículas das instituições da Rede Federal EPCT (catálogo 2026 + censo PNP 2023).",
+      "ordem_qf": 2,
+      "icone": "<path d=\"M22 10L12 5 2 10l10 5 10-5z\"/><path d=\"M6 12v5c3 2 9 2 12 0v-5\"/>"
+    },
+    {
+      "id": "eventos-industriais",
+      "tipo": "ferramenta",
+      "nome": "Eventos industriais",
+      "url": "eventos-industriais/",
+      "familia": "vagas-educacao",
+      "tarefas": [
+        "eventos"
+      ],
+      "descricao_repo": "Agenda e fontes de palestras, webinars e eventos de formação técnica para a indústria brasileira.",
+      "rotulo_qf": "Eventos Industriais",
+      "texto_qf": "Agenda e fontes de palestras, webinars e treinamentos para a indústria brasileira.",
+      "ordem_qf": 1,
+      "icone": "<rect x=\"3\" y=\"4\" width=\"18\" height=\"18\" rx=\"2\"/><path d=\"M16 2v4M8 2v4M3 10h18\"/>"
+    },
+    {
+      "id": "industriaedu",
+      "tipo": "ferramenta",
+      "nome": "IndústriaEDU",
+      "url": "industriaedu/",
+      "familia": "vagas-educacao",
+      "tarefas": [
+        "emprego"
+      ],
+      "descricao_repo": "Portal gratuito de educação e mercado de trabalho para a indústria brasileira: catálogo curado de fontes, trilhas, NR, CBO e CNCT. Frontend React + API Cloudflare Worker/D1.",
+      "rotulo_qf": "IndústriaEDU",
+      "texto_qf": "Trilhas de carreira, perfis técnicos CNCT, empresas e normas para a indústria brasileira.",
+      "ordem_qf": 2,
+      "icone": "<path d=\"M4 19.5A2.5 2.5 0 0 1 6.5 17H20\"/><path d=\"M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z\"/>"
+    },
+    {
+      "id": "vagas",
+      "tipo": "ferramenta",
+      "nome": "Vagas",
+      "url": "vagas/",
+      "familia": "vagas-educacao",
+      "tarefas": [
+        "emprego"
+      ],
+      "descricao_repo": "Painel (PWA) de vagas abertas e canais de candidatura de empresas de petroquímica, química e O&G no Brasil.",
+      "rotulo_qf": "Painel de Vagas",
+      "texto_qf": "Vagas e canais de candidatura de empresas de petroquímica, química e O&G.",
+      "ordem_qf": 1,
+      "icone": "<rect x=\"2\" y=\"7\" width=\"20\" height=\"14\" rx=\"2\"/><path d=\"M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2\"/>"
+    },
+    {
+      "id": "caderno",
+      "tipo": "ferramenta",
+      "nome": "Caderno",
+      "url": "caderno/",
+      "familia": "simulacao-calculo",
+      "tarefas": [
+        "calcular"
+      ],
+      "descricao_repo": "Caderno — 61 módulos de cálculo de processo e hidráulica industrial, offline (PWA). Ferramenta didática.",
+      "rotulo_qf": "Caderno",
+      "texto_qf": "Módulos de cálculo de processo e hidráulica, offline e didáticos.",
+      "ordem_qf": 1,
+      "icone": "<path d=\"M4 19.5A2.5 2.5 0 0 1 6.5 17H20\"/><path d=\"M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z\"/><path d=\"M8 7h8M8 11h8M8 15h5\"/>"
+    },
+    {
+      "id": "editor-fluxograma",
+      "tipo": "ferramenta",
+      "nome": "Editor de fluxograma",
+      "url": "editor-fluxograma/",
+      "familia": "simulacao-calculo",
+      "tarefas": [
+        "planta"
+      ],
+      "descricao_repo": "Editor de fluxograma de processo no navegador: arraste ativos, conecte as portas e exporte em JSON.",
+      "rotulo_qf": "Editor de fluxograma",
+      "texto_qf": "Editor visual de fluxogramas de processo (ativos, equipamentos e conexões).",
+      "ordem_qf": 1,
+      "icone": "<rect x=\"9\" y=\"3\" width=\"6\" height=\"5\" rx=\"1\"/><rect x=\"2\" y=\"16\" width=\"6\" height=\"5\" rx=\"1\"/><rect x=\"16\" y=\"16\" width=\"6\" height=\"5\" rx=\"1\"/><path d=\"M12 8v4M5 16v-4h14v4\"/>"
+    },
+    {
+      "id": "planta-virtual-site",
+      "tipo": "ferramenta",
+      "nome": "Planta Virtual",
+      "url": "planta-virtual-site/",
+      "familia": "simulacao-calculo",
+      "tarefas": [
+        "planta"
+      ],
+      "descricao_repo": "Apresentação da Planta Virtual: simulação de plantas de processo como grafo de equipamentos.",
+      "rotulo_qf": "Planta Virtual",
+      "texto_qf": "Planta petroquímica virtual simulada: unidades, equipamentos e cenários de falha.",
+      "ordem_qf": 2,
+      "icone": "<circle cx=\"6\" cy=\"6\" r=\"3\"/><circle cx=\"18\" cy=\"6\" r=\"3\"/><circle cx=\"12\" cy=\"18\" r=\"3\"/><path d=\"M8.5 7.5l2 8M15.5 7.5l-2 8M9 6h6\"/>"
+    },
+    {
+      "id": "manutencao",
+      "tipo": "ferramenta",
+      "nome": "Manutenção",
+      "url": "manutencao/",
+      "familia": "equipamentos-manutencao",
+      "tarefas": [
+        "manutencao"
+      ],
+      "descricao_repo": "Catálogo curado de 157 fontes de dados sobre manutenção preditiva e confiabilidade industrial, com status de licença por fonte.",
+      "rotulo_qf": "Manutenção preditiva",
+      "texto_qf": "Fontes de dado para manutenção preditiva, com verificação graduada e risco legal.",
+      "ordem_qf": 2,
+      "icone": "<path d=\"M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z\"/>"
+    },
+    {
+      "id": "playbooks-de-ativo",
+      "tipo": "ferramenta",
+      "nome": "Playbooks de ativo",
+      "url": "playbooks-de-ativo/",
+      "familia": "equipamentos-manutencao",
+      "tarefas": [
+        "manutencao"
+      ],
+      "descricao_repo": "Guia de consulta por equipamento: falhas típicas, diagnóstico, dados abertos e lacunas.",
+      "rotulo_qf": "Playbooks de Ativo",
+      "texto_qf": "Guia por equipamento: falhas típicas, diagnóstico, dados abertos e lacunas.",
+      "ordem_qf": 1,
+      "icone": "<path d=\"M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2\"/><rect x=\"9\" y=\"3\" width=\"6\" height=\"4\" rx=\"1\"/><path d=\"M9 12h6M9 16h6\"/>"
+    },
+    {
+      "id": "bancada-rolamentos",
+      "tipo": "ferramenta",
+      "nome": "Bancada de Rolamentos",
+      "subtitulo": "Simulador didático",
+      "url": "bancada-rolamentos/",
+      "familia": "equipamentos-manutencao",
+      "tarefas": [
+        "calcular"
+      ],
+      "descricao_repo": "Simulador didático de rolamentos (dados sintéticos)",
+      "rotulo_qf": "Simulador de Rolamentos",
+      "texto_qf": "Simulador didático de rolamentos: som, vibração e diagnóstico assistido (dados sintéticos).",
+      "ordem_qf": 3,
+      "icone": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/>"
+    },
+    {
+      "id": "id-polimero",
+      "tipo": "ferramenta",
+      "nome": "ID Polímero",
+      "url": "id-polimero/",
+      "familia": "equipamentos-manutencao",
+      "tarefas": [
+        "calcular"
+      ],
+      "descricao_repo": "Identificação de polímeros por FT-IR (ATR) que roda no aparelho, sem rede.",
+      "rotulo_qf": "ID Polímero",
+      "texto_qf": "Identificação de polímeros comuns por espectros FT-IR, localmente no navegador.",
+      "ordem_qf": 2,
+      "icone": "<path d=\"M9 3h6M10 3v6L4 19a2 2 0 0 0 2 3h12a2 2 0 0 0 2-3l-6-10V3\"/>"
+    },
+    {
+      "id": "fontes-industriais",
+      "tipo": "ferramenta",
+      "nome": "Fontes industriais",
+      "url": "fontes-industriais/",
+      "familia": "dados-normas",
+      "tarefas": [
+        "dados"
+      ],
+      "descricao_repo": "Catálogo de fontes abertas de dados para a indústria, com licença resumida e busca por tema.",
+      "rotulo_qf": "Fontes de dados industriais",
+      "texto_qf": "Fontes abertas de dados industriais por tema, com licença resumida.",
+      "ordem_qf": 1,
+      "icone": "<ellipse cx=\"12\" cy=\"5\" rx=\"9\" ry=\"3\"/><path d=\"M21 12c0 1.66-4 3-9 3s-9-1.34-9-3\"/><path d=\"M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5\"/>"
+    },
+    {
+      "id": "umi",
+      "tipo": "ferramenta",
+      "nome": "Bancada Industrial",
+      "subtitulo": "Catálogo UMI",
+      "url": "umi/",
+      "familia": "dados-normas",
+      "tarefas": [
+        "dados"
+      ],
+      "descricao_repo": "Catálogo de ferramentas técnicas abertas, bases de dados e normas para engenharia de processos e dados industriais, no celular (PWA).",
+      "rotulo_qf": "Bancada Industrial",
+      "texto_qf": "Ferramentas, bases de dados e normas de engenharia de processos, materiais e dados industriais.",
+      "ordem_qf": 2,
+      "icone": "<circle cx=\"11\" cy=\"11\" r=\"8\"/><path d=\"M21 21l-4.35-4.35\"/>"
+    },
+    {
+      "id": "recursos",
+      "tipo": "conteudo",
+      "nome": "Recursos O&G",
+      "url": "recursos.html",
+      "familia": "vagas-educacao",
+      "tarefas": [
+        "emprego"
+      ],
+      "descricao_repo": null,
+      "rotulo_qf": "Recursos O&G",
+      "texto_qf": "Grupos, canais, portais, dados e normas de petróleo e gás offshore.",
+      "ordem_qf": 3,
+      "icone": "<ellipse cx=\"12\" cy=\"5\" rx=\"9\" ry=\"3\"/><path d=\"M21 12c0 1.66-4 3-9 3s-9-1.34-9-3\"/><path d=\"M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5\"/>"
+    },
+    {
+      "id": "carreiras",
+      "tipo": "conteudo",
+      "nome": "Carreiras e Bolsas",
+      "url": "carreiras.html",
+      "familia": "vagas-educacao",
+      "tarefas": [
+        "emprego"
+      ],
+      "descricao_repo": null,
+      "rotulo_qf": "Carreiras e Bolsas",
+      "texto_qf": "Carreiras, bolsas e portais; grupos e canais de vagas.",
+      "ordem_qf": 4,
+      "icone": "<rect x=\"2\" y=\"7\" width=\"20\" height=\"14\" rx=\"2\"/><path d=\"M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2\"/>"
+    },
+    {
+      "id": "radar-inovacao",
+      "tipo": "ferramenta",
+      "nome": "Radar de inovação",
+      "url": "radar-inovacao/",
+      "familia": "vagas-educacao",
+      "tarefas": [
+        "eventos"
+      ],
+      "descricao_repo": "Radar de inovação: mapa interativo de problemas da indústria química e petroquímica",
+      "rotulo_qf": "Radar de inovação",
+      "texto_qf": "Mapa interativo de problemas e desafios de inovação da indústria química e petroquímica, com links para as fontes.",
+      "ordem_qf": 2,
+      "icone": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18\"/>"
+    },
+    {
+      "id": "sinpac-site",
+      "tipo": "ferramenta",
+      "nome": "SINPAC",
+      "url": "sinpac-site/",
+      "familia": "dados-normas",
+      "tarefas": [
+        "dados"
+      ],
+      "descricao_repo": "Página pública do SINPAC: índice de TCCs de graduação dos repositórios institucionais (em desenvolvimento)",
+      "rotulo_qf": "SINPAC",
+      "texto_qf": "Índice de metadados e resumos de TCCs de graduação dos repositórios institucionais, com cobertura e lacunas declaradas (em desenvolvimento).",
+      "ordem_qf": 3,
+      "icone": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18\"/>"
+    },
+    {
+      "id": "simulador-rotas",
+      "tipo": "ferramenta",
+      "nome": "Simulador de rotas",
+      "url": "simulador-rotas/",
+      "familia": "simulacao-calculo",
+      "tarefas": [
+        "calcular"
+      ],
+      "descricao_repo": "Simulador de rotas de valorização de resíduos (resultados pré-calculados de modelos verificados)",
+      "rotulo_qf": "Simulador de rotas",
+      "texto_qf": "Resultados de modelos verificados para transformar resíduos plásticos em carbono sólido, carvão ativado e monômeros, com a fonte e o limite de cada número.",
+      "ordem_qf": 4,
+      "icone": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18\"/>"
+    },
+    {
+      "id": "laboratorios-virtuais",
+      "tipo": "ferramenta",
+      "nome": "Laboratórios Virtuais",
+      "url": "laboratorios-virtuais/",
+      "familia": "simulacao-calculo",
+      "tarefas": [
+        "calcular"
+      ],
+      "descricao_repo": "Laboratórios virtuais e simulações interativas em engenharia, eletrônica, robótica, automação, processos e controle",
+      "rotulo_qf": "Laboratórios Virtuais",
+      "texto_qf": "Referências de simulação e projetos interativos em engenharia, eletrônica, robótica, automação, processos e controle.",
+      "ordem_qf": 5,
+      "icone": "<path d=\"M9 3h6M10 3v6L4 20h16l-6-11V3\"/>"
+    }
+  ],
+  "textos": {
+    "nota_numeros": "Os números de cursos mudam conforme o recorte e a data: o Catálogo de cursos gratuitos tem {m:cursos_registros_publicados} registros ({m:cursos_ofertas_atuais} ofertas atuais e {m:cursos_censo_pnp_2023} do censo PNP 2023, histórico); a lista de cursos sugeridos no Painel de Vagas vem de uma versão do catálogo de 15/10/2026, com {m:cursos_d1_v19c} cursos; o IndústriaEDU usa o banco v226, de 22/07/2026. Não some os totais.",
+    "qf_subtitulo": "As ferramentas do Projeto Industrial, agrupadas pelo que você quer fazer.",
+    "qf_por_tema": "Por tema"
+  },
+  "home": {
+    "hero": {
+      "titulo": "Cursos, vagas, cálculos e normas da indústria química",
+      "destaque": "em um só lugar.",
+      "subtitulo": "Para quem quer entrar ou crescer na petroquímica, química e O&G.",
+      "botao": "Escolher meu objetivo"
+    },
+    "atalhos_titulo": "O que você quer fazer?",
+    "atalhos": [
+      {
+        "id": "aprender",
+        "titulo": "Aprender",
+        "descricao": "Cursos, trilhas e Rede Federal",
+        "destino": {
+          "familia": "vagas-educacao",
+          "ancora": "curso"
+        },
+        "botao": "Ver cursos"
+      },
+      {
+        "id": "trabalhar",
+        "titulo": "Trabalhar",
+        "descricao": "Vagas e carreira",
+        "destino": {
+          "familia": "vagas-educacao",
+          "ancora": "emprego"
+        },
+        "botao": "Ver vagas"
+      },
+      {
+        "id": "calcular",
+        "titulo": "Calcular",
+        "descricao": "Caderno, fluxograma e planta",
+        "destino": {
+          "familia": "simulacao-calculo",
+          "ancora": null
+        },
+        "botao": "Ver ferramentas"
+      }
+    ],
+    "familias_titulo": "Ferramentas por tema",
+    "familias_subtitulo": "Tudo organizado em quatro áreas. Escolha a que faz sentido agora.",
+    "familias_botao": "Ver ferramentas",
+    "tarefa_titulo": "Prefere escolher pelo que precisa fazer?",
+    "tarefa_botao": "Qual ferramenta usar",
+    "destaques": [
+      {
+        "item": "catalogo-cursos-gratuitos",
+        "rotulo": "Catálogo de cursos",
+        "titulo": "{m:cursos_ofertas_atuais} ofertas atuais de cursos gratuitos",
+        "texto": "Mais {m:cursos_censo_pnp_2023} registros do censo PNP 2023 (histórico) · {m:cursos_blocos} blocos · {m:cursos_trilhas} trilhas",
+        "link": "Ver catálogo"
+      },
+      {
+        "item": "manutencao",
+        "rotulo": "Manutenção",
+        "titulo": "{m:manutencao_fontes} fontes de dados de manutenção",
+        "texto": "Preditiva e confiabilidade · status de licença por fonte",
+        "link": "Ver fontes"
+      }
+    ]
+  },
+  "menu": {
+    "logo": {
+      "title": "PROJETO",
+      "sub": "INDUSTRIAL",
+      "href": "/"
+    },
+    "inicio": {
+      "id": "index",
+      "label": "Início",
+      "href": "/",
+      "icon": "<path d=\"M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z\"/><path d=\"M9 22V12h6v10\"/>"
+    },
+    "icone_visao_geral": "<rect x=\"3\" y=\"3\" width=\"7\" height=\"7\"/><rect x=\"14\" y=\"3\" width=\"7\" height=\"7\"/><rect x=\"14\" y=\"14\" width=\"7\" height=\"7\"/><rect x=\"3\" y=\"14\" width=\"7\" height=\"7\"/>",
+    "grupos_extras": [
+      {
+        "label": "Óleo & Gás Offshore",
+        "items": [
+          {
+            "id": "recursos",
+            "label": "Recursos O&G",
+            "href": "/recursos.html",
+            "icon": "<ellipse cx=\"12\" cy=\"5\" rx=\"9\" ry=\"3\"/><path d=\"M21 12c0 1.66-4 3-9 3s-9-1.34-9-3\"/><path d=\"M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5\"/>"
+          },
+          {
+            "id": "carreiras",
+            "label": "Carreiras & Bolsas",
+            "href": "/carreiras.html",
+            "icon": "<rect x=\"2\" y=\"7\" width=\"20\" height=\"14\" rx=\"2\"/><path d=\"M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2\"/>"
+          },
+          {
+            "id": "vagas-comunidades",
+            "label": "Vagas & Comunidades",
+            "href": "/tema.html?t=vagas-comunidades",
+            "icon": "<path d=\"M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2\"/><circle cx=\"9\" cy=\"7\" r=\"4\"/><path d=\"M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75\"/>"
+          },
+          {
+            "id": "manutencao-pcm",
+            "label": "Manutenção & PCM",
+            "href": "/tema.html?t=manutencao-pcm",
+            "icon": "<path d=\"M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z\"/>"
+          },
+          {
+            "id": "hse-seguranca",
+            "label": "HSE & Segurança",
+            "href": "/tema.html?t=hse-seguranca",
+            "icon": "<path d=\"M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z\"/>"
+          },
+          {
+            "id": "dados-regulacao",
+            "label": "Dados & Regulação",
+            "href": "/tema.html?t=dados-regulacao",
+            "icon": "<ellipse cx=\"12\" cy=\"5\" rx=\"9\" ry=\"3\"/><path d=\"M21 12c0 1.66-4 3-9 3s-9-1.34-9-3\"/><path d=\"M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5\"/>"
+          },
+          {
+            "id": "normas-certificacao",
+            "label": "Normas & Certificação",
+            "href": "/tema.html?t=normas-certificacao",
+            "icon": "<path d=\"M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z\"/><path d=\"M14 2v6h6\"/>"
+          },
+          {
+            "id": "subsea-integridade",
+            "label": "Subsea & Integridade",
+            "href": "/tema.html?t=subsea-integridade",
+            "icon": "<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M12 6v6l4 2\"/>"
+          },
+          {
+            "id": "portos-logistica",
+            "label": "Portos & Logística",
+            "href": "/tema.html?t=portos-logistica",
+            "icon": "<rect x=\"1\" y=\"3\" width=\"15\" height=\"13\"/><path d=\"M16 8h4l3 3v5h-7z\"/><circle cx=\"5.5\" cy=\"18.5\" r=\"2.5\"/><circle cx=\"18.5\" cy=\"18.5\" r=\"2.5\"/>"
+          },
+          {
+            "id": "petroquimica",
+            "label": "Petroquímica",
+            "href": "/tema.html?t=petroquimica",
+            "icon": "<path d=\"M9 3h6v4H9zM9 11h6v10H9zM5 7h14v4H5z\"/>"
+          }
+        ]
+      }
+    ],
+    "paginas_com_menu": [
+      "carreiras.html",
+      "recursos.html",
+      "tema.html"
+    ],
+    "extra_itens": [
+      {
+        "id": "mapa-dos-sites",
+        "label": "Mapa dos sites",
+        "href": "/mapa-dos-sites.html",
+        "icon": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18\"/>"
+      }
+    ]
+  }
+}

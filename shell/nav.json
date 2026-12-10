@@ -1,5 +1,5 @@
 {
- "version": 1,
+ "version": 2,
  "logo": {
   "title": "PROJETO",
   "sub": "INDUSTRIAL",
@@ -13,121 +13,165 @@
    "icon": "<path d=\"M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z\"/><path d=\"M9 22V12h6v10\"/>"
   },
   {
-   "id": "industriaedu",
-   "label": "IndústriaEDU",
-   "href": "/industriaedu/",
-   "icon": "<path d=\"M4 19.5A2.5 2.5 0 0 1 6.5 17H20\"/><path d=\"M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z\"/>"
-  },
-  {
-   "id": "catalogo-cursos-gratuitos",
-   "label": "Cursos",
-   "href": "/catalogo-cursos-gratuitos/",
-   "icon": "<path d=\"M22 10L12 5 2 10l10 5 10-5z\"/><path d=\"M6 12v5c3 2 9 2 12 0v-5\"/>"
-  },
-  {
-   "id": "portal-rede-federal",
-   "label": "Cursos da Rede Federal",
-   "href": "/portal-rede-federal/",
-   "icon": "<path d=\"M22 10L12 5 2 10l10 5 10-5z\"/><path d=\"M6 12v5c3 2 9 2 12 0v-5\"/>"
-  },
-  {
-   "id": "vagas",
-   "label": "Vagas",
-   "href": "/vagas/",
-   "icon": "<rect x=\"2\" y=\"7\" width=\"20\" height=\"14\" rx=\"2\"/><path d=\"M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2\"/>"
-  },
-  {
-   "id": "caderno",
-   "label": "Caderno",
-   "href": "/caderno/",
-   "icon": "<path d=\"M4 19.5A2.5 2.5 0 0 1 6.5 17H20\"/><path d=\"M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z\"/><path d=\"M8 7h8M8 11h8M8 15h5\"/>"
-  },
-  {
-   "id": "editor-fluxograma",
-   "label": "Fluxograma",
-   "href": "/editor-fluxograma/",
-   "icon": "<rect x=\"9\" y=\"3\" width=\"6\" height=\"5\" rx=\"1\"/><rect x=\"2\" y=\"16\" width=\"6\" height=\"5\" rx=\"1\"/><rect x=\"16\" y=\"16\" width=\"6\" height=\"5\" rx=\"1\"/><path d=\"M12 8v4M5 16v-4h14v4\"/>"
-  },
-  {
-   "id": "manutencao",
-   "label": "Manutenção preditiva",
-   "href": "/manutencao/",
-   "icon": "<path d=\"M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z\"/>"
-  },
-  {
-   "id": "fontes-industriais",
-   "label": "Fontes de dados",
-   "href": "/fontes-industriais/",
-   "icon": "<ellipse cx=\"12\" cy=\"5\" rx=\"9\" ry=\"3\"/><path d=\"M21 12c0 1.66-4 3-9 3s-9-1.34-9-3\"/><path d=\"M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5\"/>"
-  },
-  {
-   "id": "umi",
-   "label": "Bancada Industrial",
-   "href": "/umi/",
-   "icon": "<circle cx=\"11\" cy=\"11\" r=\"8\"/><path d=\"M21 21l-4.35-4.35\"/>"
-  },
-  {
-   "id": "planta-virtual-site",
-   "label": "Planta Virtual",
-   "href": "/planta-virtual-site/",
-   "icon": "<circle cx=\"6\" cy=\"6\" r=\"3\"/><circle cx=\"18\" cy=\"6\" r=\"3\"/><circle cx=\"12\" cy=\"18\" r=\"3\"/><path d=\"M8.5 7.5l2 8M15.5 7.5l-2 8M9 6h6\"/>"
-  },
-  {
-   "id": "id-polimero",
-   "label": "ID Polímero",
-   "href": "/id-polimero/",
-   "icon": "<path d=\"M9 3h6M10 3v6L4 19a2 2 0 0 0 2 3h12a2 2 0 0 0 2-3l-6-10V3\"/>"
-  },
-  {
    "id": "mapa-dos-sites",
    "label": "Mapa dos sites",
    "href": "/mapa-dos-sites.html",
    "icon": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18\"/>"
-  },
-  {
-   "id": "radar-inovacao",
-   "label": "Radar de inovação",
-   "href": "/radar-inovacao/",
-   "icon": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18\"/>"
-  },
-  {
-   "id": "eventos-industriais",
-   "label": "Eventos industriais",
-   "href": "/eventos-industriais/",
-   "icon": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18\"/>"
-  },
-  {
-   "id": "playbooks-de-ativo",
-   "label": "Playbooks de ativo",
-   "href": "/playbooks-de-ativo/",
-   "icon": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18\"/>"
-  },
-  {
-   "id": "bancada-rolamentos",
-   "label": "Bancada de rolamentos",
-   "href": "/bancada-rolamentos/",
-   "icon": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18\"/>"
-  },
-  {
-   "id": "simulador-rotas",
-   "label": "Simulador de rotas",
-   "href": "/simulador-rotas/",
-   "icon": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18\"/>"
-  },
-  {
-   "id": "laboratorios-virtuais",
-   "label": "Laboratórios Virtuais",
-   "href": "/laboratorios-virtuais/",
-   "icon": "<path d=\"M9 3h6M10 3v6L4 20h16l-6-11V3\"/>"
-  },
-  {
-   "id": "sinpac-site",
-   "label": "SINPAC",
-   "href": "/sinpac-site/",
-   "icon": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18\"/>"
   }
  ],
  "groups": [
+  {
+   "label": "Vagas e educação",
+   "items": [
+    {
+     "id": "familia-vagas-educacao",
+     "label": "Visão geral",
+     "href": "/familias/vagas-educacao/",
+     "icon": "<rect x=\"3\" y=\"3\" width=\"7\" height=\"7\"/><rect x=\"14\" y=\"3\" width=\"7\" height=\"7\"/><rect x=\"14\" y=\"14\" width=\"7\" height=\"7\"/><rect x=\"3\" y=\"14\" width=\"7\" height=\"7\"/>"
+    },
+    {
+     "id": "catalogo-cursos-gratuitos",
+     "label": "Catálogo de cursos",
+     "href": "/catalogo-cursos-gratuitos/",
+     "icon": "<path d=\"M22 10L12 5 2 10l10 5 10-5z\"/><path d=\"M6 12v5c3 2 9 2 12 0v-5\"/>"
+    },
+    {
+     "id": "portal-rede-federal",
+     "label": "Portal Rede Federal",
+     "href": "/portal-rede-federal/",
+     "icon": "<path d=\"M22 10L12 5 2 10l10 5 10-5z\"/><path d=\"M6 12v5c3 2 9 2 12 0v-5\"/>"
+    },
+    {
+     "id": "eventos-industriais",
+     "label": "Eventos industriais",
+     "href": "/eventos-industriais/",
+     "icon": "<rect x=\"3\" y=\"4\" width=\"18\" height=\"18\" rx=\"2\"/><path d=\"M16 2v4M8 2v4M3 10h18\"/>"
+    },
+    {
+     "id": "industriaedu",
+     "label": "IndústriaEDU",
+     "href": "/industriaedu/",
+     "icon": "<path d=\"M4 19.5A2.5 2.5 0 0 1 6.5 17H20\"/><path d=\"M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z\"/>"
+    },
+    {
+     "id": "vagas",
+     "label": "Vagas",
+     "href": "/vagas/",
+     "icon": "<rect x=\"2\" y=\"7\" width=\"20\" height=\"14\" rx=\"2\"/><path d=\"M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2\"/>"
+    },
+    {
+     "id": "radar-inovacao",
+     "label": "Radar de inovação",
+     "href": "/radar-inovacao/",
+     "icon": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18\"/>"
+    }
+   ]
+  },
+  {
+   "label": "Simulação e cálculo",
+   "items": [
+    {
+     "id": "familia-simulacao-calculo",
+     "label": "Visão geral",
+     "href": "/familias/simulacao-calculo/",
+     "icon": "<rect x=\"3\" y=\"3\" width=\"7\" height=\"7\"/><rect x=\"14\" y=\"3\" width=\"7\" height=\"7\"/><rect x=\"14\" y=\"14\" width=\"7\" height=\"7\"/><rect x=\"3\" y=\"14\" width=\"7\" height=\"7\"/>"
+    },
+    {
+     "id": "caderno",
+     "label": "Caderno",
+     "href": "/caderno/",
+     "icon": "<path d=\"M4 19.5A2.5 2.5 0 0 1 6.5 17H20\"/><path d=\"M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z\"/><path d=\"M8 7h8M8 11h8M8 15h5\"/>"
+    },
+    {
+     "id": "editor-fluxograma",
+     "label": "Editor de fluxograma",
+     "href": "/editor-fluxograma/",
+     "icon": "<rect x=\"9\" y=\"3\" width=\"6\" height=\"5\" rx=\"1\"/><rect x=\"2\" y=\"16\" width=\"6\" height=\"5\" rx=\"1\"/><rect x=\"16\" y=\"16\" width=\"6\" height=\"5\" rx=\"1\"/><path d=\"M12 8v4M5 16v-4h14v4\"/>"
+    },
+    {
+     "id": "planta-virtual-site",
+     "label": "Planta Virtual",
+     "href": "/planta-virtual-site/",
+     "icon": "<circle cx=\"6\" cy=\"6\" r=\"3\"/><circle cx=\"18\" cy=\"6\" r=\"3\"/><circle cx=\"12\" cy=\"18\" r=\"3\"/><path d=\"M8.5 7.5l2 8M15.5 7.5l-2 8M9 6h6\"/>"
+    },
+    {
+     "id": "simulador-rotas",
+     "label": "Simulador de rotas",
+     "href": "/simulador-rotas/",
+     "icon": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18\"/>"
+    },
+    {
+     "id": "laboratorios-virtuais",
+     "label": "Laboratórios Virtuais",
+     "href": "/laboratorios-virtuais/",
+     "icon": "<path d=\"M9 3h6M10 3v6L4 20h16l-6-11V3\"/>"
+    }
+   ]
+  },
+  {
+   "label": "Equipamentos e manutenção",
+   "items": [
+    {
+     "id": "familia-equipamentos-manutencao",
+     "label": "Visão geral",
+     "href": "/familias/equipamentos-manutencao/",
+     "icon": "<rect x=\"3\" y=\"3\" width=\"7\" height=\"7\"/><rect x=\"14\" y=\"3\" width=\"7\" height=\"7\"/><rect x=\"14\" y=\"14\" width=\"7\" height=\"7\"/><rect x=\"3\" y=\"14\" width=\"7\" height=\"7\"/>"
+    },
+    {
+     "id": "manutencao",
+     "label": "Manutenção",
+     "href": "/manutencao/",
+     "icon": "<path d=\"M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z\"/>"
+    },
+    {
+     "id": "playbooks-de-ativo",
+     "label": "Playbooks de ativo",
+     "href": "/playbooks-de-ativo/",
+     "icon": "<path d=\"M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2\"/><rect x=\"9\" y=\"3\" width=\"6\" height=\"4\" rx=\"1\"/><path d=\"M9 12h6M9 16h6\"/>"
+    },
+    {
+     "id": "bancada-rolamentos",
+     "label": "Bancada de Rolamentos",
+     "href": "/bancada-rolamentos/",
+     "icon": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/>"
+    },
+    {
+     "id": "id-polimero",
+     "label": "ID Polímero",
+     "href": "/id-polimero/",
+     "icon": "<path d=\"M9 3h6M10 3v6L4 19a2 2 0 0 0 2 3h12a2 2 0 0 0 2-3l-6-10V3\"/>"
+    }
+   ]
+  },
+  {
+   "label": "Dados e normas",
+   "items": [
+    {
+     "id": "familia-dados-normas",
+     "label": "Visão geral",
+     "href": "/familias/dados-normas/",
+     "icon": "<rect x=\"3\" y=\"3\" width=\"7\" height=\"7\"/><rect x=\"14\" y=\"3\" width=\"7\" height=\"7\"/><rect x=\"14\" y=\"14\" width=\"7\" height=\"7\"/><rect x=\"3\" y=\"14\" width=\"7\" height=\"7\"/>"
+    },
+    {
+     "id": "fontes-industriais",
+     "label": "Fontes industriais",
+     "href": "/fontes-industriais/",
+     "icon": "<ellipse cx=\"12\" cy=\"5\" rx=\"9\" ry=\"3\"/><path d=\"M21 12c0 1.66-4 3-9 3s-9-1.34-9-3\"/><path d=\"M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5\"/>"
+    },
+    {
+     "id": "umi",
+     "label": "Bancada Industrial",
+     "href": "/umi/",
+     "icon": "<circle cx=\"11\" cy=\"11\" r=\"8\"/><path d=\"M21 21l-4.35-4.35\"/>"
+    },
+    {
+     "id": "sinpac-site",
+     "label": "SINPAC",
+     "href": "/sinpac-site/",
+     "icon": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18\"/>"
+    }
+   ]
+  },
   {
    "label": "Óleo & Gás Offshore",
    "items": [

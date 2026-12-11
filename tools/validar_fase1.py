@@ -136,6 +136,18 @@ def main():
                 if not a2.exists() or a1.read_bytes() != a2.read_bytes():
                     erros.append(f"shell/v1/{nome} difere de shell/{nome}")
 
+    # sitemap: toda ferramenta com pasta própria precisa estar no índice sitemap.xml (backlog #229).
+    # Só confere o índice local; o sitemap.xml de cada site mora no repositório dele.
+    if a.site and (pathlib.Path(a.site) / "sitemap.xml").exists():
+        indice = (pathlib.Path(a.site) / "sitemap.xml").read_text(encoding="utf-8")
+        listados = set(re.findall(r"<loc>https://projetoindustrial\.github\.io/([^/<]+)/sitemap\.xml</loc>", indice))
+        for i in fam["itens"]:
+            u = i["url"]
+            if i["tipo"] != "ferramenta" or u.startswith("http") or not u.endswith("/") or "/" in u.strip("/"):
+                continue
+            if u.strip("/") not in listados:
+                erros.append(f"{i['id']}: sitemap.xml não lista {u}sitemap.xml (toda ferramenta com pasta própria entra no índice)")
+
     for x in avisos:
         print("AVISO:", x)
     for x in erros:

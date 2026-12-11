@@ -1,9 +1,9 @@
 name: Validar home (dados, geração e links)
 on:
   push:
-    paths: ['data/families.json', 'data/metricas.json', 'tools/**', 'index.html', 'qual-ferramenta.html', 'familias/**', 'shell/nav.json']
+    paths: ['data/families.json', 'data/metricas.json', 'tools/**', 'index.html', 'qual-ferramenta.html', 'familias/**', 'shell/nav.json', 'sitemap.xml']
   pull_request:
-    paths: ['data/families.json', 'data/metricas.json', 'tools/**', 'index.html', 'qual-ferramenta.html', 'familias/**', 'shell/nav.json']
+    paths: ['data/families.json', 'data/metricas.json', 'tools/**', 'index.html', 'qual-ferramenta.html', 'familias/**', 'shell/nav.json', 'sitemap.xml']
 jobs:
   validar:
     runs-on: ubuntu-latest

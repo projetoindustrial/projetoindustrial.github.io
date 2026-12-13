@@ -1,0 +1,13 @@
+{
+  "comentario": "Fonte das 'Atualizações recentes' da home. Edite aqui e rode: python3 tools/build_nav.py --root . (gera a seção da home, o selo de frescor e atualizacoes.xml). Mais recente primeiro; a home mostra as 5 primeiras, o feed leva todas.",
+  "itens": [
+    {"data": "2026-12-11", "titulo": "Licenças definidas: código em MIT e conteúdo em CC BY-SA 4.0", "url": "https://github.com/projetoindustrial/projetoindustrial.github.io/blob/main/LICENSE-CONTEUDO", "icone": "documento"},
+    {"data": "2026-12-10", "titulo": "Home organizada em famílias de sites, com menu lateral e a página Qual ferramenta usar", "url": "qual-ferramenta.html", "icone": "documento"},
+    {"data": "2026-12-06", "titulo": "Mapa dos sites e Laboratórios Virtuais no menu", "url": "mapa-dos-sites.html", "icone": "documento"},
+    {"data": "2026-11-26", "titulo": "Catálogo comum de dados: catalog.json, items.jsonl e schema", "url": "catalog.json", "icone": "documento"},
+    {"data": "2026-11-22", "titulo": "Novos sites: Bancada de Rolamentos, Playbooks de ativo e Eventos industriais", "url": "qual-ferramenta.html", "icone": "documento"},
+    {"data": "2026-10-18", "titulo": "Catálogo O&G Offshore: 350 recursos com busca e filtros", "url": "recursos.html", "icone": "banco"},
+    {"data": "2026-10-18", "titulo": "Carreiras, bolsas e portais; grupos e canais de vagas", "url": "carreiras.html", "icone": "maleta"},
+    {"data": "2026-10-18", "titulo": "Páginas temáticas: Manutenção & PCM, HSE, Normas, Subsea, Portos e Petroquímica", "url": "tema.html?t=petroquimica", "icone": "documento"}
+  ]
+}

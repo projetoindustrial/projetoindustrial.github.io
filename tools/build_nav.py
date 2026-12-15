@@ -7,7 +7,7 @@ arquivo existente (tudo antes de <main ...> e depois de </main>); só o conteúd
 Uso:  python3 tools/build_nav.py --root .          (executar na raiz do repositório da home)
 Saída: index.html, qual-ferramenta.html, familias/<id>/index.html, shell/nav.json, shell/v1/*, sitemap-raiz.xml
 """
-import argparse, html, json, pathlib, re, sys
+import argparse, datetime, hashlib, html, json, pathlib, re, sys
 
 BASE_URL = "https://projetoindustrial.github.io/"
 E = html.escape
@@ -121,6 +121,76 @@ def set_sidebar(head, fam, ativo):
     return re.sub(r'<nav class="sidebar-nav">.*?</nav>', lambda _: sidebar_nav_html(fam, ativo), head, count=1, flags=re.S)
 
 
+# ---------- Atualizações recentes (fonte: data/atualizacoes.json; backlog #298) ----------
+ICONES_UPD = {
+    "documento": '<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/>',
+    "banco": '<ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/>',
+    "maleta": '<rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/>',
+}
+UPD_NA_HOME = 5          # quantos itens aparecem na home; o feed leva todos
+
+
+def carregar_atualizacoes(root):
+    """Lê e valida data/atualizacoes.json. Qualquer problema vira SystemExit com a lista completa (o CI falha com mensagem útil)."""
+    dados = json.loads((root / "data" / "atualizacoes.json").read_text(encoding="utf-8"))
+    itens, erros = dados.get("itens", []), []
+    if not itens:
+        erros.append("itens vazio")
+    anterior = None
+    for n, i in enumerate(itens, 1):
+        rot = "item %d" % n
+        try:
+            data = datetime.date.fromisoformat(i.get("data", ""))
+        except ValueError:
+            erros.append("%s: data inválida %r (use AAAA-MM-DD)" % (rot, i.get("data"))); continue
+        if anterior and data > anterior:
+            erros.append("%s: fora de ordem (%s é mais novo que o item anterior; ordene do mais recente ao mais antigo)" % (rot, data))
+        anterior = data
+        if not (i.get("titulo") or "").strip():
+            erros.append("%s: título vazio" % rot)
+        if i.get("icone") not in ICONES_UPD:
+            erros.append("%s: icone %r desconhecido (use %s)" % (rot, i.get("icone"), ", ".join(ICONES_UPD)))
+        url = i.get("url") or ""
+        if not url:
+            erros.append("%s: url vazia" % rot)
+        elif not re.match(r"https?://", url):
+            alvo = url.split("#")[0].split("?")[0]
+            if alvo and not (root / alvo).exists():
+                erros.append("%s: link local inexistente: %s" % (rot, alvo))
+    if erros:
+        raise SystemExit("data/atualizacoes.json inválido:\n  - " + "\n  - ".join(erros))
+    return [dict(i, _d=datetime.date.fromisoformat(i["data"])) for i in itens]
+
+
+def montar_atualizacoes(root):
+    """Devolve (HTML da seção da home com selo de frescor, texto do feed Atom)."""
+    itens = carregar_atualizacoes(root)
+    ultima = itens[0]["_d"]
+    cards = []
+    for i in itens[:UPD_NA_HOME]:
+        svg = ('<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" '
+               'stroke-linecap="round" stroke-linejoin="round">' + ICONES_UPD[i["icone"]] + "</svg>")
+        cards.append(f'<a href="{E(i["url"])}" class="update-item"><div class="update-icon">{svg}</div><div class="update-content">'
+                     f'<h4>{E(i["titulo"])}</h4><span class="update-date">Publicado em {i["_d"].strftime("%d/%m/%Y")}</span></div>'
+                     f'<span class="update-day">{i["_d"].strftime("%d/%m")}</span></a>')
+    secao = ('<section class="atualizacoes">\n        <div class="section-header">\n          <h2>Atualizações recentes</h2>\n'
+             f'          <p class="update-selo">Última atualização: <time datetime="{ultima.isoformat()}">{ultima.strftime("%d/%m/%Y")}</time>'
+             ' · <a href="atualizacoes.xml">Feed</a></p>\n        </div>\n\n        <div class="updates-list">\n'
+             + "\n".join(cards) + "\n</div>\n</section>")
+    entradas = []
+    for i in itens:
+        url = i["url"] if re.match(r"https?://", i["url"]) else BASE_URL + i["url"]
+        uid = hashlib.sha1((i["data"] + i["titulo"]).encode("utf-8")).hexdigest()[:12]
+        entradas.append(f'  <entry>\n    <title>{E(i["titulo"])}</title>\n    <link href="{E(url)}"/>\n'
+                        f'    <id>tag:projetoindustrial.github.io,{i["data"]}:{uid}</id>\n    <updated>{i["data"]}T00:00:00Z</updated>\n  </entry>')
+    feed = ('<?xml version="1.0" encoding="utf-8"?>\n<feed xmlns="http://www.w3.org/2005/Atom">\n'
+            '  <title>Projeto Industrial: atualizações recentes</title>\n'
+            f'  <link href="{BASE_URL}atualizacoes.xml" rel="self"/>\n  <link href="{BASE_URL}"/>\n'
+            f'  <id>tag:projetoindustrial.github.io,2026:atualizacoes</id>\n  <updated>{ultima.isoformat()}T00:00:00Z</updated>\n'
+            '  <author><name>Projeto Industrial</name></author>\n' + "\n".join(entradas) + "\n</feed>\n")
+    return secao, feed
+
+
 def build(root):
     fam = load(root, "families.json")
     metl = load(root, "metricas.json")
@@ -147,8 +217,9 @@ def build(root):
     home_src = (root / "index.html").read_text(encoding="utf-8")
     head, main_open, tail = split_page(home_src)
     head = set_sidebar(head, fam, "index")
-    old_upd = re.search(r'<section class="atualizacoes">.*?</section>', home_src, re.S)
-    upd = old_upd.group(0).replace('href="#ferramentas"', 'href="qual-ferramenta.html"') if old_upd else ""
+    if "atualizacoes.xml" not in head:
+        head = head.replace("</head>", f'<link rel="alternate" type="application/atom+xml" href="{BASE_URL}atualizacoes.xml" title="Atualizações recentes">\n</head>', 1)
+    upd, feed_atom = montar_atualizacoes(root)
     cta_svg = re.search(r'<a href="#intencoes-titulo" class="btn btn-primary">(.*?)</a>', home_src, re.S)
     cta_svg = re.search(r"<svg.*?</svg>", cta_svg.group(1), re.S).group(0) if cta_svg and "<svg" in cta_svg.group(1) else ""
     hero = H["hero"]
@@ -207,6 +278,7 @@ def build(root):
     p.append("      " + upd)
     p.append("    </main>")
     out["index.html"] = head + "\n".join(p) + tail
+    out["atualizacoes.xml"] = feed_atom
 
     # ---------- páginas de família ----------
     qf_src = (root / "qual-ferramenta.html").read_text(encoding="utf-8")
@@ -298,6 +370,10 @@ def main():
             if not a.check:
                 p.parent.mkdir(parents=True, exist_ok=True)
                 p.write_text(content, encoding="utf-8")
+    ultima = carregar_atualizacoes(root)[0]["_d"]
+    idade = (datetime.date.today() - ultima).days
+    if idade > 45:
+        print("::warning title=Atualizações recentes desatualizadas::a última entrada de data/atualizacoes.json é de %s (%d dias)" % (ultima, idade))
     print(("MUDARIAM: " if a.check else "gravados: ") + (", ".join(changed) if changed else "nenhum (já atualizado)"))
     return 1 if (a.check and changed) else 0
 

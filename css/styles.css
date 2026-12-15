@@ -618,6 +618,16 @@ img {
   text-overflow: ellipsis;
 }
 
+.update-selo {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  margin: 4px 0 0;
+}
+
+.update-selo a {
+  text-decoration: underline;
+}
+
 .update-date {
   font-size: 0.8rem;
   color: var(--text-muted);

@@ -77,7 +77,7 @@
       "tarefas": [
         "curso"
       ],
-      "descricao_repo": "Catálogo de cursos gratuitos e abertos: 13.395 cursos em 6 blocos e 62 trilhas, com busca. Fonte: catalogo_blocos v12 (21/09/2026).",
+      "descricao_repo": "Catálogo de cursos gratuitos e abertos: cerca de 3,3 mil cursos atuais com curso específico (mais programas de referência), em 6 blocos e 62 trilhas, com busca. Fonte: cursos.csv (19/12/2026).",
       "rotulo_qf": "Catálogo de cursos gratuitos",
       "texto_qf": "Cursos gratuitos em 6 blocos e 62 trilhas (ofertas atuais + censo PNP 2023).",
       "ordem_qf": 1,
@@ -372,7 +372,7 @@
     }
   ],
   "textos": {
-    "nota_numeros": "Os números de cursos mudam conforme o recorte e a data: o Catálogo de cursos gratuitos tem {m:cursos_registros_publicados} registros ({m:cursos_ofertas_atuais} ofertas atuais e {m:cursos_censo_pnp_2023} do censo PNP 2023, histórico); a lista de cursos sugeridos no Painel de Vagas vem de uma versão do catálogo de 15/10/2026, com {m:cursos_d1_v19c} cursos; o IndústriaEDU usa o banco v226, de 22/07/2026. Não some os totais.",
+    "nota_numeros": "Os números de cursos mudam conforme o recorte e a data: o Catálogo de cursos gratuitos tem {m:cursos_atuais_com_curso} cursos atuais com curso específico e {m:cursos_programas_referencia} programas de referência; o arquivo técnico tem {m:cursos_registros_publicados} linhas porque inclui as {m:cursos_censo_pnp_2023} ofertas do censo PNP 2023 (histórico, de {m:cursos_censo_pnp_cursos} cursos distintos), que não são cursos oferecidos hoje; a lista de cursos sugeridos no Painel de Vagas vem de uma versão do catálogo de 15/10/2026, com {m:cursos_d1_v19c} registros; o IndústriaEDU usa o banco v226, de 22/07/2026. Não some os totais.",
     "qf_subtitulo": "As ferramentas do Projeto Industrial, agrupadas pelo que você quer fazer.",
     "qf_por_tema": "Por tema"
   },
@@ -425,8 +425,8 @@
       {
         "item": "catalogo-cursos-gratuitos",
         "rotulo": "Catálogo de cursos",
-        "titulo": "{m:cursos_ofertas_atuais} ofertas atuais de cursos gratuitos",
-        "texto": "Mais {m:cursos_censo_pnp_2023} registros do censo PNP 2023 (histórico) · {m:cursos_blocos} blocos · {m:cursos_trilhas} trilhas",
+        "titulo": "{m:cursos_atuais_com_curso} cursos gratuitos atuais",
+        "texto": "Mais {m:cursos_programas_referencia} programas de referência e {m:cursos_censo_pnp_2023} ofertas do censo PNP 2023 (histórico) · {m:cursos_blocos} blocos · {m:cursos_trilhas} trilhas",
         "link": "Ver catálogo"
       },
       {

@@ -1,0 +1,11 @@
+id,configuracao,fase,perigo,causa,consequencia,severidade,probabilidade,risco_inicial,normas,controles_previstos,acao_pendente,responsavel,prazo,risco_residual,evidencia_teste,status
+R01,Núcleo,Operação,Eixo/correia/polias expostos,Guarda aberta ou abertura grande,Corte/esmagamento/arrastamento,4,3,12,"NR-12; ISO 12100; ISO 14120; ISO 13857",Guarda intertravada e distâncias,Projetar/testar guarda,,,,,,
+R02,Núcleo,Troca cartucho,Partida inesperada,Retorno energia/reset/fechamento guarda,Lesão nas mãos,4,2,8,"NR-12; ISO 14118; NR-10",Bloqueio e sem religamento automático,Definir LOTO e lógica,,,,,,
+R03,Núcleo,Parada,Eixo continua girando,Inércia sem freio,Acesso antes da parada,3,3,9,"NR-12; ISO 13850",Medir tempo de parada,Medir parada real,,,,,,
+R04,Núcleo,Elétrica,Choque elétrico,Sem aterramento/fio exposto,Choque/queimadura,4,2,8,"NR-10; NBR 5410; IEC 60204-1",Aterramento/fusível/DR/caixa,Esquema elétrico,,,,,,
+R05,Núcleo,Elétrica,Curto/incêndio,Fonte/cabo/conector inadequado,Incêndio/fumaça,4,2,8,"NR-10; NR-23; IEC 60204-1",Fusíveis e bitola,Calcular correntes,,,,,,
+R06,Núcleo,Motor,Sobrevelocidade,Motor universal sem controle,Ruptura/projeção,4,3,12,"NR-12; ISO 12100",Limite rotação/tacômetro/guarda,Identificar motor,,,,,,
+R07,Núcleo,Mecânica,Projeção massa desbalanceamento,Fixação solta,Impacto,4,2,8,"NR-12; ISO 14120",Fixação positiva/guarda,Projetar disco/massas,,,,,,
+R08,Núcleo,Carga,Energia mola/alavanca,Troca sob carga,Esmagamento/chicote,3,3,9,"NR-12; ISO 14118",Trava/batente/contenção,Detalhar trava,,,,,,
+R19,Software,Operação,Comando indevido,Bug/reconexão/joystick,Partida/ajuste inesperado,4,2,8,"NR-12; ISO 13849; ISO 14118",Safety físico/deadman/timeout,Testar falhas,,,,,,
+R30,Apresentação,Defesa,Público perto demais,Curiosidade/cabo chão,Tropeço/acesso perigo,3,3,9,"NR-12; NR-17; NR-26",Distância/barreira/cabos,Layout apresentação,,,,,,

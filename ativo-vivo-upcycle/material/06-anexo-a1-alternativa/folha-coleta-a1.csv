@@ -1,0 +1,4 @@
+condicao,repeticao,tempo_s,nivel_real_cm,leitura_manometro_cm,observacao
+linha_limpa,1,0,,,nivel inicial repetivel; anotar abertura da drenagem
+linha_limpa,1,5,,,
+linha_limpa,1,10,,,

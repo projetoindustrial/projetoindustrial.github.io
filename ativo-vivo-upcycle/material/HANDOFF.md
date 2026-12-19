@@ -1,0 +1,120 @@
+# HANDOFF — Ativo Vivo Upcycle
+
+**Atualizado em:** 2026-12-19  
+**Regra de pacote:** manter um único ZIP com todo o material. Novas entregas devem atualizar este pacote completo, sem criar ZIPs parciais concorrentes.
+
+## Decisão atual
+
+O usuário fechou o núcleo na **Lista 2: rolamentos + manutenção**.
+
+Título de trabalho:
+
+> **Ativo Vivo Upcycle: bancada real de rolamentos para julgar simulador, sensores baratos e playbook de manutenção**
+
+Pergunta principal:
+
+> Qual canal de baixo custo detecta e classifica corretamente uma condição anormal de rolamento mais cedo, com menos falso alarme, quando confrontado com uma verdade independente conhecida?
+
+Documento de fechamento: `01-listas-e-escolha/06-nucleo-fechado-rolamentos-manutencao.md`.
+
+## Um fenômeno, uma verdade, uma decisão, um dataset
+
+- **Fenômeno:** assinatura mecânica de rolamento saudável, defeituoso, mal lubrificado ou desalinhado sob rotação e carga controladas.
+- **Verdade independente:** cartucho conhecido, rotação medida, carga calibrada e frequências características do 6305 real.
+- **Decisão:** continuar, reduzir carga/rotação, corrigir lubrificação/alinhamento, inspecionar ou substituir.
+- **Dataset:** repetições condição × rotação × carga, linha de base saudável, registros brutos, características, alarmes e diagnóstico cego.
+
+## Arquitetura resumida
+
+```text
+Motor máquina de lavar → correia → eixo → apoios UCP205 → cartucho 6305 em balanço
+Sensores automotivos → ECU aberta → CAN → ESP32 original → telão/playbook
+Celular/Phyphox → rede local isolada → servidor/telão
+Ventoinha Antminer → duto de ar demonstrativo/fase
+E-stop + guarda → cadeia física → contator do motor
+```
+
+## O que já existe neste pacote
+
+- Lista de 48 ideias e Lista 2 por repositório/site.
+- Ranking revisado, pódio v3 e mapa da bancada nas duas listas.
+- Núcleo fechado rolamentos + manutenção.
+- Conceito Ativo Vivo Upcycle e histórico da ECU reciclada.
+- Montagem mecânica detalhada.
+- Ligação ECU/ESP32/sensores.
+- Firmware e playbook desenhados.
+- Desenho cotado Rev. A em PDF A3, SVGs e memorial de cotas.
+- HTML do telão/fluxograma vivo e fonte do widget.
+- Anexo A1 extraído, sem ZIP interno.
+
+## Correções e limites importantes
+
+- O usuário **não tem a ECU**; precisa ser uma fácil de reprogramar. Direção atual: ECU aberta tipo Speeduino/rusEFI.
+- Valores dos HTML são simulados, não dados reais.
+- Nenhum código foi compilado ou testado em hardware.
+- Desenho cotado não libera fabricação sem medir peças reais.
+- Duto: com ventoinha 38 + plenum 180 + colmeia 60 dentro de X=220–1.080, o trecho transparente resulta em 582 mm, não 700 mm.
+- Alavanca fechada com mola/célula em X=800, carga em X=960 e pivô em X=1.040; relação 240/80 = 3,0.
+- Ambiente hostil não significa área classificada/explosiva.
+- Playbook mostra força de evidência, não probabilidade calibrada.
+
+## Pendências antes de comprar/cortar
+
+1. Motor de máquina de lavar: tipo, modelo, tensão, corrente, eixo, pés, tacômetro/controlador.
+2. ECU aberta pretendida e revisão da placa.
+3. ESP32 exato, preferencialmente original para Bluetooth Classic.
+4. Controle de videogame e protocolo.
+5. Ventoinha Antminer: modelo, corrente, pinagem e lógica PWM.
+6. Controladora Antminer: modelo, alimentação e sistema.
+7. Sensores automotivos disponíveis e pinagens.
+8. UCP205 e 6305 reais: fabricante, dimensões, folga e geometria.
+9. Celular e taxa real do acelerômetro no Phyphox.
+10. Espaço, transporte e regras de segurança do laboratório SENAI.
+
+## Próximos passos possíveis
+
+Escolher um, sem empilhar todos:
+
+1. ficha de medição das peças reais;
+2. lista de compras mínima;
+3. esqueleto de código simulado do ESP32/playbook;
+4. roteiro de apresentação/defesa do núcleo fechado.
+
+## Regras para continuar
+
+- Um único ZIP completo como fonte portátil do projeto.
+- Não tratar simulação como dado real.
+- Não afirmar pinagem, corrente ou compatibilidade sem modelo/folha.
+- Separar fato observado, interpretação e recomendação.
+- Manter o núcleo estreito; duto, controle, servidor e aplauso são fase/demonstração.
+- Registrar calibração, versão de firmware e condição de cada ensaio.
+
+## Atualização 2026-12-19 — review de foco, módulos e joystick
+
+Review salvo em `01-listas-e-escolha/07-review-foco-modulos-e-joystick.md`. Decisão de arquitetura: Configuração 0 é o único item em foco, rolamentos + manutenção. ECU, duto/ventoinha, joystick, controladora Antminer, roteador e aplauso são módulos adicionais acionáveis por configuração, não dependências do núcleo. Joystick é HMI opcional: envia intenções ao ESP32 via Bluepad32; só controla damper/ventoinha ou outro atuador quando houver driver, feedback, limite, deadman e permissivo. Sem atuador motorizado de carga e sem interface de referência no controlador do motor, joystick não move carga nem rotação do eixo; no máximo ajusta setpoint alvo para o operador atingir manualmente. Próximo passo recomendado: ficha de medição das peças reais.
+
+## Atualização 2026-12-19 — normas e MVP
+
+O review recebeu adendo normativo e definição de MVP. Normas/referências a incorporar: NR-01/PGR, NR-06, NR-09, NR-10, NR-11, NR-12, NR-15, NR-17, NR-23, NR-25, NR-26, ABNT NBR ISO 12100, ISO 13849-1/-2, ISO 13850, ISO 14119, ISO 14120, ISO 13857, ISO 14118, ABNT NBR IEC 60204-1, ABNT NBR 5410, IEC 60529, EMC, ISO 20816, ISO 13373, metrologia/calibração, LGPD quando houver pessoas e acessibilidade/usabilidade. MVP do núcleo não significa todos os equipamentos presentes: MVP 0.1 prova bancada segura e linha de base; MVP 0.2 experimento defensável com cartuchos, repetição e diagnóstico cego; v1.0 apresentação/defesa. ECU, duto, joystick, Antminer e aplauso são módulos/melhorias por configuração. Próximo passo: ficha de medição + inventário de riscos + lista mínima do núcleo.
+
+## Atualização 2026-12-19 — ficha de medição e inventário de riscos
+
+Criada pasta `07-medicao-e-riscos/` no ZIP único: ficha detalhada para motor/controlador, transmissão/eixo/UCP205/6305, base/guarda/carga/ergonomia, ESP32/celular/instrumentação, módulo ECU, módulo ar/duto, HMI/rede/servidor, elétrica/segurança e processos do SENAI; inventário inicial com 35 riscos, severidade/probabilidade, normas, controles e ações; CSVs preenchíveis de medição e riscos prioritários. Riscos que bloqueiam energizar o MVP: guarda/distâncias, partida inesperada, tempo de parada, elétrica/incêndio, sobrevelocidade, projeção de massa, energia da mola/alavanca, software comandando segurança, público/cabos e manutenção sem bloqueio.
+
+## Atualização 2026-12-19 — pacote de melhorias completas + ESP32 vs Phyphox
+
+Criada pasta `08-melhorias-completas/` com:
+
+- Matriz de riscos RPN e lista go/no-go bloqueante.
+- Checklist operacional NR-12.
+- Protocolo experimental (MVP 0.1/0.2/v1.0) com diagnóstico cego e matriz de confusão.
+- Memorial de frequências do 6305.
+- Ficha metrológica ampliada.
+- Análise de repositórios open-source para vibração/FFT no ESP32 (esp-dsp, KISS_FFT, TinyML-Fan-Fault-Detection, MPU6050_VIBRATIONRMS, Stick-CPlus Vibration Analyser, phyphox-arduino, etc.) e roadmap híbrido: Phyphox como canal auxiliar; ESP32 + acelerômetro dedicado (≥1 kHz + FFT local) como canal principal de maior confiabilidade.
+- Esqueleto de firmware e contratos dos módulos opcionais.
+
+**Próximos passos recomendados:**
+1. Executar checklist go/no-go e fechar riscos bloqueantes antes de energizar.
+2. Medir geometria real do 6305 e recalcular BPFO/BPFI.
+3. Montar MPU6050/ADXL345 no ESP32; validar amostragem e FFT; comparar com Phyphox.
+4. Rodar linha de base (MVP 0.1) e depois cartuchos conhecidos com diagnóstico cego (MVP 0.2).

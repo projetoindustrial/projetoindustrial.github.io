@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 1680 1188">
+<defs>
+        <marker id="arr" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#111"/></marker>
+        <marker id="arr2" markerWidth="8" markerHeight="8" refX="1" refY="4" orient="auto"><path d="M8,0 L0,4 L8,8 z" fill="#111"/></marker>
+        <pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="10" height="10" fill="#eef3f7"/><line x1="0" y1="0" x2="0" y2="10" stroke="#7d8b99" stroke-width="1.2"/></pattern>
+        <style>
+        text{font-family:Arial,Helvetica,sans-serif;fill:#111}.title{font-size:34px;font-weight:700}.subtitle{font-size:17px;fill:#444}.view{font-size:22px;font-weight:700}.lab{font-size:16px}.small{font-size:14px}.dim{font-size:15px;font-weight:600}.note{font-size:15px}.warn{font-size:16px;font-weight:700;fill:#9b1c1c}
+        .obj{fill:#f7fafc;stroke:#111;stroke-width:2.4}.obj2{fill:#dbeafe;stroke:#111;stroke-width:2}.obj3{fill:#dcfce7;stroke:#111;stroke-width:2}.obj4{fill:#fef3c7;stroke:#111;stroke-width:2}.guard{fill:rgba(56,189,248,.13);stroke:#0369a1;stroke-width:2;stroke-dasharray:9 6}.hidden{fill:none;stroke:#555;stroke-width:1.4;stroke-dasharray:7 6}.center{stroke:#b91c1c;stroke-width:1.3;stroke-dasharray:18 6 3 6}.thin{stroke:#333;stroke-width:1.2}.dimline{stroke:#111;stroke-width:1.25}.ext{stroke:#666;stroke-width:.9}
+        </style></defs>
+<rect x="28.0" y="28.0" width="1624.0" height="1132.0" fill="white" stroke="#111" stroke-width="2.5"/>
+<text x="55.0" y="78.0" class="title" text-anchor="start">ATIVO VIVO UPCYCLE</text>
+<text x="55.0" y="106.0" class="subtitle" text-anchor="start">Folha 4 — Corte do cartucho 6305, bucha e alavanca de carga</text>
+<text x="55.0" y="132.0" class="small" text-anchor="start">Unidade: mm · Projeção: 1º diedro · Desenho de referência para fabricação assistida — confirmar peças reais antes de cortar/usinar</text>
+<rect x="1180.0" y="1018.0" width="445.0" height="125.0" fill="white" stroke="#111" stroke-width="2"/>
+<line x1="1180.0" y1="1049.0" x2="1625.0" y2="1049.0" class="thin"/>
+<line x1="1180.0" y1="1080.0" x2="1625.0" y2="1080.0" class="thin"/>
+<line x1="1180.0" y1="1111.0" x2="1625.0" y2="1111.0" class="thin"/>
+<line x1="1465.0" y1="1018.0" x2="1465.0" y2="1143.0" class="thin"/>
+<text x="1192.0" y="1040.0" class="small" text-anchor="start">Projeto integrador SENAI Petroquímica</text>
+<text x="1192.0" y="1071.0" class="lab" text-anchor="start">Bancada upcycle de rolamentos</text>
+<text x="1192.0" y="1102.0" class="small" text-anchor="start">Rev. A — 2026-12-19</text>
+<text x="1192.0" y="1133.0" class="small" text-anchor="start">Não liberar sem medir peças</text>
+<text x="1480.0" y="1040.0" class="lab" text-anchor="start">Folha 4/5</text>
+<text x="1480.0" y="1071.0" class="small" text-anchor="start">Formato A3</text>
+<text x="1480.0" y="1102.0" class="small" text-anchor="start">Escala indicada</text>
+<text x="1480.0" y="1133.0" class="small" text-anchor="start">Cotas em mm</text>
+<text x="105.0" y="175.0" class="view" text-anchor="start">CORTE LONGITUDINAL DO CARTUCHO — escala ampliada</text>
+<line x1="180.0" y1="470.0" x2="900.0" y2="470.0" class="center"/>
+<rect x="240.0" y="430.0" width="560.0" height="80.0" fill="url(#hatch)" stroke="#111" stroke-width="2"/>
+<rect x="140.0" y="420.0" width="100.0" height="100.0" fill="url(#hatch)" stroke="#111" stroke-width="2"/>
+<rect x="462.0" y="394.0" width="24.0" height="152.0" class="obj3"/>
+<rect x="462.0" y="420.0" width="120.0" height="100.0" class="obj3"/>
+<rect x="462.0" y="430.0" width="120.0" height="80.0" fill="white" stroke="#111" stroke-width="1.2"/>
+<rect x="486.0" y="398.0" width="68.0" height="144.0" class="obj4"/>
+<rect x="486.0" y="346.0" width="68.0" height="52.0" class="obj4"/>
+<rect x="486.0" y="542.0" width="68.0" height="52.0" class="obj4"/>
+<circle cx="504.0" cy="372.0" r="10.4" class="obj" fill="white"/>
+<circle cx="504.0" cy="568.0" r="10.4" class="obj" fill="white"/>
+<circle cx="520.0" cy="372.0" r="10.4" class="obj" fill="white"/>
+<circle cx="520.0" cy="568.0" r="10.4" class="obj" fill="white"/>
+<circle cx="536.0" cy="372.0" r="10.4" class="obj" fill="white"/>
+<circle cx="536.0" cy="568.0" r="10.4" class="obj" fill="white"/>
+<rect x="432.0" y="278.0" width="176.0" height="68.0" fill="url(#hatch)" stroke="#111" stroke-width="2"/>
+<rect x="432.0" y="594.0" width="176.0" height="68.0" fill="url(#hatch)" stroke="#111" stroke-width="2"/>
+<rect x="432.0" y="346.0" width="20.0" height="248.0" fill="url(#hatch)" stroke="#111" stroke-width="2"/>
+<rect x="588.0" y="346.0" width="20.0" height="248.0" fill="url(#hatch)" stroke="#111" stroke-width="2"/>
+<line x1="240.0" y1="470.0" x2="800.0" y2="470.0" class="thin" stroke-dasharray="8 5"/>
+<circle cx="456.0" cy="310.0" r="8.0" class="obj" fill="white"/>
+<circle cx="456.0" cy="630.0" r="8.0" class="obj" fill="white"/>
+<circle cx="584.0" cy="310.0" r="8.0" class="obj" fill="white"/>
+<circle cx="584.0" cy="630.0" r="8.0" class="obj" fill="white"/>
+<rect x="582.0" y="406.0" width="20.0" height="128.0" class="obj2"/>
+<circle cx="632.0" cy="470.0" r="12.0" class="obj2"/>
+<line x1="432.0" y1="278.0" x2="432.0" y2="233.0" class="ext"/>
+<line x1="608.0" y1="278.0" x2="608.0" y2="233.0" class="ext"/>
+<line x1="432.0" y1="225.0" x2="608.0" y2="225.0" class="dimline" marker-end="url(#arr)"/>
+<line x1="608.0" y1="225.0" x2="432.0" y2="225.0" class="dimline" marker-end="url(#arr)"/>
+<rect x="478.0" y="203.0" width="84.0" height="20.0" fill="white" stroke="none"/>
+<text x="520.0" y="218.0" class="dim" text-anchor="middle">CARCAÇA 44</text>
+<line x1="486.0" y1="346.0" x2="486.0" y2="273.0" class="ext"/>
+<line x1="554.0" y1="346.0" x2="554.0" y2="273.0" class="ext"/>
+<line x1="486.0" y1="265.0" x2="554.0" y2="265.0" class="dimline" marker-end="url(#arr)"/>
+<line x1="554.0" y1="265.0" x2="486.0" y2="265.0" class="dimline" marker-end="url(#arr)"/>
+<rect x="478.0" y="243.0" width="84.0" height="20.0" fill="white" stroke="none"/>
+<text x="520.0" y="258.0" class="dim" text-anchor="middle">6305 LARG. 17</text>
+<line x1="462.0" y1="546.0" x2="462.0" y2="703.0" class="ext"/>
+<line x1="582.0" y1="546.0" x2="582.0" y2="703.0" class="ext"/>
+<line x1="462.0" y1="695.0" x2="582.0" y2="695.0" class="dimline" marker-end="url(#arr)"/>
+<line x1="582.0" y1="695.0" x2="462.0" y2="695.0" class="dimline" marker-end="url(#arr)"/>
+<rect x="480.0" y="673.0" width="84.0" height="20.0" fill="white" stroke="none"/>
+<text x="522.0" y="688.0" class="dim" text-anchor="middle">BUCHA 30</text>
+<line x1="462.0" y1="546.0" x2="462.0" y2="663.0" class="ext"/>
+<line x1="486.0" y1="546.0" x2="486.0" y2="663.0" class="ext"/>
+<line x1="462.0" y1="655.0" x2="486.0" y2="655.0" class="dimline" marker-end="url(#arr)"/>
+<line x1="486.0" y1="655.0" x2="462.0" y2="655.0" class="dimline" marker-end="url(#arr)"/>
+<rect x="432.0" y="633.0" width="84.0" height="20.0" fill="white" stroke="none"/>
+<text x="474.0" y="648.0" class="dim" text-anchor="middle">6</text>
+<line x1="432.0" y1="346.0" x2="383.0" y2="346.0" class="ext"/>
+<line x1="432.0" y1="594.0" x2="383.0" y2="594.0" class="ext"/>
+<line x1="375.0" y1="346.0" x2="375.0" y2="594.0" class="dimline" marker-end="url(#arr)"/>
+<line x1="375.0" y1="594.0" x2="375.0" y2="346.0" class="dimline" marker-end="url(#arr)"/>
+<rect x="364.0" y="428.0" width="22.0" height="84.0" fill="white" stroke="none"/>
+<text x="375.0" y="470.0" class="dim" text-anchor="middle" transform="rotate(-90 375.0 470.0)">Ø62 H7</text>
+<line x1="582.0" y1="420.0" x2="673.0" y2="420.0" class="ext"/>
+<line x1="582.0" y1="520.0" x2="673.0" y2="520.0" class="ext"/>
+<line x1="665.0" y1="420.0" x2="665.0" y2="520.0" class="dimline" marker-end="url(#arr)"/>
+<line x1="665.0" y1="520.0" x2="665.0" y2="420.0" class="dimline" marker-end="url(#arr)"/>
+<rect x="654.0" y="428.0" width="22.0" height="84.0" fill="white" stroke="none"/>
+<text x="665.0" y="470.0" class="dim" text-anchor="middle" transform="rotate(-90 665.0 470.0)">Ø25 k5*</text>
+<line x1="800.0" y1="430.0" x2="733.0" y2="430.0" class="ext"/>
+<line x1="800.0" y1="510.0" x2="733.0" y2="510.0" class="ext"/>
+<line x1="725.0" y1="430.0" x2="725.0" y2="510.0" class="dimline" marker-end="url(#arr)"/>
+<line x1="725.0" y1="510.0" x2="725.0" y2="430.0" class="dimline" marker-end="url(#arr)"/>
+<rect x="714.0" y="428.0" width="22.0" height="84.0" fill="white" stroke="none"/>
+<text x="725.0" y="470.0" class="dim" text-anchor="middle" transform="rotate(-90 725.0 470.0)">Ø20</text>
+<line x1="432.0" y1="278.0" x2="323.0" y2="278.0" class="ext"/>
+<line x1="432.0" y1="662.0" x2="323.0" y2="662.0" class="ext"/>
+<line x1="315.0" y1="278.0" x2="315.0" y2="662.0" class="dimline" marker-end="url(#arr)"/>
+<line x1="315.0" y1="662.0" x2="315.0" y2="278.0" class="dimline" marker-end="url(#arr)"/>
+<rect x="304.0" y="428.0" width="22.0" height="84.0" fill="white" stroke="none"/>
+<text x="315.0" y="470.0" class="dim" text-anchor="middle" transform="rotate(-90 315.0 470.0)">96</text>
+<line x1="476.0" y1="394.0" x2="170.0" y2="285.0" class="thin" marker-end="url(#arr)"/>
+<text x="178.0" y="290.0" class="lab" text-anchor="start">flange bucha Ø38 × 6</text>
+<line x1="520.0" y1="346.0" x2="760.0" y2="300.0" class="thin" marker-end="url(#arr)"/>
+<text x="768.0" y="305.0" class="lab" text-anchor="start">anel externo 6305 Ø62</text>
+<line x1="592.0" y1="594.0" x2="790.0" y2="650.0" class="thin" marker-end="url(#arr)"/>
+<text x="798.0" y="655.0" class="lab" text-anchor="start">tampa/retenção axial</text>
+<line x1="440.0" y1="630.0" x2="150.0" y2="700.0" class="thin" marker-end="url(#arr)"/>
+<text x="158.0" y="705.0" class="lab" text-anchor="start">carcaça bipartida 96 × 96 × 44</text>
+<text x="105.0" y="760.0" class="small" text-anchor="start">* Ø25 k5 é referência inicial para anel interno girante; confirmar com fabricante do 6305 e processo de montagem.</text>
+<text x="1010.0" y="175.0" class="view" text-anchor="start">ALAVANCA DE CARGA — vista frontal</text>
+<rect x="1352.3" y="461.0" width="29.4" height="262.5" class="obj2"/>
+<line x1="1083.5" y1="461.0" x2="1398.5" y2="461.0" class="thin" stroke="#92400e" stroke-width="7"/>
+<circle cx="1367.0" cy="461.0" r="11.0" class="obj4"/>
+<circle cx="1283.0" cy="461.0" r="9.0" class="obj4"/>
+<circle cx="1115.0" cy="461.0" r="9.0" class="obj4"/>
+<line x1="1283.0" y1="461.0" x2="1283.0" y2="562.9" class="thin" stroke-width="5"/>
+<rect x="1259.9" y="562.9" width="46.2" height="100.8" class="obj4"/>
+<polyline points="1102.0,461.0 1128.0,466.2 1102.0,471.5 1128.0,476.8 1102.0,482.0 1128.0,487.2 1102.0,492.5 1128.0,497.8 1102.0,503.0 1128.0,508.2 1102.0,513.5 1128.0,518.8 1102.0,524.0 1128.0,529.2 1102.0,534.5" fill="none" stroke="#111" stroke-width="2.5"/>
+<rect x="1078.2" y="534.5" width="73.5" height="18.9" class="obj2"/>
+<text x="1115.0" y="419.0" class="lab" text-anchor="middle">MOLA/CÉLULA ↓ F</text>
+<text x="1283.0" y="419.0" class="lab" text-anchor="middle">CARGA ↓ 3F</text>
+<text x="1367.0" y="419.0" class="lab" text-anchor="middle">PIVÔ</text>
+<line x1="1115.0" y1="461.0" x2="1115.0" y2="605.5" class="ext"/>
+<line x1="1283.0" y1="461.0" x2="1283.0" y2="605.5" class="ext"/>
+<line x1="1115.0" y1="597.5" x2="1283.0" y2="597.5" class="dimline" marker-end="url(#arr)"/>
+<line x1="1283.0" y1="597.5" x2="1115.0" y2="597.5" class="dimline" marker-end="url(#arr)"/>
+<rect x="1157.0" y="575.5" width="84.0" height="20.0" fill="white" stroke="none"/>
+<text x="1199.0" y="590.5" class="dim" text-anchor="middle">160</text>
+<line x1="1283.0" y1="461.0" x2="1283.0" y2="605.5" class="ext"/>
+<line x1="1367.0" y1="461.0" x2="1367.0" y2="605.5" class="ext"/>
+<line x1="1283.0" y1="597.5" x2="1367.0" y2="597.5" class="dimline" marker-end="url(#arr)"/>
+<line x1="1367.0" y1="597.5" x2="1283.0" y2="597.5" class="dimline" marker-end="url(#arr)"/>
+<rect x="1283.0" y="575.5" width="84.0" height="20.0" fill="white" stroke="none"/>
+<text x="1325.0" y="590.5" class="dim" text-anchor="middle">80</text>
+<line x1="1115.0" y1="461.0" x2="1115.0" y2="642.2" class="ext"/>
+<line x1="1367.0" y1="461.0" x2="1367.0" y2="642.2" class="ext"/>
+<line x1="1115.0" y1="634.2" x2="1367.0" y2="634.2" class="dimline" marker-end="url(#arr)"/>
+<line x1="1367.0" y1="634.2" x2="1115.0" y2="634.2" class="dimline" marker-end="url(#arr)"/>
+<rect x="1199.0" y="612.2" width="84.0" height="20.0" fill="white" stroke="none"/>
+<text x="1241.0" y="627.2" class="dim" text-anchor="middle">240</text>
+<line x1="1367.0" y1="562.9" x2="1427.5" y2="562.9" class="ext"/>
+<line x1="1367.0" y1="461.0" x2="1427.5" y2="461.0" class="ext"/>
+<line x1="1419.5" y1="562.9" x2="1419.5" y2="461.0" class="dimline" marker-end="url(#arr)"/>
+<line x1="1419.5" y1="461.0" x2="1419.5" y2="562.9" class="dimline" marker-end="url(#arr)"/>
+<rect x="1408.5" y="469.9" width="22.0" height="84.0" fill="white" stroke="none"/>
+<text x="1419.5" y="511.9" class="dim" text-anchor="middle" transform="rotate(-90 1419.5 511.9)">97</text>
+<rect x="1010.0" y="760.0" width="600.0" height="154.0" fill="#fffbeb" stroke="#92400e" stroke-width="1.6"/>
+<text x="1024.0" y="784.0" class="view" text-anchor="start">CARGA RADIAL</text>
+<text x="1024.0" y="812.0" class="note" text-anchor="start">Relação geométrica: 240/80 = 3,0.</text>
+<text x="1024.0" y="836.0" class="note" text-anchor="start">Força na mola para 250 N no cartucho: aprox. 83 N.</text>
+<text x="1024.0" y="860.0" class="note" text-anchor="start">Calibrar com célula de carga/massas; atrito das guias entra na calibração.</text>
+<text x="1024.0" y="884.0" class="note" text-anchor="start">Batente mecânico em 250 N e trava da alavanca para troca do cartucho.</text>
+<text x="1024.0" y="908.0" class="note" text-anchor="start">Cartucho flutua em braços articulados/flexuras; não parafusar rígido à base.</text>
+<rect x="105.0" y="820.0" width="760.0" height="130.0" fill="#fffbeb" stroke="#92400e" stroke-width="1.6"/>
+<text x="119.0" y="844.0" class="view" text-anchor="start">CARTUCHO</text>
+<text x="119.0" y="872.0" class="note" text-anchor="start">6305 nominal: 25 × 62 × 17 mm. Confirmar fabricante, folga interna e geometria.</text>
+<text x="119.0" y="896.0" class="note" text-anchor="start">Carcaça: furo Ø62 H7 inicial; retenção axial dos dois lados sem esmagar o rolamento.</text>
+<text x="119.0" y="920.0" class="note" text-anchor="start">Bucha: furo Ø20 deslizante controlado; externo Ø25; flange Ø38 × 6; marca angular.</text>
+<text x="119.0" y="944.0" class="note" text-anchor="start">Sensores: knock em face plana com torque registrado; temperatura próxima ao anel externo.</text>
+</svg>

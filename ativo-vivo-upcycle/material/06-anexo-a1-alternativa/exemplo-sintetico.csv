@@ -1,0 +1,11 @@
+condicao,repeticao,tempo_s,nivel_real_cm,leitura_manometro_cm,observacao
+linha_limpa,1,0,40.0,20.0,EXEMPLO SINTETICO - so para testar o script
+linha_limpa,1,10,36.0,18.0,
+linha_limpa,1,20,32.0,16.0,
+linha_limpa,1,30,28.0,14.0,
+linha_limpa,1,40,24.0,12.0,
+aquecimento_referencia,1,0,40.0,20.0,EXEMPLO SINTETICO - indicado sobe enquanto real cai
+aquecimento_referencia,1,10,36.0,20.5,
+aquecimento_referencia,1,20,32.0,21.0,
+aquecimento_referencia,1,30,28.0,20.0,
+aquecimento_referencia,1,40,24.0,17.0,

@@ -1,4 +1,4 @@
-49804303d3ccdeda26ec67467ccce0dc78331f198250f6224dfc5e808b95fa82  ./00-LEIA_ME.md
+f0e1577342009742080b9b9e85485a09d985f17fe972562ba5c5f5334010ecbe  ./00-LEIA_ME.md
 252f54dcf783d613697783ac2674ca7c04dea2955f84a380d5917383a893a504  ./01-listas-e-escolha/01-lista-48-ideias.md
 21225afebcdf9c918f320d6f6e023e8a14696ec4da1987766cfa13060af5f256  ./01-listas-e-escolha/02-lista2-por-repositorio-site.md
 c0f79da8d67a0780da8428192eea5991dc4a559d67681a8b09265735c147b260  ./01-listas-e-escolha/03-ranking-revisado-e-proposta-a1.md
@@ -44,7 +44,7 @@ b79b77071cacf7f9998428524e436c4e3df58330bfee6156f8d6c1f25437971a  ./08-melhorias
 13a4a07f9bf31bdb4f74d45a0e99127caa876fd9333a2e34d8cdba8e48d4cdd2  ./08-melhorias-completas/06-instrumentacao-esp32-vs-phyphox.md
 d431585724e2ed310294b99adeff62b3279d15051f43717431ff59b1a03c8e85  ./08-melhorias-completas/07-esqueleto-firmware-esp32.md
 bd0e61fdf83ab3223f195ba6172f18596f5847331b60cf726676573283a552ae  ./08-melhorias-completas/08-interfaces-modulos-opcionais.md
-c9756841cffd4b884c975aff00e8910bceb4079eb988d1e5cfa02a144289018d  ./08-melhorias-completas/09-referencias.md
+51c8f279c1912992311ae4f8d78e26a8b59b33f0de686db7b51941ed1975c7ee  ./08-melhorias-completas/09-referencias.md
 db48a9ca11179a56f6c0e75d29188b5e24380cba46755265faee0df179f983c3  ./09-auditoria/auditoria_2026-12-19_v1.md
 5704eb44637928870c7ea6d0695680aa32df29ee20d7337cc0d2225c43882905  ./09-auditoria/auditoria_2026-12-20_v2.md
 e4d5d8fb7458e24dba764942ab7f228e19551a34b7b9cc476bc0b614e3f44160  ./09-auditoria/auditoria_2026-12-20_v3.md
@@ -53,5 +53,5 @@ d0f0a1ce7f940d096920ad0bf4725aa9e0ac2e13eda35729b9791e817461f2fe  ./10-modo-conc
 f70099f83d2096f55f57a0a70bf3152e7499b5db23f842ef0db7a003d724fe51  ./10-modo-conceito/02-sprints.md
 9a091f2cb7080323cb01e0cd077d3fb3af7187f5e9e72b94a2420ed40e8be1c9  ./10-modo-conceito/resultados.json
 81905d8b7372dbf790c44b283444a4e3e1832c4b419746d79882a0c920715edf  ./10-modo-conceito/simulacao_deteccao_sintetica.py
-8bda4b90261365e4a7c61a6aa58c465dbae47510d8253717efe70cc07426533e  ./HANDOFF.md
+411e32d7264d8c3e564896ad8623d5df1de2cacbbcd1a1aa57a0661ac20ee2a7  ./HANDOFF.md
 b855c9f5c00810dfb9c70956df2487289900dc264b1b28c7d191d7cab6264687  ./motor

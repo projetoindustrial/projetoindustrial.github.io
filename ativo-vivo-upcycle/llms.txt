@@ -15,6 +15,8 @@
 - [Matriz de riscos](https://github.com/projetoindustrial/projetoindustrial.github.io/blob/main/ativo-vivo-upcycle/material/08-melhorias-completas/01-matriz-riscos-e-plano-acao.md) e [checklist NR-12](https://github.com/projetoindustrial/projetoindustrial.github.io/blob/main/ativo-vivo-upcycle/material/08-melhorias-completas/02-checklist-nr12-go-no-go.md)
 - [Auditoria v2](https://github.com/projetoindustrial/projetoindustrial.github.io/blob/main/ativo-vivo-upcycle/material/09-auditoria/auditoria_2026-12-20_v2.md): estado dos achados
 
+- [Fontes e atribuições](https://github.com/projetoindustrial/projetoindustrial.github.io/blob/main/ativo-vivo-upcycle/FONTES-E-ATRIBUICOES.md): origem de cada dado, sem reivindicação de licença
+
 ## Limites
 - Projeto sem fim comercial; nada foi testado em hardware.
 - A geometria do rolamento depende do fabricante e precisa ser confirmada no rolamento real.

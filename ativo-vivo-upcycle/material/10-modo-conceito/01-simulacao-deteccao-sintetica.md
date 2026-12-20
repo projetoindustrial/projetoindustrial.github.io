@@ -1,5 +1,7 @@
 # Simulação sintética de detecção — espectro bruto x envelope
 
+> **Atualização (S2):** a leitura sobre o espectro bruto a 1 kHz foi revista em `03-simulacao-sensibilidade.md`; ela vale só para rotação moderada e defeito severo.
+
 **Dados 100% sintéticos.** Nenhum valor aqui vem de ensaio. O objetivo é testar a lógica do conceito (taxa de amostragem e método de análise), não prever uma máquina real.
 
 ## Método

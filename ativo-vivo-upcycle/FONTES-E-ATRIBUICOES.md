@@ -57,6 +57,12 @@ Phyphox (aplicativo; titular a confirmar); Antminer (Bitmain); Speeduino; rusEFI
 | SciPy 1.18.1 (versão no ambiente) | filtros e FFT na simulação | BSD-3-Clause |
 | API do GitHub | publicação | termos do GitHub |
 
+## 6b. Métodos estatísticos citados (S3)
+Citados como referência de método; nenhum texto foi reproduzido.
+- Wilson, E. B. (1927). Probable inference, the law of succession, and statistical inference. Journal of the American Statistical Association, 22(158), 209-212. Uso: intervalo de confiança de proporções.
+- Hanley, J. A.; Lippman-Hand, A. (1983). If nothing goes wrong, is everything all right? JAMA, 249(13), 1743-1745. Uso: regra dos três.
+- Fisher, R. A. (1936). The use of multiple measurements in taxonomic problems. Annals of Eugenics, 7(2), 179-188. Uso: análise discriminante linear.
+
 ## 7. Dados sintéticos
 A simulação (`material/10-modo-conceito/`) e o `exemplo-sintetico.csv` são do próprio projeto e não vêm de medição nem de fonte externa. As premissas do modelo (ressonância, amortecimento, ruído, escala de severidade) são hipóteses sem fonte e estão listadas nos limites do documento da simulação.
 

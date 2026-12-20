@@ -209,7 +209,7 @@ Com rotação do eixo \(f_r\), número de elementos \(N\), diâmetro do elemento
 
 - BPFO = \((N/2) f_r [1 - (d/D)\cos\theta]\)
 - BPFI = \((N/2) f_r [1 + (d/D)\cos\theta]\)
-- BSF = \((D/2d) f_r [1 - (d/D)^2\cos^2\theta]\)
+- BSF = \((D/2d) f_r [1 - (d/D)^2\cos^2\theta]\) (giro da esfera; a ficha NTN-SNR chama de BSF o dobro desse valor)
 - FTF = \((1/2) f_r [1 - (d/D)\cos\theta]\)
 
 As linhas calculadas são previsão, não prova. A prova vem da repetição, dos harmônicos, da mudança com rotação e carga, e da comparação com o rolamento saudável.

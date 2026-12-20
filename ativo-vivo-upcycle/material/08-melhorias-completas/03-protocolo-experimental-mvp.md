@@ -1,5 +1,7 @@
 # Protocolo experimental — MVP 0.1 → 0.2 → v1.0
 
+> **Modo conceito (2026-12-20):** o projeto é somente conceito; não há hardware nem ensaio previsto. Este documento descreve como seria feito, não é tarefa em andamento. Ver `10-modo-conceito/00-premissas-modo-conceito.md`.
+
 **Pergunta principal:**  
 Qual canal de baixo custo detecta e classifica corretamente uma condição anormal de rolamento mais cedo, com menos falso alarme, quando confrontado com uma verdade independente conhecida?
 
@@ -146,3 +148,5 @@ Preferir CSV + pasta de arquivos brutos com o mesmo `ensaio_id`.
 - Revelar a condição ao analista antes do diagnóstico cego.
 - Confiar só no celular sem verificar taxa de amostragem e montagem.
 - Energizar sem checklist go/no-go.
+
+**Referências:** ver `09-referencias.md` (normas, folhas de dados e repositórios citados nesta pasta).

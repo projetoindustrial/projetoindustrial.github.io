@@ -2,6 +2,7 @@
 
 **Data:** 2026-12-19  
 **Decisão registrada:** núcleo fechado na Lista 2 — **rolamentos + manutenção**.  
+**Estado (2026-12-20):** projeto somente conceito, sem hardware nem ensaio previsto. Premissas e plano em `10-modo-conceito/`; auditorias em `09-auditoria/`; geometria do rolamento em `03-documentacao-tecnica/geometria-6305.json`.  
 **Regra daqui em diante:** manter **um único ZIP** com todo o material do projeto; novas versões substituem o pacote completo, sem espalhar ZIPs parciais.
 
 ## Comece por aqui

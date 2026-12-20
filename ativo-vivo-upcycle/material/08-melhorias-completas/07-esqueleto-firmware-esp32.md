@@ -1,5 +1,7 @@
 # Esqueleto de firmware ESP32 — núcleo seguro + vibração
 
+> **Modo conceito (2026-12-20):** o projeto é somente conceito; não há hardware nem ensaio previsto. Este documento descreve como seria feito, não é tarefa em andamento. Ver `10-modo-conceito/00-premissas-modo-conceito.md`.
+
 **Objetivo:** estrutura mínima para MVP 0.1/0.2 com estados seguros, telemetria, FFT e registro.  
 **Não é código de produção completo** — é o mapa de módulos e responsabilidades para implementar sobre Arduino ou ESP-IDF.
 
@@ -135,3 +137,5 @@ O firmware **não decide sozinho** “trocar rolamento”. Ele:
 - o **playbook humano** (ou regras transparentes no dashboard) fecha a decisão.
 
 Isso evita que software sem PL/SIL assuma função de segurança ou de diagnóstico final sem rastreabilidade.
+
+**Referências:** ver `09-referencias.md` (normas, folhas de dados e repositórios citados nesta pasta).

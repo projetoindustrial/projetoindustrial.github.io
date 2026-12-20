@@ -3,7 +3,7 @@
 Escopo: projeto somente conceito, sem hardware. Cada sprint termina com entrega verificável e atualiza HANDOFF e manifesto. Regras que valem em todas: toda afirmação com fonte; premissa sem fonte é rotulada como premissa; simulação não é dado real.
 
 ## Status
-S0, S1 e S2 concluídas (S2: `03-simulacao-sensibilidade.md`; S1: pasta 08 com fontes). Próxima: S3.
+S0, S1, S2 e S3 concluídas (S1: pasta 08 com fontes; S2: `03-simulacao-sensibilidade.md`; S3: `04-simulacao-confusao.md`). Próxima: S4.
 
 ## S0 — Fechamento da base
 - Mesclar o PR #32 (modo conceito e simulação v1).

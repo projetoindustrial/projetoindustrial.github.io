@@ -149,4 +149,8 @@ Preferir CSV + pasta de arquivos brutos com o mesmo `ensaio_id`.
 - Confiar só no celular sem verificar taxa de amostragem e montagem.
 - Energizar sem checklist go/no-go.
 
+## Versão em simulação (S3)
+
+O plano estatístico em simulação (número de ensaios, critério de aceite e matriz de confusão para H, pista externa, pista interna e desalinhamento) está em `../10-modo-conceito/04-simulacao-confusao.md`. As 3 a 5 repetições previstas aqui não sustentam taxa de falso alarme.
+
 **Referências:** ver `09-referencias.md` (normas, folhas de dados e repositórios citados nesta pasta).

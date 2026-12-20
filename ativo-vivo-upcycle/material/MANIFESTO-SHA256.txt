@@ -51,7 +51,7 @@ e4d5d8fb7458e24dba764942ab7f228e19551a34b7b9cc476bc0b614e3f44160  ./09-auditoria
 d0f0a1ce7f940d096920ad0bf4725aa9e0ac2e13eda35729b9791e817461f2fe  ./10-modo-conceito/00-premissas-modo-conceito.md
 9a035bc9a85c0817cb42023dc03823d5321818179c5b0d45253a263b21bc28a6  ./10-modo-conceito/01-simulacao-deteccao-sintetica.md
 c92844ae15207b782de2ea70208c57d8dd57b372d527b1a9a3b7c24285c76d31  ./10-modo-conceito/02-sprints.md
-8ab8dd40206d2707aa25cef3c9a9ae982620067784d2ebd68c6e90da562f29d9  ./10-modo-conceito/03-simulacao-sensibilidade.md
+3cb35c4902aaa9cd086bf07da9b5e55cf8a75ae1da0b7ec1b314ad53a0068a9b  ./10-modo-conceito/03-simulacao-sensibilidade.md
 9a091f2cb7080323cb01e0cd077d3fb3af7187f5e9e72b94a2420ed40e8be1c9  ./10-modo-conceito/resultados.json
 95c05a7feb73d69945d0a1acbf9c7dc2d47a8b3385a4fd05bb588aad5071b332  ./10-modo-conceito/resultados_sens_1.json
 594bcecb8d3f84a6342e65826b06895a35a92e9c712bfe39ff86bb646e0c48b8  ./10-modo-conceito/resultados_sens_2.json

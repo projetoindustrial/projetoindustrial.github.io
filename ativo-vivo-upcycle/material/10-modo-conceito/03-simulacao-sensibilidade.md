@@ -53,7 +53,7 @@ Variar o amortecimento (0,5 a 2 ms) mudou pouco o envelope a 10 kHz e o resultad
 | NSK 6305 (Dp estimado) | BPFI | 0.47 (0.38-0.57) | 1.00 (0.96-1.00) | 1.00 (0.96-1.00) | 1.00 (0.96-1.00) |
 
 ## Leitura
-1. **A conclusão da v1 sobre 1 kHz era frágil.** Naquela configuração (1.200 rpm, A >= 5) o espectro bruto a 1 kHz detectava bem. Nesta v2 ele cai com a rotação baixa: a 600 rpm, com A = 5, detecta só 21% (IC 14 a 30%) para pista externa e cerca de 55 a 59% para pista interna e esfera. Com A = 2 fica abaixo de 30% na maioria dos casos, exceto a 1.800 rpm em pista interna.
+1. **A conclusão da v1 sobre 1 kHz era frágil.** Naquela configuração (1.200 rpm, A >= 5) o espectro bruto a 1 kHz detectava bem. Nesta v2 ele cai com a rotação baixa: a 600 rpm, com A = 5, detecta só 21% (IC 14 a 30%) para pista externa e cerca de 55 a 59% para pista interna e esfera. Com A = 2 fica abaixo de 30% na maioria dos casos, exceto a 1.800 rpm, em pista interna (63%) e esfera (40%).
 2. **Envelope a 10 kHz** detectou 100% (IC 96 a 100%) em todas as combinações de defeito e rotação testadas com ressonância de 3 kHz e, para BPFO a 1.200 rpm, em ressonâncias de 1 a 3 kHz.
 3. **Envelope a 5 kHz** só resolve ressonâncias até cerca de 2 kHz; em 3 kHz já falha com A = 2 (detecção de 7 a 10%) e em 4,5 kHz ou mais não é observável.
 4. **Ressonância acima de cerca de 4 kHz** não foi detectada de forma confiável nem a 10 kHz (4,5 kHz: 0,11 a 0,40 com A = 2; 6 kHz: no máximo 0,19). A banda útil do envelope é limitada pelo Nyquist; cobrir esse caso exigiria taxa maior, que **não foi testada**.

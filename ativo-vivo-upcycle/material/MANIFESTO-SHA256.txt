@@ -48,7 +48,7 @@ db48a9ca11179a56f6c0e75d29188b5e24380cba46755265faee0df179f983c3  ./09-auditoria
 5704eb44637928870c7ea6d0695680aa32df29ee20d7337cc0d2225c43882905  ./09-auditoria/auditoria_2026-12-20_v2.md
 709cd26375f3dbfb56532acb02bc02a1960939540ab57b46ebea88dad8796a43  ./10-modo-conceito/00-premissas-modo-conceito.md
 d45dd781d656bda0d52a42f55c51624da57b2858ed4a3ca711f7e5a36d7a9c7e  ./10-modo-conceito/01-simulacao-deteccao-sintetica.md
-23fb02fae672ea20edf9d8e53828c81a0f68f5e4be1cf6ed04a4e0e0b6240c65  ./10-modo-conceito/02-sprints.md
+f70099f83d2096f55f57a0a70bf3152e7499b5db23f842ef0db7a003d724fe51  ./10-modo-conceito/02-sprints.md
 9a091f2cb7080323cb01e0cd077d3fb3af7187f5e9e72b94a2420ed40e8be1c9  ./10-modo-conceito/resultados.json
 d4db69690fb19b092711e7e044733c594007c90fbc4a94699afe40ba0c8b6978  ./10-modo-conceito/simulacao_deteccao_sintetica.py
 6be4a56cd9068ac1c1b77094fcd1e9f8f0f014970279902b8ece7b969f1afbc3  ./HANDOFF.md

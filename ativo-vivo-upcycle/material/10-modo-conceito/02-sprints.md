@@ -4,7 +4,7 @@ Escopo: projeto somente conceito, sem hardware. Cada sprint termina com entrega 
 
 ## S0 — Fechamento da base
 - Mesclar o PR #32 (modo conceito e simulação v1).
-- Revogar o token do GitHub exposto no chat e gerar outro (ação do autor).
+- Acesso ao repositório pela API com o token atual, mantido só em variável de ambiente e nunca gravado em arquivo.
 - Decidir o destino das branches já mescladas (apagar só com autorização).
 - Aceite: `main` com `10-modo-conceito/`; manifesto conferindo.
 

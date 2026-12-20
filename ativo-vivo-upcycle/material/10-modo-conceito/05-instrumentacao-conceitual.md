@@ -15,8 +15,8 @@ Modo conceito: não há compra nem ensaio. Esta página compara, por folha de da
 | Alimentação | VDD 2,375 a 3,46 V (S2) | VS 2,0 a 3,6 V; E/S de 1,7 V a VS (S3) | 2,1 a 3,6 V (S5) |
 | Interface | I²C até 400 kHz (S2) | SPI de 3 ou 4 fios e I²C (S3) | SPI até 10 MHz; I²C só em modo de um eixo e não recomendada (S5) |
 | FIFO | 1.024 bytes (S1) | 32 níveis (S3) | 3 KB (S5) |
-| Faixa de temperatura | -40 a +85 °C (S2) | -40 a +85 °C (S3) | -40 a +105 °C (S5) |
-| Situação do produto | fim de linha; a TDK recomenda o ICM-42670-P como substituto (S4) | em produção (S3) | em produção (S5) |
+| Faixa de temperatura | -40 a +85 °C (listagem da RS Components; folha não conferida) | -40 a +85 °C (S3) | -40 a +105 °C (S5) |
+| Situação do produto | fim de linha; a TDK recomenda o ICM-42670-P como substituto (S4) | em produção (S3) | situação não verificada |
 
 Celular com Phyphox: sem folha de dados do aparelho; a taxa e a banda do acelerômetro variam por modelo e sistema e não foram verificadas. Nenhuma taxa é assumida.
 

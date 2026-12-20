@@ -53,7 +53,7 @@ d0f0a1ce7f940d096920ad0bf4725aa9e0ac2e13eda35729b9791e817461f2fe  ./10-modo-conc
 1b0fe80192fc717892e34b19a88a852324e4ecc92aff6a9a4019c2a99b36b404  ./10-modo-conceito/02-sprints.md
 3cb35c4902aaa9cd086bf07da9b5e55cf8a75ae1da0b7ec1b314ad53a0068a9b  ./10-modo-conceito/03-simulacao-sensibilidade.md
 2a1b1f4636f385342cf867f4c2cca8105564655fa4153f01da28ae3d412ff213  ./10-modo-conceito/04-simulacao-confusao.md
-38554925e388ae1f8efbe29b2f0e3f3bc2c43b12ed655763a448c03b234a418e  ./10-modo-conceito/05-instrumentacao-conceitual.md
+6753e1960b1cb97a32c23bd0090a0e581f9b8ca0dd4fa88ff8acdc85e2969883  ./10-modo-conceito/05-instrumentacao-conceitual.md
 9a091f2cb7080323cb01e0cd077d3fb3af7187f5e9e72b94a2420ed40e8be1c9  ./10-modo-conceito/resultados.json
 22d7bd18e72ae911690141bd92cb6e5bff94d01975e14474edef2c7cff1a1629  ./10-modo-conceito/resultados_confusao.json
 95c05a7feb73d69945d0a1acbf9c7dc2d47a8b3385a4fd05bb588aad5071b332  ./10-modo-conceito/resultados_sens_1.json

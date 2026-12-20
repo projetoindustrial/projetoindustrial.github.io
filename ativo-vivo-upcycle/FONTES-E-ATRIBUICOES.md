@@ -22,6 +22,15 @@ Registro de onde vêm os dados, valores, nomes e ferramentas usados no projeto. 
 | IIS3DWB | banda de 6 kHz (-3 dB entre 5 e 6,3 kHz); ODR 26,667 kHz | 06-instrumentacao, 09-referencias | https://www.st.com/resource/en/datasheet/iis3dwb.pdf (DS12569) | STMicroelectronics |
 | UCP205 e polias | dimensões nominais de referência de projeto | 01-montagem-mecanica | do próprio projeto (sem fonte externa listada); a confirmar em catálogo do fabricante | — |
 
+### Sensores, atualização da S5 (`material/10-modo-conceito/05-instrumentacao-conceitual.md`)
+| Dado | Fonte | Titular | Observação |
+|---|---|---|---|
+| IIS3DWB: escalas, sensibilidade, ruído, banda, ODR, alimentação, SPI, FIFO, temperatura | https://www.st.com/resource/en/datasheet/iis3dwb.pdf (DS12569 Rev 8, original) | STMicroelectronics | lido no original |
+| ADXL345: sensibilidade, resolução, ruído, ODR, alimentação, interfaces, FIFO | https://www.analog.com/en/mems-and-sensors/imems-accelerometers/adxl345/products/product.html ; especificação reproduzida em https://wcm-cce.cldnet.analog.com/media/en/pcn/ADI_PCN_10_0327_Rev_A_ADXL345_Rev.%20B.doc ; Rev. E em https://people.ece.ubc.ca/edc/7660.jan2018/ADXL345.pdf | Analog Devices | cópias hospedadas por terceiros |
+| MPU-6050: alimentação, interface, banda e taxa do acelerômetro | PS-MPU-6000A-00 Rev 3.3 (cópias: https://datasheetq.com/pdf-html/140215/Unspecified/7page/MPU6050.html?lang=en ; https://zh.datasheetq.com/pdf-html/140215/Unspecified/13page/MPU6000.html?lang=zh) | InvenSense (TDK) | cópias de terceiros |
+| MPU-6050: sensibilidade por escala, FIFO, ADC de 16 bits | https://github.com/tuhde/Periph/wiki/MPU-6050 (resumo de terceiros); https://www.avnet.com/shop/apac/search/MPU-6050 | terceiros | não é o original do fabricante |
+| MPU-6050 em fim de linha; substituto recomendado ICM-42670-P | https://invensense.tdk.com/?p=559 | TDK InvenSense | página do fabricante |
+
 ## 3. Repositórios citados
 Citados como referência de leitura. Nenhum código foi copiado. Licença conforme a API do GitHub em 2026-12-20.
 

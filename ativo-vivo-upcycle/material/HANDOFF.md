@@ -142,3 +142,7 @@ Plano estatístico em simulação (`10-modo-conceito/04-simulacao-confusao.md`):
 ## Atualização 2026-12-20 — Sprint S4 concluída
 
 Página (`ativo-vivo-upcycle/index.html`): seletor de variante do rolamento (NTN-SNR 6305ZZ, 6305N e NSK com Dp estimado) com fonte exibida para cada conjunto de fatores; painel de detecção sintética (rotação, severidade e sensor) com os resultados da S3 e a tabela da S2, ambos com IC 95% e aviso de dados sintéticos; `main` e `h1`, foco visível por teclado, `aria-pressed` nos botões, regiões `aria-live` e espectro com `role=img`. Contrastes de texto conferidos (mínimo 4,55:1). Testado em DOM simulado (jsdom): 0 erros, sem recursos externos. Não testado em navegador real nem com leitor de tela. Próxima: S5 (instrumentação conceitual).
+
+## Atualização 2026-12-20 — Sprint S5 concluída
+
+Comparação de sensores por folha de dados (`10-modo-conceito/05-instrumentacao-conceitual.md`): MPU-6050 (banda de 260 Hz, taxa de 1 kHz, fim de linha segundo a TDK), ADXL345 (ODR até 3,2 kHz, banda de 1,6 kHz) e IIS3DWB (banda de 6 kHz, ODR de 26,667 kHz, lido no original da ST). Recomendação conceitual: ADXL345 para o núcleo; IIS3DWB para envelope. Celular: nenhuma taxa assumida. Preço e disponibilidade não verificados. Próxima: S6 (fechamento v1.0).

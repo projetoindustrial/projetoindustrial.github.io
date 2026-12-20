@@ -138,3 +138,7 @@ Sensibilidade da simulação (`10-modo-conceito/03-simulacao-sensibilidade.md`):
 ## Atualização 2026-12-20 — Sprint S3 concluída
 
 Plano estatístico em simulação (`10-modo-conceito/04-simulacao-confusao.md`): matriz de confusão para H, PE, PI e DES. Sensor de 1 kHz com espectro bruto: acerto de 52% a 71% com defeito fraco e de 69% a 98% com defeito forte; sensor de 10 kHz com envelope: 100%, resultado otimista por construção (ressonância conhecida, ruído branco). Plano: 100 ensaios por classe e condição, aceite com IC, relato completo. Próxima: S4 (widget e página).
+
+## Atualização 2026-12-20 — Sprint S4 concluída
+
+Página (`ativo-vivo-upcycle/index.html`): seletor de variante do rolamento (NTN-SNR 6305ZZ, 6305N e NSK com Dp estimado) com fonte exibida para cada conjunto de fatores; painel de detecção sintética (rotação, severidade e sensor) com os resultados da S3 e a tabela da S2, ambos com IC 95% e aviso de dados sintéticos; `main` e `h1`, foco visível por teclado, `aria-pressed` nos botões, regiões `aria-live` e espectro com `role=img`. Contrastes de texto conferidos (mínimo 4,55:1). Testado em DOM simulado (jsdom): 0 erros, sem recursos externos. Não testado em navegador real nem com leitor de tela. Próxima: S5 (instrumentação conceitual).

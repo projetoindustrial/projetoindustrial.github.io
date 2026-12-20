@@ -18,7 +18,7 @@
   .avu *{box-sizing:border-box}
   .avu-head{display:flex;justify-content:space-between;gap:14px;align-items:flex-start;margin-bottom:12px}
   .avu-kicker{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--hatch-widget-accent,#0f766e);font-weight:800}
-  .avu h2{margin:2px 0 4px;font-size:clamp(24px,4vw,42px);line-height:.98;letter-spacing:-.04em}
+  .avu h1{margin:2px 0 4px;font-size:clamp(24px,4vw,42px);line-height:.98;letter-spacing:-.04em}
   .avu-sub{margin:0;color:var(--hatch-widget-muted,#64748b);font-size:14px;line-height:1.45;max-width:720px}
   .avu-badge{flex:0 0 auto;padding:8px 10px;border:1px solid var(--hatch-widget-border,#cbd5e1);border-radius:999px;background:var(--hatch-widget-surface,#fff);font-size:12px;font-weight:800;color:var(--hatch-widget-muted,#64748b)}
   .avu-controls{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
@@ -69,24 +69,44 @@
   @keyframes avu-dash{to{stroke-dashoffset:-32}}
   @media(max-width:820px){.avu-metrics{grid-template-columns:repeat(3,minmax(0,1fr))}.avu-grid{grid-template-columns:1fr}.avu-flow{grid-template-columns:repeat(3,minmax(0,1fr))}.avu-node:nth-child(3)::after{display:none}.avu-sliders{grid-template-columns:1fr}.avu-head{display:block}.avu-badge{display:inline-block;margin-top:10px}}
   @media(max-width:520px){.avu{padding:10px;border-radius:18px}.avu-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.avu-flow{grid-template-columns:repeat(2,minmax(0,1fr))}.avu-node:nth-child(3)::after{display:block}.avu-node:nth-child(even)::after{display:none}.avu-controls button{flex:1 1 46%}}
+  .avu button:focus-visible,.avu input:focus-visible,.avu summary:focus-visible,.avu a:focus-visible{outline:3px solid var(--hatch-widget-accent,#0f766e);outline-offset:2px}
+  .avu a{color:var(--hatch-widget-accent,#0f766e);font-weight:700}
+  .avu-opts{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0 0 8px}
+  .avu-opts>b{font-size:12px;color:var(--hatch-widget-muted,#64748b);margin-right:4px}
+  .avu-det{padding:12px 14px}
+  .avu-detgrid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin:10px 0}
+  .avu-detcell{border:1px solid var(--hatch-widget-border,#cbd5e1);border-radius:14px;padding:9px;background:var(--hatch-widget-surface-muted,#eef2f7)}
+  .avu-detcell small{display:block;font-size:11px;color:var(--hatch-widget-muted,#64748b);font-weight:700}
+  .avu-detcell strong{display:block;font-size:20px;margin:2px 0}
+  .avu-detcell em{display:block;font-size:11px;font-style:normal;color:var(--hatch-widget-muted,#64748b)}
+  .avu-meter{height:6px;border-radius:4px;background:var(--hatch-widget-border,#cbd5e1);margin-top:6px;overflow:hidden}
+  .avu-meter i{display:block;height:100%;background:var(--hatch-widget-accent,#0f766e)}
+  .avu details{margin-top:8px;font-size:12px}
+  .avu summary{cursor:pointer;font-weight:800;padding:6px 0}
+  .avu table{border-collapse:collapse;width:100%;font-size:12px}
+  .avu th,.avu td{border:1px solid var(--hatch-widget-border,#cbd5e1);padding:5px 7px;text-align:left}
+  .avu th{background:var(--hatch-widget-surface-muted,#eef2f7)}
+  .avu-tscroll{overflow-x:auto}
+  @media(max-width:820px){.avu-detgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 
+<main>
 <div class="avu" id="avu-root">
   <div class="avu-head">
     <div>
       <div class="avu-kicker">Bancada física + gêmeo virtual</div>
-      <h2>Ativo Vivo Upcycle</h2>
+      <h1>Ativo Vivo Upcycle</h1>
       <p class="avu-sub">Motor de máquina de lavar, rolamento real, ECU programável, sensores automotivos, ventoinha e controladora Antminer, ESP32 e Phyphox trabalhando como um único ativo instrumentado.</p>
     </div>
     <div class="avu-badge">SIMULAÇÃO DO CONCEITO</div>
   </div>
 
-  <div class="avu-controls" aria-label="Cenários da bancada">
-    <button type="button" data-mode="healthy">Rolamento saudável</button>
-    <button type="button" data-mode="bpfo">Defeito pista externa</button>
-    <button type="button" data-mode="misalign">Desalinhamento</button>
-    <button type="button" data-mode="flow">Fluxo turbulento</button>
-    <button type="button" data-mode="clap">Palma / aplauso</button>
+  <div class="avu-controls" role="group" aria-label="Cenários da bancada">
+    <button type="button" data-mode="healthy" aria-pressed="false">Rolamento saudável</button>
+    <button type="button" data-mode="bpfo" aria-pressed="false">Defeito pista externa</button>
+    <button type="button" data-mode="misalign" aria-pressed="false">Desalinhamento</button>
+    <button type="button" data-mode="flow" aria-pressed="false">Fluxo turbulento</button>
+    <button type="button" data-mode="clap" aria-pressed="false">Palma / aplauso</button>
   </div>
 
   <div class="avu-sliders">
@@ -94,6 +114,13 @@
     <div class="avu-slider"><label>Carga radial <output id="avu-load-out"></output></label><input id="avu-load" type="range" min="0" max="100" step="5" aria-label="Carga radial"></div>
     <div class="avu-slider"><label>Ventoinha / damper <output id="avu-fan-out"></output></label><input id="avu-fan" type="range" min="0" max="100" step="5" aria-label="Ventoinha e damper"></div>
   </div>
+
+  <div class="avu-opts" role="group" aria-label="Variante do rolamento 6305"><b>Rolamento 6305:</b>
+    <button type="button" data-var="snr_zz" aria-pressed="true">NTN-SNR 6305ZZ</button>
+    <button type="button" data-var="snr_n" aria-pressed="false">NTN-SNR 6305N</button>
+    <button type="button" data-var="nsk" aria-pressed="false">NSK (Dp estimado)</button>
+  </div>
+  <p class="avu-note" id="avu-var-note" style="margin:0 2px 10px"></p>
 
   <section class="avu-panel" aria-label="Desenho da bancada">
     <div class="avu-panel-title">Bancada na mesa <span>mecânica · ar · eletrônica</span></div>
@@ -250,7 +277,7 @@
     </section>
     <section class="avu-panel" aria-label="Playbook">
       <div class="avu-panel-title">Playbook vivo <span>evidência → decisão</span></div>
-      <div class="avu-playbook">
+      <div class="avu-playbook" aria-live="polite">
         <div class="avu-status" id="avu-status">NORMAL</div>
         <h3 id="avu-diagnosis">Ativo saudável</h3>
         <p id="avu-action">Manter operação e registrar a linha de base.</p>
@@ -258,6 +285,26 @@
       </div>
     </section>
   </div>
+
+  <section class="avu-panel" aria-label="Detecção em simulação sintética">
+    <div class="avu-panel-title">Detecção em simulação sintética <span>dados sintéticos · sprints S2 e S3</span></div>
+    <div class="avu-det">
+      <div class="avu-opts" role="group" aria-label="Rotação da simulação"><b>Rotação:</b>
+        <button type="button" data-drpm="600" aria-pressed="false">600 rpm</button>
+        <button type="button" data-drpm="1200" aria-pressed="true">1.200 rpm</button>
+        <button type="button" data-drpm="1800" aria-pressed="false">1.800 rpm</button></div>
+      <div class="avu-opts" role="group" aria-label="Severidade do defeito"><b>Severidade:</b>
+        <button type="button" data-dsev="fraca" aria-pressed="false">fraca</button>
+        <button type="button" data-dsev="forte" aria-pressed="true">forte</button></div>
+      <div class="avu-opts" role="group" aria-label="Sensor idealizado"><b>Sensor:</b>
+        <button type="button" data-dcfg="b1" aria-pressed="true">1 kHz, espectro bruto</button>
+        <button type="button" data-dcfg="e10" aria-pressed="false">10 kHz, bruto + envelope</button></div>
+      <div class="avu-detgrid" id="avu-det-out" role="status" aria-live="polite"></div>
+      <details><summary>Pista externa por ressonância e sensor (1.200 rpm, severidade 5, amortecimento 1 ms)</summary>
+        <div class="avu-tscroll"><table id="avu-s2tab"></table></div></details>
+      <p class="avu-note">Classificador discriminante linear em quatro classes (saudável, pista externa, pista interna e desalinhamento), 100 simulações de treino e 100 de teste por classe, intervalo de confiança de 95% de Wilson. Dados 100% sintéticos: ressonância de 3 kHz conhecida e ruído branco são hipóteses sem fonte, então o resultado do sensor de 10 kHz é otimista por construção. O desalinhamento é só um aumento de 2x e 3x da rotação. Detalhes e limites: <a href="https://github.com/projetoindustrial/projetoindustrial.github.io/blob/main/ativo-vivo-upcycle/material/10-modo-conceito/04-simulacao-confusao.md">matriz de confusão</a> e <a href="https://github.com/projetoindustrial/projetoindustrial.github.io/blob/main/ativo-vivo-upcycle/material/10-modo-conceito/03-simulacao-sensibilidade.md">sensibilidade</a>.</p>
+    </div>
+  </section>
 
   <section class="avu-panel" aria-label="Fluxograma vivo">
     <div class="avu-panel-title">Fluxograma vivo <span>o sinal atravessa a bancada e volta como ajuste</span></div>
@@ -274,10 +321,18 @@
 
   <p class="avu-note">Desenho conceitual interativo. Os valores são simulados para mostrar a lógica da bancada; na montagem real, cada canal precisa de calibração, posição repetível e linha de base com rolamento saudável. Frequências do rolamento 6305 calculadas com os fatores publicados pela NTN-SNR para o 6305ZZ (7 esferas; outros fabricantes e modelos diferem). Desenho cotado, riscos e protocolo: <a href="https://github.com/projetoindustrial/projetoindustrial.github.io/tree/main/ativo-vivo-upcycle/material">material do projeto</a>. Origem dos dados: <a href="https://github.com/projetoindustrial/projetoindustrial.github.io/blob/main/ativo-vivo-upcycle/FONTES-E-ATRIBUICOES.md">fontes e atribuições</a>.</p>
 </div>
+</main>
 
 <script>
 (function(){
-  var defaults={mode:'healthy',rpm:1200,load:45,fan:28};
+  var VARS={
+    snr_zz:{n:'NTN-SNR 6305ZZ',f:{bpfo:2.574,bpfi:4.426,bsf:1.758,ftf:.368},txt:'7 esferas; fatores publicados pela NTN-SNR para o 6305ZZ.',url:'https://docs.rs-online.com/56a1/A700000014914301.pdf',lab:'ficha técnica SNR 6305ZZ'},
+    snr_n:{n:'NTN-SNR 6305N',f:{bpfo:2.542,bpfi:4.458,bsf:1.69,ftf:.363},txt:'7 esferas; fatores publicados pela NTN-SNR para o 6305N (aberto), cerca de 1,2% abaixo no BPFO.',url:'https://eshop.ntn-snr.com/en/product/6305N-SNR/6305N',lab:'página do produto 6305N'},
+    nsk:{n:'NSK 6305',f:{bpfo:3.051,bpfi:4.949,bsf:1.989,ftf:0.381},txt:'8 esferas e bola de 10,319 mm (publicados pela NSK); diâmetro primitivo de 43,5 mm é estimativa, então os fatores são calculados, não publicados.',url:'https://www.oss.nsk.com/6305c2-apn.html',lab:'folha NSK 6305'}
+  };
+  var CONF=[{"r":600,"s":"fraca","c":"b1","m":[[37,33,30,0],[34,21,45,0],[27,24,49,0],[0,0,0,100]]},{"r":600,"s":"fraca","c":"e10","m":[[99,1,0,0],[0,100,0,0],[0,0,100,0],[0,0,0,100]]},{"r":600,"s":"forte","c":"b1","m":[[51,28,21,0],[23,60,17,0],[21,12,67,0],[0,0,0,100]]},{"r":600,"s":"forte","c":"e10","m":[[100,0,0,0],[0,100,0,0],[0,0,100,0],[0,0,0,100]]},{"r":1200,"s":"fraca","c":"b1","m":[[39,31,30,0],[34,39,27,0],[23,17,60,0],[0,0,0,100]]},{"r":1200,"s":"fraca","c":"e10","m":[[100,0,0,0],[0,100,0,0],[0,0,100,0],[0,0,0,100]]},{"r":1200,"s":"forte","c":"b1","m":[[86,13,1,0],[16,84,0,0],[1,0,99,0],[0,0,0,100]]},{"r":1200,"s":"forte","c":"e10","m":[[100,0,0,0],[0,100,0,0],[0,0,100,0],[0,0,0,100]]},{"r":1800,"s":"fraca","c":"b1","m":[[52,30,18,0],[33,56,11,0],[17,7,76,0],[0,0,0,100]]},{"r":1800,"s":"fraca","c":"e10","m":[[100,0,0,0],[0,100,0,0],[0,0,100,0],[0,0,0,100]]},{"r":1800,"s":"forte","c":"b1","m":[[97,3,0,0],[4,96,0,0],[0,0,100,0],[0,0,0,100]]},{"r":1800,"s":"forte","c":"e10","m":[[100,0,0,0],[0,100,0,0],[0,0,100,0],[0,0,0,100]]}];
+  var S2=[[1000,[[1.0,0.96,1.0],[1.0,0.96,1.0],[1.0,0.96,1.0],[1.0,0.96,1.0]]],[2000,[[0.99,0.95,1.0],[0.99,0.95,1.0],[1.0,0.96,1.0],[1.0,0.96,1.0]]],[3000,[[0.7,0.6,0.78],[0.68,0.58,0.76],[0.88,0.8,0.93],[1.0,0.96,1.0]]],[4500,[[0.28,0.2,0.37],[0.33,0.25,0.43],null,[1.0,0.96,1.0]]],[6000,[[0.05,0.02,0.11],[0.11,0.06,0.19],null,[0.19,0.13,0.28]]]];
+  var defaults={mode:'healthy',rpm:1200,load:45,fan:28,variant:'snr_zz',drpm:1200,dsev:'forte',dcfg:'b1'};
   var bridge=window.hatchWidget||null;
   var state=bridge&&bridge.getState?bridge.getState(defaults):Object.assign({},defaults);
   var root=document.getElementById('avu-root');
@@ -291,6 +346,25 @@
     save(next);
   }
   root.querySelectorAll('[data-mode]').forEach(function(btn){btn.addEventListener('click',function(){setMode(btn.dataset.mode)})});
+  root.querySelectorAll('[data-var]').forEach(function(b){b.addEventListener('click',function(){save(Object.assign({},state,{variant:b.dataset.var}))})});
+  root.querySelectorAll('[data-drpm]').forEach(function(b){b.addEventListener('click',function(){save(Object.assign({},state,{drpm:Number(b.dataset.drpm)}))})});
+  root.querySelectorAll('[data-dsev]').forEach(function(b){b.addEventListener('click',function(){save(Object.assign({},state,{dsev:b.dataset.dsev}))})});
+  root.querySelectorAll('[data-dcfg]').forEach(function(b){b.addEventListener('click',function(){save(Object.assign({},state,{dcfg:b.dataset.dcfg}))})});
+  function wilson(k,n){var z=1.96,p=k/n,d=1+z*z/n,c=(p+z*z/(2*n))/d,hh=z*Math.sqrt(p*(1-p)/n+z*z/(4*n*n))/d;return [Math.max(0,c-hh),Math.min(1,c+hh)]}
+  function pc(v){return fmt(v*100,0)+'%'}
+  function renderDet(){
+    var e=CONF.filter(function(x){return x.r===Number(state.drpm)&&x.s===state.dsev&&x.c===state.dcfg})[0];
+    if(!e){e=CONF[0]}
+    var M=e.m,tr=M[0][0]+M[1][1]+M[2][2]+M[3][3],fa=M[0][1]+M[0][2]+M[0][3];
+    var cells=[['Acerto global',tr,400,'4 classes'],['Falso alarme',fa,100,'saudável marcada como falha'],['Pista externa',M[1][1],100,'detecção'],['Pista interna',M[2][2],100,'detecção'],['Desalinhamento',M[3][3],100,'detecção']];
+    $('avu-det-out').innerHTML=cells.map(function(c){var w=wilson(c[1],c[2]);return '<div class="avu-detcell"><small>'+c[0]+'</small><strong>'+pc(c[1]/c[2])+'</strong><em>IC 95%: '+pc(w[0])+' a '+pc(w[1])+'</em><em>'+c[3]+'</em><div class="avu-meter" aria-hidden="true"><i style="width:'+Math.round(c[1]/c[2]*100)+'%"></i></div></div>'}).join('');
+    var t='<tr><th scope="col">Ressonância</th><th scope="col">1 kHz bruto</th><th scope="col">5 kHz bruto</th><th scope="col">5 kHz envelope</th><th scope="col">10 kHz envelope</th></tr>';
+    S2.forEach(function(r){t+='<tr><th scope="row">'+fmt(r[0],0)+' Hz</th>'+r[1].map(function(c){return '<td>'+(c?pc(c[0])+' ('+pc(c[1])+' a '+pc(c[2])+')':'não observável')+'</td>'}).join('')+'</tr>'});
+    $('avu-s2tab').innerHTML=t;
+    root.querySelectorAll('[data-drpm]').forEach(function(b){b.setAttribute('aria-pressed',String(Number(b.dataset.drpm)===Number(state.drpm)))});
+    root.querySelectorAll('[data-dsev]').forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.dsev===state.dsev))});
+    root.querySelectorAll('[data-dcfg]').forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.dcfg===state.dcfg))});
+  }
   [['avu-rpm','rpm'],['avu-load','load'],['avu-fan','fan']].forEach(function(pair){
     $(pair[0]).addEventListener('input',function(e){var next=Object.assign({},state);next[pair[1]]=Number(e.target.value);save(next)});
   });
@@ -298,13 +372,16 @@
 
   function render(){
     var mode=state.mode,rpm=Number(state.rpm),load=Number(state.load),fan=Number(state.fan);
-    root.querySelectorAll('[data-mode]').forEach(function(btn){btn.classList.toggle('active',btn.dataset.mode===mode)});
+    root.querySelectorAll('[data-mode]').forEach(function(btn){btn.classList.toggle('active',btn.dataset.mode===mode);btn.setAttribute('aria-pressed',String(btn.dataset.mode===mode))});
     $('avu-rpm').value=rpm;$('avu-load').value=load;$('avu-fan').value=fan;
     $('avu-rpm-out').textContent=fmt(rpm,0)+' rpm';$('avu-load-out').textContent=fmt(load,0)+'%';$('avu-fan-out').textContent=fmt(fan,0)+'%';
 
-    /* Fatores do 6305ZZ NTN-SNR (7 esferas), fonte: docs.rs-online.com/56a1/A700000014914301.pdf; ver material/03-documentacao-tecnica/geometria-6305.json */
-    var fr=rpm/60;
-    var bpfo=2.574*fr, bpfi=4.426*fr, bsf=1.758*fr /* giro da esfera */, ftf=.368*fr;
+    /* Fatores por variante (VARS): fontes em FONTES-E-ATRIBUICOES.md e material/03-documentacao-tecnica/geometria-6305.json */
+    var fr=rpm/60, vk=VARS[state.variant]?state.variant:'snr_zz', V=VARS[vk], F=V.f;
+    var bpfo=F.bpfo*fr, bpfi=F.bpfi*fr, bsf=F.bsf*fr /* giro da esfera */, ftf=F.ftf*fr;
+    root.querySelectorAll('[data-var]').forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.var===vk))});
+    $('avu-var-note').innerHTML=V.n+': '+V.txt+' Fatores (x rotação): BPFO '+fmt(F.bpfo,3)+', BPFI '+fmt(F.bpfi,3)+', giro da esfera '+fmt(F.bsf,3)+', FTF '+fmt(F.ftf,3)+'. Fonte: <a href="'+V.url+'">'+V.lab+'</a>.';
+    renderDet();
     var velocity=fan*.075;
     var reCell=velocity*.006/0.0000156;
     var dp=2+velocity*velocity*1.7+(mode==='flow'?34:0);
@@ -346,6 +423,7 @@
     $('avu-feedback').textContent=mode==='bpfo'?'Realimentação: playbook manda reduzir carga e inspecionar; ao trocar o cartucho, BPFO deve desaparecer do espectro.':mode==='flow'?'Realimentação: fechar o damper ou retirar o obstáculo deve reorganizar os filamentos e derrubar a perda de carga.':mode==='clap'?'Realimentação: a palma alinha os relógios; as palmas finais viram contagem, energia e espectro do aplauso.':'Realimentação: o playbook recomenda; o operador ajusta carga, rotação, alinhamento, lubrificação ou damper; os sensores medem a resposta.';
 
     var spectrum=$('avu-spectrum');
+    spectrum.setAttribute('role','img');spectrum.setAttribute('aria-label','Espectro simulado, 0 a 250 Hz: '+info.fft);
     spectrum.querySelectorAll('.avu-bar').forEach(function(b){b.remove()});
     var axis=spectrum.querySelector('.avu-axis');
     for(var i=0;i<56;i++){

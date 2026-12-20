@@ -126,3 +126,7 @@ Decisão do autor: o projeto é somente conceito, sem peças físicas nem ensaio
 ## Atualização 2026-12-20 — Sprint S1 concluída
 
 Fontes e consistência da pasta 08: `08-melhorias-completas/09-referencias.md`, licenças corrigidas, banda dos sensores ligada à simulação (06, seção 3.5), nota de modo conceito nos documentos, LEIA_ME e índice atualizados. Auditoria v3 em `09-auditoria/`. Próxima: S2 (robustez da simulação).
+
+## Atualização 2026-12-20 — registro de fontes
+
+Criado `ativo-vivo-upcycle/FONTES-E-ATRIBUICOES.md` (origem de dados, repositórios, normas, produtos e ferramentas; sem reivindicar licença). Regra: toda fonte nova entra nesse registro no mesmo commit do dado; nenhuma fonte é removida.

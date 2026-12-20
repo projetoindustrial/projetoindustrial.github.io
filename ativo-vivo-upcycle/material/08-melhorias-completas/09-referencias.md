@@ -1,5 +1,7 @@
 # Referências — pasta 08
 
+Registro consolidado de fontes de todo o projeto: `../../FONTES-E-ATRIBUICOES.md`.
+
 Conferência feita em 2026-12-20. Onde a fonte é cópia hospedada por terceiros, consultar o original do fabricante antes de citar em trabalho formal.
 
 ## Nomenclatura

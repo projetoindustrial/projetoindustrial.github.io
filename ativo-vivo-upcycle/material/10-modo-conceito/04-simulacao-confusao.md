@@ -44,12 +44,12 @@ Severidade forte:
 | PI | 1 | 0 | 99 | 0 |
 | DES | 0 | 0 | 0 | 100 |
 
-No sensor de 10 kHz com envelope, todas as 12 matrizes ficaram praticamente diagonais (acerto de 100% em 11 delas, com IC inferior de 99%, e falso alarme de 0 a 1%).
+Nas 6 condições do sensor de 10 kHz com envelope, as matrizes ficaram praticamente diagonais: acerto de 99,8% a 100% (IC inferior de 98,6%) e falso alarme de 0 a 1%.
 
 ## Leitura
 1. **Desalinhamento** foi detectado em 100% dos casos em todas as condições: no modelo ele é só um aumento de 2x e 3x, trivial de separar; não conclui nada sobre desalinhamento real.
 2. **Sensor de 1 kHz, espectro bruto:** com defeito fraco o acerto fica entre 52% e 71% e o falso alarme entre 48% e 63%; o classificador confunde H, PE e PI. Com defeito forte melhora com a rotação: 69% a 600 rpm, 92% a 1.200 rpm e 98% a 1.800 rpm.
-3. **Sensor de 10 kHz com envelope:** acerto de 100% em todas as condições, com a ressonância conhecida e ruído branco. Esse resultado é **otimista por construção** (ver limites) e não deve ser lido como desempenho esperado em máquina real.
+3. **Sensor de 10 kHz com envelope:** acerto de 99,8% a 100% em todas as condições, com a ressonância conhecida e ruído branco. Esse resultado é **otimista por construção** (ver limites) e não deve ser lido como desempenho esperado em máquina real.
 4. Consistente com a S2: o espectro bruto de baixa taxa só é confiável com defeito severo e rotação moderada ou alta.
 
 ## Plano estatístico proposto (para qualquer ensaio, simulado ou físico)

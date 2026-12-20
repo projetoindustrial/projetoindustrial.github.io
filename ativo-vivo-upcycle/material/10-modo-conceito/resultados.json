@@ -1,0 +1,362 @@
+[
+ {
+  "f_res": 1500,
+  "fs": 1000,
+  "metodo": "bruto",
+  "observavel": true,
+  "A": 2,
+  "deteccao": 0.97,
+  "limiar": 3.33
+ },
+ {
+  "f_res": 1500,
+  "fs": 1000,
+  "metodo": "bruto",
+  "observavel": true,
+  "A": 5,
+  "deteccao": 1.0,
+  "limiar": 3.33
+ },
+ {
+  "f_res": 1500,
+  "fs": 1000,
+  "metodo": "bruto",
+  "observavel": true,
+  "A": 10,
+  "deteccao": 1.0,
+  "limiar": 3.33
+ },
+ {
+  "f_res": 1500,
+  "fs": 1000,
+  "metodo": "bruto",
+  "observavel": true,
+  "A": 20,
+  "deteccao": 1.0,
+  "limiar": 3.33
+ },
+ {
+  "f_res": 1500,
+  "fs": 2000,
+  "metodo": "bruto",
+  "observavel": true,
+  "A": 2,
+  "deteccao": 0.94,
+  "limiar": 2.68
+ },
+ {
+  "f_res": 1500,
+  "fs": 2000,
+  "metodo": "bruto",
+  "observavel": true,
+  "A": 5,
+  "deteccao": 1.0,
+  "limiar": 2.68
+ },
+ {
+  "f_res": 1500,
+  "fs": 2000,
+  "metodo": "bruto",
+  "observavel": true,
+  "A": 10,
+  "deteccao": 1.0,
+  "limiar": 2.68
+ },
+ {
+  "f_res": 1500,
+  "fs": 2000,
+  "metodo": "bruto",
+  "observavel": true,
+  "A": 20,
+  "deteccao": 1.0,
+  "limiar": 2.68
+ },
+ {
+  "f_res": 1500,
+  "fs": 5000,
+  "metodo": "bruto",
+  "observavel": true,
+  "A": 2,
+  "deteccao": 0.99,
+  "limiar": 2.63
+ },
+ {
+  "f_res": 1500,
+  "fs": 5000,
+  "metodo": "bruto",
+  "observavel": true,
+  "A": 5,
+  "deteccao": 1.0,
+  "limiar": 2.63
+ },
+ {
+  "f_res": 1500,
+  "fs": 5000,
+  "metodo": "bruto",
+  "observavel": true,
+  "A": 10,
+  "deteccao": 1.0,
+  "limiar": 2.63
+ },
+ {
+  "f_res": 1500,
+  "fs": 5000,
+  "metodo": "bruto",
+  "observavel": true,
+  "A": 20,
+  "deteccao": 1.0,
+  "limiar": 2.63
+ },
+ {
+  "f_res": 1500,
+  "fs": 5000,
+  "metodo": "envelope",
+  "observavel": true,
+  "A": 2,
+  "deteccao": 1.0,
+  "limiar": 3.0
+ },
+ {
+  "f_res": 1500,
+  "fs": 5000,
+  "metodo": "envelope",
+  "observavel": true,
+  "A": 5,
+  "deteccao": 1.0,
+  "limiar": 3.0
+ },
+ {
+  "f_res": 1500,
+  "fs": 5000,
+  "metodo": "envelope",
+  "observavel": true,
+  "A": 10,
+  "deteccao": 1.0,
+  "limiar": 3.0
+ },
+ {
+  "f_res": 1500,
+  "fs": 5000,
+  "metodo": "envelope",
+  "observavel": true,
+  "A": 20,
+  "deteccao": 1.0,
+  "limiar": 3.0
+ },
+ {
+  "f_res": 1500,
+  "fs": 10000,
+  "metodo": "envelope",
+  "observavel": true,
+  "A": 2,
+  "deteccao": 1.0,
+  "limiar": 2.78
+ },
+ {
+  "f_res": 1500,
+  "fs": 10000,
+  "metodo": "envelope",
+  "observavel": true,
+  "A": 5,
+  "deteccao": 1.0,
+  "limiar": 2.78
+ },
+ {
+  "f_res": 1500,
+  "fs": 10000,
+  "metodo": "envelope",
+  "observavel": true,
+  "A": 10,
+  "deteccao": 1.0,
+  "limiar": 2.78
+ },
+ {
+  "f_res": 1500,
+  "fs": 10000,
+  "metodo": "envelope",
+  "observavel": true,
+  "A": 20,
+  "deteccao": 1.0,
+  "limiar": 2.78
+ },
+ {
+  "f_res": 3000,
+  "fs": 1000,
+  "metodo": "bruto",
+  "observavel": true,
+  "A": 2,
+  "deteccao": 0.48,
+  "limiar": 3.32
+ },
+ {
+  "f_res": 3000,
+  "fs": 1000,
+  "metodo": "bruto",
+  "observavel": true,
+  "A": 5,
+  "deteccao": 0.99,
+  "limiar": 3.32
+ },
+ {
+  "f_res": 3000,
+  "fs": 1000,
+  "metodo": "bruto",
+  "observavel": true,
+  "A": 10,
+  "deteccao": 1.0,
+  "limiar": 3.32
+ },
+ {
+  "f_res": 3000,
+  "fs": 1000,
+  "metodo": "bruto",
+  "observavel": true,
+  "A": 20,
+  "deteccao": 1.0,
+  "limiar": 3.32
+ },
+ {
+  "f_res": 3000,
+  "fs": 2000,
+  "metodo": "bruto",
+  "observavel": true,
+  "A": 2,
+  "deteccao": 0.44,
+  "limiar": 2.55
+ },
+ {
+  "f_res": 3000,
+  "fs": 2000,
+  "metodo": "bruto",
+  "observavel": true,
+  "A": 5,
+  "deteccao": 1.0,
+  "limiar": 2.55
+ },
+ {
+  "f_res": 3000,
+  "fs": 2000,
+  "metodo": "bruto",
+  "observavel": true,
+  "A": 10,
+  "deteccao": 1.0,
+  "limiar": 2.55
+ },
+ {
+  "f_res": 3000,
+  "fs": 2000,
+  "metodo": "bruto",
+  "observavel": true,
+  "A": 20,
+  "deteccao": 1.0,
+  "limiar": 2.55
+ },
+ {
+  "f_res": 3000,
+  "fs": 5000,
+  "metodo": "bruto",
+  "observavel": true,
+  "A": 2,
+  "deteccao": 0.39,
+  "limiar": 2.73
+ },
+ {
+  "f_res": 3000,
+  "fs": 5000,
+  "metodo": "bruto",
+  "observavel": true,
+  "A": 5,
+  "deteccao": 0.99,
+  "limiar": 2.73
+ },
+ {
+  "f_res": 3000,
+  "fs": 5000,
+  "metodo": "bruto",
+  "observavel": true,
+  "A": 10,
+  "deteccao": 1.0,
+  "limiar": 2.73
+ },
+ {
+  "f_res": 3000,
+  "fs": 5000,
+  "metodo": "bruto",
+  "observavel": true,
+  "A": 20,
+  "deteccao": 1.0,
+  "limiar": 2.73
+ },
+ {
+  "f_res": 3000,
+  "fs": 5000,
+  "metodo": "envelope",
+  "observavel": true,
+  "A": 2,
+  "deteccao": 0.31,
+  "limiar": 6.09
+ },
+ {
+  "f_res": 3000,
+  "fs": 5000,
+  "metodo": "envelope",
+  "observavel": true,
+  "A": 5,
+  "deteccao": 1.0,
+  "limiar": 6.09
+ },
+ {
+  "f_res": 3000,
+  "fs": 5000,
+  "metodo": "envelope",
+  "observavel": true,
+  "A": 10,
+  "deteccao": 1.0,
+  "limiar": 6.09
+ },
+ {
+  "f_res": 3000,
+  "fs": 5000,
+  "metodo": "envelope",
+  "observavel": true,
+  "A": 20,
+  "deteccao": 1.0,
+  "limiar": 6.09
+ },
+ {
+  "f_res": 3000,
+  "fs": 10000,
+  "metodo": "envelope",
+  "observavel": true,
+  "A": 2,
+  "deteccao": 1.0,
+  "limiar": 2.67
+ },
+ {
+  "f_res": 3000,
+  "fs": 10000,
+  "metodo": "envelope",
+  "observavel": true,
+  "A": 5,
+  "deteccao": 1.0,
+  "limiar": 2.67
+ },
+ {
+  "f_res": 3000,
+  "fs": 10000,
+  "metodo": "envelope",
+  "observavel": true,
+  "A": 10,
+  "deteccao": 1.0,
+  "limiar": 2.67
+ },
+ {
+  "f_res": 3000,
+  "fs": 10000,
+  "metodo": "envelope",
+  "observavel": true,
+  "A": 20,
+  "deteccao": 1.0,
+  "limiar": 2.67
+ }
+]

@@ -46,5 +46,10 @@ beb7aed3c3e915bbcc8929be8aec28057fa80439eb3199c117c1281e6f2013d7  ./08-melhorias
 f480a69492fd013e9820d8128c7309f9c997cc4148610a3de4a86dc36c590dcc  ./08-melhorias-completas/08-interfaces-modulos-opcionais.md
 db48a9ca11179a56f6c0e75d29188b5e24380cba46755265faee0df179f983c3  ./09-auditoria/auditoria_2026-12-19_v1.md
 5704eb44637928870c7ea6d0695680aa32df29ee20d7337cc0d2225c43882905  ./09-auditoria/auditoria_2026-12-20_v2.md
-f2f63411cdd6b2800403b6bbd9ce20dca39eda0640e6005d6b31d2cb004f8e4c  ./HANDOFF.md
+709cd26375f3dbfb56532acb02bc02a1960939540ab57b46ebea88dad8796a43  ./10-modo-conceito/00-premissas-modo-conceito.md
+d45dd781d656bda0d52a42f55c51624da57b2858ed4a3ca711f7e5a36d7a9c7e  ./10-modo-conceito/01-simulacao-deteccao-sintetica.md
+f70099f83d2096f55f57a0a70bf3152e7499b5db23f842ef0db7a003d724fe51  ./10-modo-conceito/02-sprints.md
+9a091f2cb7080323cb01e0cd077d3fb3af7187f5e9e72b94a2420ed40e8be1c9  ./10-modo-conceito/resultados.json
+d4db69690fb19b092711e7e044733c594007c90fbc4a94699afe40ba0c8b6978  ./10-modo-conceito/simulacao_deteccao_sintetica.py
+6be4a56cd9068ac1c1b77094fcd1e9f8f0f014970279902b8ece7b969f1afbc3  ./HANDOFF.md
 b855c9f5c00810dfb9c70956df2487289900dc264b1b28c7d191d7cab6264687  ./motor

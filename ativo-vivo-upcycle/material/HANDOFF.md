@@ -118,3 +118,8 @@ Criada pasta `08-melhorias-completas/` com:
 2. Medir geometria real do 6305 e recalcular BPFO/BPFI.
 3. Montar MPU6050/ADXL345 no ESP32; validar amostragem e FFT; comparar com Phyphox.
 4. Rodar linha de base (MVP 0.1) e depois cartuchos conhecidos com diagnóstico cego (MVP 0.2).
+
+## Atualização 2026-12-20 — projeto somente conceito
+
+Decisão do autor: o projeto é somente conceito, sem peças físicas nem ensaio previsto. As pendências de medição viram premissas declaradas (`10-modo-conceito/00-premissas-modo-conceito.md`); o 6305 de referência é a variante NTN-SNR de 7 esferas (`03-documentacao-tecnica/geometria-6305.json`). A ficha de medição fica adiada. Primeiro trabalho conceitual: simulação sintética de detecção (`10-modo-conceito/01-simulacao-deteccao-sintetica.md`), que mostra que 1 kHz com espectro bruto detecta defeitos de severidade média ou alta e que a vantagem de taxas maiores com envelope aparece em defeito fraco com ressonância alta (resultado depende de premissas sem fonte). Site mantido separado da home do ecossistema e dos pontos de verificação.
+

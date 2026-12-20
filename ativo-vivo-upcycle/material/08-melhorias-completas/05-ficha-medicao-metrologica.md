@@ -1,5 +1,7 @@
 # Ficha de medição metrológica — peças reais
 
+> **Modo conceito (2026-12-20):** o projeto é somente conceito; não há hardware nem ensaio previsto. Este documento descreve como seria feito, não é tarefa em andamento. Ver `10-modo-conceito/00-premissas-modo-conceito.md`.
+
 Complementa `07-medicao-e-riscos/01-ficha-de-medicao-das-pecas-reais.md` com campos orientados a tolerância, folga e rastreabilidade.
 
 **Regra:** medir antes da primeira energização e após qualquer troca de cartucho ou intervenção no eixo.
@@ -26,7 +28,7 @@ Complementa `07-medicao-e-riscos/01-ficha-de-medicao-das-pecas-reais.md` com cam
 | Diâmetro externo (mm) | | | |
 | Diâmetro interno (mm) | | | |
 | Largura (mm) | | | |
-| Nº de esferas (contagem) | | 8 (típico) | |
+| Nº de esferas (contagem) | | 7 (NTN-SNR) ou 8 (NSK); varia por fabricante, ver `geometria-6305.json` | |
 | Folga radial percebida (qualitativa) | | | |
 | Estado das pistas (visual) | | sem pitting / com defeito conhecido | |
 | Estado das esferas | | | |
@@ -123,3 +125,5 @@ Operador: _________________________
 Revisão técnica: _________________________  
 
 **Anexos:** fotos, CSV de medições, print de calibração dos sensores.
+
+**Referências:** ver `09-referencias.md` (normas, folhas de dados e repositórios citados nesta pasta).

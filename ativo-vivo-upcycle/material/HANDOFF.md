@@ -123,3 +123,6 @@ Criada pasta `08-melhorias-completas/` com:
 
 Decisão do autor: o projeto é somente conceito, sem peças físicas nem ensaio previsto. As pendências de medição viram premissas declaradas (`10-modo-conceito/00-premissas-modo-conceito.md`); o 6305 de referência é a variante NTN-SNR de 7 esferas (`03-documentacao-tecnica/geometria-6305.json`). A ficha de medição fica adiada. Primeiro trabalho conceitual: simulação sintética de detecção (`10-modo-conceito/01-simulacao-deteccao-sintetica.md`), que mostra que 1 kHz com espectro bruto detecta defeitos de severidade média ou alta e que a vantagem de taxas maiores com envelope aparece em defeito fraco com ressonância alta (resultado depende de premissas sem fonte). Site mantido separado da home do ecossistema e dos pontos de verificação.
 
+## Atualização 2026-12-20 — Sprint S1 concluída
+
+Fontes e consistência da pasta 08: `08-melhorias-completas/09-referencias.md`, licenças corrigidas, banda dos sensores ligada à simulação (06, seção 3.5), nota de modo conceito nos documentos, LEIA_ME e índice atualizados. Auditoria v3 em `09-auditoria/`. Próxima: S2 (robustez da simulação).

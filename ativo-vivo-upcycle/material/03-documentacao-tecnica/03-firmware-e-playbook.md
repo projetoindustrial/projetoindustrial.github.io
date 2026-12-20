@@ -640,7 +640,7 @@ Deadband e atraso evitam alarme piscando. Atraso não pode ser maior que o tempo
 fr = RPM / 60
 FTF = 0,3678 × fr
 BPFO = 2,5747 × fr
-BSF = 1,7591 × fr
+BSF (giro da esfera) = 1,758 × fr (NTN-SNR, 7 esferas; ver `geometria-6305.json`)
 BPFI = 4,4253 × fr
 ```
 

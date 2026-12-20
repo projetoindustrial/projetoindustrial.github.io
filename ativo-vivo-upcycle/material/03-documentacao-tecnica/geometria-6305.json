@@ -5,13 +5,14 @@
     "D": 62,
     "B": 17
   },
-  "nota": "Fatores dependem do fabricante e da série. Confirmar no rolamento real antes do ensaio. Valores em múltiplos da rotação do eixo (x fr).",
-  "padrao_do_projeto": "snr_6305",
+  "nota": "Fatores dependem do fabricante e da série. Confirmar no rolamento real antes do ensaio. Valores em múltiplos da rotação do eixo (x fr). Mesmo dentro de um fabricante os fatores mudam entre modelos (SNR 6305ZZ x 6305N).",
+  "padrao_do_projeto": "snr_6305zz",
   "variantes": {
-    "snr_6305": {
+    "snr_6305zz": {
       "fabricante": "NTN-SNR",
+      "modelo": "6305ZZ",
       "n_esferas": 7,
-      "fonte": "https://eshop.ntn-snr.com/en/product/6305N-SNR/6305N (frequências publicadas a 60 rpm; 6305N/6305ZZ)",
+      "fonte": "https://docs.rs-online.com/56a1/A700000014914301.pdf (ficha técnica SNR 6305ZZ: frequências a 60 rpm)",
       "fatores": {
         "BPFO": 2.574,
         "BPFI": 4.426,
@@ -19,6 +20,19 @@
         "FTF": 0.368
       },
       "observacao": "A folha SNR chama de BSF o dobro do giro (3,515 Hz a 60 rpm, passagem de defeito de esfera) e de BRF o giro da esfera (1,758). Aqui BSF_giro_da_esfera = BRF."
+    },
+    "snr_6305n": {
+      "fabricante": "NTN-SNR",
+      "modelo": "6305N (aberto, com ranhura para anel de retenção)",
+      "n_esferas": 7,
+      "fonte": "https://eshop.ntn-snr.com/en/product/6305N-SNR/6305N (frequências a 60 rpm)",
+      "fatores": {
+        "BPFO": 2.542,
+        "BPFI": 4.458,
+        "BSF_giro_da_esfera": 1.69,
+        "FTF": 0.363
+      },
+      "observacao": "Mesma marca, outro modelo: BPFO difere cerca de 1,2% do 6305ZZ. A SNR publica diâmetro externo do anel interno e interno do anel externo diferentes entre os dois (D1 52,6 mm no 6305N; 53,2 mm no 6305ZZ)."
     },
     "nsk_6305": {
       "fabricante": "NSK",

@@ -1,5 +1,7 @@
 # Interfaces dos módulos opcionais
 
+> **Modo conceito (2026-12-20):** o projeto é somente conceito; não há hardware nem ensaio previsto. Este documento descreve como seria feito, não é tarefa em andamento. Ver `10-modo-conceito/00-premissas-modo-conceito.md`.
+
 **Regra de arquitetura:** o núcleo (Configuração 0 = rolamentos + manutenção) funciona sem estes módulos. Cada módulo só é ligado quando houver driver, feedback, limite, deadman (quando aplicável) e permissivo.
 
 ---
@@ -107,3 +109,5 @@ Só ativo em modo DEMO, nunca em ensaio cego.
 4. Deadman verificado (joystick).
 5. Entrada na matriz de riscos atualizada.
 6. Documentação e HANDOFF atualizados.
+
+**Referências:** ver `09-referencias.md` (normas, folhas de dados e repositórios citados nesta pasta).

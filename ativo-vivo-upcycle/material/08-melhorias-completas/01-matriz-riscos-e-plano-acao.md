@@ -1,5 +1,7 @@
 # Matriz de riscos quantificada + plano de ação
 
+> **Modo conceito (2026-12-20):** o projeto é somente conceito; não há hardware nem ensaio previsto. Este documento descreve como seria feito, não é tarefa em andamento. Ver `10-modo-conceito/00-premissas-modo-conceito.md`.
+
 **Projeto:** Ativo Vivo Upcycle — núcleo rolamentos + manutenção  
 **Referências:** NR-01/PGR, NR-06, NR-09, NR-10, NR-11, NR-12, NR-15, NR-17, NR-23, NR-25, NR-26, ABNT NBR ISO 12100, ISO 13849-1/-2, ISO 13850, ISO 14119, ISO 14120, ISO 13857, ISO 14118, ABNT NBR IEC 60204-1, ABNT NBR 5410, IEC 60529, ISO 20816, ISO 13373.
 
@@ -108,3 +110,5 @@ Um risco só sai de “aberto” quando:
 1. Controle implementado;
 2. Evidência registrada (foto, medição, checklist);
 3. Revisão por segunda pessoa (quando aplicável).
+
+**Referências:** ver `09-referencias.md` (normas, folhas de dados e repositórios citados nesta pasta).

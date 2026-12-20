@@ -1,5 +1,7 @@
 # Checklist go/no-go — antes de energizar o MVP 0.1
 
+> **Modo conceito (2026-12-20):** o projeto é somente conceito; não há hardware nem ensaio previsto. Este documento descreve como seria feito, não é tarefa em andamento. Ver `10-modo-conceito/00-premissas-modo-conceito.md`.
+
 **Projeto:** Ativo Vivo Upcycle  
 **Uso:** preencher e assinar a cada sessão de ensaio ou após qualquer intervenção mecânica/elétrica.
 
@@ -89,3 +91,5 @@ Assinatura responsável: _________________
 | P2 | Dados salvos com metadados | ☐ | |
 | P3 | Anomalias registradas | ☐ | |
 | P4 | Área limpa | ☐ | |
+
+**Referências:** ver `09-referencias.md` (normas, folhas de dados e repositórios citados nesta pasta).

@@ -7,7 +7,8 @@
 
 | Variante | Esferas | Fonte |
 |---|---|---|
-| NTN-SNR 6305 (padrão do projeto) | 7 | eshop.ntn-snr.com, produto 6305N (frequências publicadas) |
+| NTN-SNR 6305ZZ (padrão do projeto) | 7 | ficha técnica SNR 6305ZZ, https://docs.rs-online.com/56a1/A700000014914301.pdf |
+| NTN-SNR 6305N (aberto) | 7 | eshop.ntn-snr.com, produto 6305N (BPFO 2,542; BPFI 4,458; giro 1,690; FTF 0,363) |
 | NSK 6305 | 8, bola Ø10,319 mm | oss.nsk.com, folha do 6305 (z e Dw publicados) |
 
 Não se pode escolher a variante sem saber qual rolamento será comprado. Registrar fabricante, sufixo (ZZ, C3 etc.) e lote na ficha de medição; mudar a variante muda a faixa onde o pico deve aparecer.
@@ -24,14 +25,14 @@ Atenção à nomenclatura: a SNR chama de BSF o dobro do giro da esfera. Este pr
 
 ## 3. Fatores (múltiplos de fr)
 
-| Fator | SNR (publicado) | NSK (n=8, Dp estimado) |
+| Fator | SNR 6305ZZ (publicado) | NSK (n=8, Dp estimado) |
 |---|---:|---:|
 | BPFO | 2,574 | 3.051 |
 | BPFI | 4,426 | 4.949 |
 | Giro da esfera (BRF) | 1,758 | 1.989 |
 | FTF | 0,368 | 0.381 |
 
-O valor NSK usa Dp = 43,5 mm, que é uma estimativa ((25+62)/2). Não é dado do fabricante.
+A SNR 6305N publica fatores um pouco diferentes (BPFO 2,542 contra 2,574, cerca de 1,2%), dentro da tolerância de 1 a 2% da banda de busca; mesmo assim, registrar o modelo exato. O valor NSK usa Dp = 43,5 mm, que é uma estimativa ((25+62)/2). Não é dado do fabricante.
 
 ## 4. Tabela de ensaio — variante SNR (padrão)
 
@@ -77,5 +78,6 @@ fonte_geometria, data_calculo
 
 ## Referências
 
-- NTN-SNR. Ficha técnica 6305N, frequências do rolamento a 60 rpm. https://eshop.ntn-snr.com/en/product/6305N-SNR/6305N
+- NTN-SNR. Ficha técnica 6305ZZ, frequências do rolamento a 60 rpm (padrão do projeto): https://docs.rs-online.com/56a1/A700000014914301.pdf
+- NTN-SNR. Ficha técnica 6305N (aberto), frequências a 60 rpm. https://eshop.ntn-snr.com/en/product/6305N-SNR/6305N
 - NSK. Folha de dados do 6305 (z = 8, Dw = 10,319 mm). https://www.oss.nsk.com/6305c2-apn.html

@@ -10,6 +10,8 @@ Estado atual após a Sprint S1. A v1 e a v2 ficam nesta pasta como histórico (r
 - Banda dos sensores (MPU6050 260 Hz; ADXL345 1,6 kHz; IIS3DWB 6 kHz) ligada à simulação em 06, seção 3.5.
 - LEIA_ME e índice da pasta 08 atualizados para o modo conceito.
 
+- Fonte dos fatores corrigida: os valores 2,574/4,426/1,758/0,368 são da ficha SNR 6305ZZ (a 6305N publica 2,542/4,458/1,690/0,363); `geometria-6305.json` agora tem as duas variantes SNR e a NSK.
+
 ## Aberto
 - Texto das normas não consultado; edições vigentes a confirmar.
 - Descrição do que cada repositório faz (06, seção 3) não reconferida.

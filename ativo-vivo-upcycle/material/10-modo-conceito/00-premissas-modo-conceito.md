@@ -15,7 +15,7 @@ Nada aqui é dado medido. Onde há fonte publicada, ela vem citada; onde não h�
 | 5 | Ventoinha Antminer | Módulo opcional, fora do núcleo. Sem corrente ou pinagem assumidas. |
 | 6 | Controladora Antminer | Módulo opcional, fora do núcleo. |
 | 7 | Sensores automotivos | Apenas a categoria; sem pinagem. |
-| 8 | UCP205 e 6305 | 6305: variante NTN-SNR de 7 esferas (fatores publicados, `03-documentacao-tecnica/geometria-6305.json`); a variante NSK de 8 esferas fica como alternativa. UCP205: dimensões nominais da montagem. |
+| 8 | UCP205 e 6305 | 6305: variante NTN-SNR 6305ZZ de 7 esferas (fatores publicados, `03-documentacao-tecnica/geometria-6305.json`); a variante NSK de 8 esferas fica como alternativa. UCP205: dimensões nominais da montagem. |
 | 9 | Celular e taxa do Phyphox | Nenhuma taxa assumida. A simulação varre 1, 2, 5 e 10 kHz (ver `01-simulacao-deteccao-sintetica.md`). |
 | 10 | Laboratório SENAI | Fora do escopo conceitual. |
 

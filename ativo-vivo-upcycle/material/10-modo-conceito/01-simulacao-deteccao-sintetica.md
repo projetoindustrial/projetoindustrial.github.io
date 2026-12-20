@@ -3,7 +3,7 @@
 **Dados 100% sintéticos.** Nenhum valor aqui vem de ensaio. O objetivo é testar a lógica do conceito (taxa de amostragem e método de análise), não prever uma máquina real.
 
 ## Método
-- Eixo a 1.200 rpm (fr = 20 Hz). BPFO = 2,574 x fr = 51,5 Hz (fator NTN-SNR 6305N, ver `geometria-6305.json`).
+- Eixo a 1.200 rpm (fr = 20 Hz). BPFO = 2,574 x fr = 51,5 Hz (fator NTN-SNR 6305ZZ, ver `geometria-6305.json`).
 - Ruído gaussiano branco, mais 1x e 2x da rotação com fase aleatória.
 - Defeito de pista externa: trem de impulsos em BPFO, com 1% de escorregamento aleatório, cada impulso excitando uma ressonância amortecida (tau = 1 ms).
 - Sensor idealizado: filtro anti-alias a 0,4 fs e decimação para fs = 1, 2, 5 ou 10 kHz.

@@ -1,6 +1,6 @@
 """Simulação sintética: detecção de defeito de pista externa (BPFO) por espectro bruto x envelope.
 DADOS 100% SINTÉTICOS. Premissas do modelo (ressonância, amortecimento, ruído) são hipóteses, não medições.
-Geometria: fatores NTN-SNR 6305N publicados (BPFO = 2,574 x fr). Ver geometria-6305.json."""
+Geometria: fatores NTN-SNR 6305ZZ publicados (BPFO = 2,574 x fr). Ver geometria-6305.json."""
 import numpy as np, json
 from scipy import signal
 rng=np.random.default_rng(20261220)

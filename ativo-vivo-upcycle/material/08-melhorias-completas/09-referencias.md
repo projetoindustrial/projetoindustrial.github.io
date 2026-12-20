@@ -6,7 +6,8 @@ Conferência feita em 2026-12-20. Onde a fonte é cópia hospedada por terceiros
 Neste projeto, "giro da esfera" é a frequência de rotação da esfera (BRF). A ficha NTN-SNR chama de BSF o dobro do giro (passagem de defeito de esfera). Onde o material escreve "BSF" com fator 1,758, trata-se do giro da esfera.
 
 ## Rolamento 6305
-- NTN-SNR. 6305N, frequências a 60 rpm (BPFO 2,542 Hz, BPFI 4,458 Hz, BRF 1,69 Hz e FTF 0,363 Hz na folha da 6305N; 6305ZZ: 2,574, 4,426, 1,758 e 0,368). https://eshop.ntn-snr.com/en/product/6305N-SNR/6305N e https://docs.rs-online.com/56a1/A700000014914301.pdf
+- NTN-SNR. 6305ZZ (padrão do projeto): frequências a 60 rpm BPFO 2,574 Hz, BPFI 4,426 Hz, BRF 1,758 Hz, FTF 0,368 Hz. https://docs.rs-online.com/56a1/A700000014914301.pdf
+- NTN-SNR. 6305N (aberto): BPFO 2,542 Hz, BPFI 4,458 Hz, BRF 1,690 Hz, FTF 0,363 Hz. https://eshop.ntn-snr.com/en/product/6305N-SNR/6305N
 - NSK. 6305: z = 8, Dw = 10,319 mm. https://www.oss.nsk.com/6305c2-apn.html
 
 ## Sensores de vibração (fontes citadas na 06)

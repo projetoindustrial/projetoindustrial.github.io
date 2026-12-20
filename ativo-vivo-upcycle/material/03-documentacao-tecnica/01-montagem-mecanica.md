@@ -20,7 +20,7 @@ Essa escolha resolve quatro problemas:
 ### Rolamento de teste de referência
 
 - **6305:** 25 × 62 × 17 mm.
-- Fatores de frequência usados como referência inicial (variante NTN-SNR, 7 esferas; fonte: ficha técnica SNR 6305N, eshop.ntn-snr.com): FTF 0,368×, BPFO 2,574×, giro da esfera (BRF) 1,758× e BPFI 4,426× a rotação do eixo. Em outros fabricantes (ex.: NSK, 8 esferas) os fatores mudam; ver `geometria-6305.json` e o memorial `08-melhorias-completas/04-memorial-frequencias-6305.md`. A coluna "BSF" da tabela abaixo é o giro da esfera.
+- Fatores de frequência usados como referência inicial (variante NTN-SNR 6305ZZ, 7 esferas; fonte: ficha técnica SNR 6305ZZ, https://docs.rs-online.com/56a1/A700000014914301.pdf; a 6305N aberta da mesma marca publica BPFO 2,542, cerca de 1,2% menor): FTF 0,368×, BPFO 2,574×, giro da esfera (BRF) 1,758× e BPFI 4,426× a rotação do eixo. Em outros fabricantes (ex.: NSK, 8 esferas) os fatores mudam; ver `geometria-6305.json` e o memorial `08-melhorias-completas/04-memorial-frequencias-6305.md`. A coluna "BSF" da tabela abaixo é o giro da esfera.
 - Mancais de apoio: **UCP205** para eixo de 25 mm, altura de centro nominal de 36,5 mm e distância entre furos de 105 mm.
 - O inserto UC205 dos apoios tem geometria diferente do 6305 de teste; isso ajuda a separar assinaturas, embora a linha de base continue obrigatória.
 

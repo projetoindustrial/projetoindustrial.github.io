@@ -272,7 +272,7 @@
     <div class="avu-feedback" id="avu-feedback">Realimentação: o playbook recomenda; o operador ajusta carga, rotação, alinhamento, lubrificação ou damper; os sensores medem a resposta.</div>
   </section>
 
-  <p class="avu-note">Desenho conceitual interativo. Os valores são simulados para mostrar a lógica da bancada; na montagem real, cada canal precisa de calibração, posição repetível e linha de base com rolamento saudável. Frequências do rolamento 6305 calculadas com os fatores publicados pela NTN-SNR (7 esferas; outros fabricantes diferem). Desenho cotado, riscos e protocolo: <a href="https://github.com/projetoindustrial/projetoindustrial.github.io/tree/main/ativo-vivo-upcycle/material">material do projeto</a>.</p>
+  <p class="avu-note">Desenho conceitual interativo. Os valores são simulados para mostrar a lógica da bancada; na montagem real, cada canal precisa de calibração, posição repetível e linha de base com rolamento saudável. Frequências do rolamento 6305 calculadas com os fatores publicados pela NTN-SNR para o 6305ZZ (7 esferas; outros fabricantes e modelos diferem). Desenho cotado, riscos e protocolo: <a href="https://github.com/projetoindustrial/projetoindustrial.github.io/tree/main/ativo-vivo-upcycle/material">material do projeto</a>.</p>
 </div>
 
 <script>
@@ -302,7 +302,7 @@
     $('avu-rpm').value=rpm;$('avu-load').value=load;$('avu-fan').value=fan;
     $('avu-rpm-out').textContent=fmt(rpm,0)+' rpm';$('avu-load-out').textContent=fmt(load,0)+'%';$('avu-fan-out').textContent=fmt(fan,0)+'%';
 
-    /* Fatores do 6305 NTN-SNR (7 esferas), fonte: eshop.ntn-snr.com 6305N; ver material/03-documentacao-tecnica/geometria-6305.json */
+    /* Fatores do 6305ZZ NTN-SNR (7 esferas), fonte: docs.rs-online.com/56a1/A700000014914301.pdf; ver material/03-documentacao-tecnica/geometria-6305.json */
     var fr=rpm/60;
     var bpfo=2.574*fr, bpfi=4.426*fr, bsf=1.758*fr /* giro da esfera */, ftf=.368*fr;
     var velocity=fan*.075;

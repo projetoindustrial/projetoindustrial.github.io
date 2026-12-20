@@ -29,8 +29,13 @@ def norm_url(u):
 items=[]; seq=collections.Counter()
 def add(block,ds,kind,title,url,vl,lic,lurl,label,lv,sid=None,source_name=None):
     seq[block]+=1
+    # id estável: na Bancada (umi) o id vem do número do source_id (UMI-002 -> umi-0002), não da posição no CSV,
+    # para que remover/reordenar itens não renumere os demais (PR #34, REVISAO-PR34 item 5). Demais blocos: posicional.
+    m_sid=re.match(r'^UMI-(\d+)$',sid or '') if block=='umi' else None
+    iid=f"umi-{int(m_sid.group(1)):04d}" if m_sid else f"{block}-{seq[block]:04d}"
+    if any(x['id']==iid for x in items): raise SystemExit(f"id duplicado {iid} (source_id {sid}): corrigir a fonte")
     # schema: open license + url => verified; sem url => status derivado 'unstated'
-    it={"id":f"{block}-{seq[block]:04d}","block":block,"dataset_id":ds,"kind":kind,"title":title.strip()[:300],
+    it={"id":iid,"block":block,"dataset_id":ds,"kind":kind,"title":title.strip()[:300],
         "url":norm_url(url),"source_url":None,"last_verified":lv,"verification_level":vl,"license":lic,
         "license_status":status(lic,lurl),"license_url":lurl,"data_kind":"current","valid_until":None}
     if label: it["license_label"]=label.strip()[:240]

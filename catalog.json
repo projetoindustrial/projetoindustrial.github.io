@@ -1,6 +1,6 @@
 {
  "schema_version": "1.3",
- "generated_at": "2026-11-26T00:00:00Z",
+ "generated_at": "2026-12-19T00:00:00Z",
  "blocks": [
   {
    "id": "recursos",
@@ -44,7 +44,7 @@
     "total": 4700,
     "by_unit": {
      "vagas": 4700,
-     "empresas_monitoradas": 271,
+     "empresas_monitoradas": 275,
      "empresas_com_vaga": 63,
      "empresas_duplicata_com_pagina": 4,
      "vagas_brasil": 1209,
@@ -70,15 +70,15 @@
    "last_verified": "2026-11-06",
    "valid_until": null,
    "counts": {
-    "total": 569,
-    "verified": 62,
+    "total": 557,
+    "verified": 124,
     "by_unit": {
      "eixos": 20
     },
     "by_verification": {
-     "unverified_heuristic": 465,
-     "verified_single": 62,
-     "restricted": 42
+     "verified_single": 124,
+     "unverified_heuristic": 394,
+     "restricted": 39
     }
    },
    "datasets": [
@@ -191,18 +191,18 @@
    "last_verified": null,
    "valid_until": null,
    "counts": {
-    "total": 13395,
+    "total": 13411,
     "historical": 8587,
     "by_unit": {
-     "atuais": 4808,
+     "atuais": 4824,
      "historico_pnp_2023": 8587,
      "trilhas": 62,
      "Saúde": 279,
      "Empreendedorismo e Gestão": 448,
      "Governo e Administração Pública": 1020,
-     "Educação Superior e Extensão": 120,
+     "Educação Superior e Extensão": 125,
      "Educação Profissional e Tecnológica": 9992,
-     "Treinamento Corporativo e Setorial": 1536
+     "Treinamento Corporativo e Setorial": 1547
     }
    },
    "datasets": [
@@ -393,10 +393,10 @@
    "last_verified": null,
    "valid_until": null,
    "counts": {
-    "total": 0,
+    "total": 28,
     "by_unit": {
-     "eventos": 0,
-     "fontes": 106
+     "eventos": 28,
+     "fontes": 180
     }
    },
    "datasets": [],
@@ -466,7 +466,7 @@
    "license": "mixed",
    "license_url": null,
    "retrieved_at": "2026-11-06",
-   "methodology": "Triagem; 62 itens com licença verificada na fonte.",
+   "methodology": "Triagem; 124 itens com licença verificada na fonte.",
    "notes": "Licença por item."
   },
   {
@@ -510,7 +510,7 @@
    "license": "unknown",
    "license_url": null,
    "retrieved_at": null,
-   "methodology": "4.808 ofertas atuais em 6 blocos.",
+   "methodology": "4.824 ofertas atuais em 6 blocos.",
    "notes": null
   },
   {

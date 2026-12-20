@@ -1,0 +1,21 @@
+# Ativo Vivo Upcycle
+
+> Bancada didática de rolamentos e manutenção preditiva montada com motor, ECU, sensores e ventoinha reaproveitados, com ESP32 e Phyphox para medir vibração. A página é uma simulação interativa do conceito: os valores mostrados são simulados e não vêm de ensaio em hardware.
+
+## Páginas
+- [Simulação interativa](https://projetoindustrial.github.io/ativo-vivo-upcycle/): bancada, espectro simulado, playbook e fluxograma vivo
+
+## Material técnico (texto)
+- [Leia-me do pacote](https://github.com/projetoindustrial/projetoindustrial.github.io/blob/main/ativo-vivo-upcycle/material/00-LEIA_ME.md): índice do material
+- [Handoff do projeto](https://github.com/projetoindustrial/projetoindustrial.github.io/blob/main/ativo-vivo-upcycle/material/HANDOFF.md): decisões, pendências e regras
+- [Montagem mecânica](https://github.com/projetoindustrial/projetoindustrial.github.io/blob/main/ativo-vivo-upcycle/material/03-documentacao-tecnica/01-montagem-mecanica.md): dimensões, polias, eixo, apoios, lista de materiais
+- [Geometria do rolamento 6305](https://github.com/projetoindustrial/projetoindustrial.github.io/blob/main/ativo-vivo-upcycle/material/03-documentacao-tecnica/geometria-6305.json): fatores de frequência por fabricante, com fontes
+- [Memorial de frequências do 6305](https://github.com/projetoindustrial/projetoindustrial.github.io/blob/main/ativo-vivo-upcycle/material/08-melhorias-completas/04-memorial-frequencias-6305.md): fórmulas e tabelas de ensaio
+- [Protocolo experimental](https://github.com/projetoindustrial/projetoindustrial.github.io/blob/main/ativo-vivo-upcycle/material/08-melhorias-completas/03-protocolo-experimental-mvp.md): MVP 0.1, 0.2 e v1.0
+- [Matriz de riscos](https://github.com/projetoindustrial/projetoindustrial.github.io/blob/main/ativo-vivo-upcycle/material/08-melhorias-completas/01-matriz-riscos-e-plano-acao.md) e [checklist NR-12](https://github.com/projetoindustrial/projetoindustrial.github.io/blob/main/ativo-vivo-upcycle/material/08-melhorias-completas/02-checklist-nr12-go-no-go.md)
+- [Auditoria v2](https://github.com/projetoindustrial/projetoindustrial.github.io/blob/main/ativo-vivo-upcycle/material/09-auditoria/auditoria_2026-12-20_v2.md): estado dos achados
+
+## Limites
+- Projeto sem fim comercial; nada foi testado em hardware.
+- A geometria do rolamento depende do fabricante e precisa ser confirmada no rolamento real.
+- A bancada exige análise de riscos e checklist NR-12 antes de energizar.

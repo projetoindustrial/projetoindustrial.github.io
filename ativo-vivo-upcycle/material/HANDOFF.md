@@ -130,3 +130,7 @@ Fontes e consistência da pasta 08: `08-melhorias-completas/09-referencias.md`, 
 ## Atualização 2026-12-20 — registro de fontes
 
 Criado `ativo-vivo-upcycle/FONTES-E-ATRIBUICOES.md` (origem de dados, repositórios, normas, produtos e ferramentas; sem reivindicar licença). Regra: toda fonte nova entra nesse registro no mesmo commit do dado; nenhuma fonte é removida.
+
+## Atualização 2026-12-20 — Sprint S2 concluída
+
+Sensibilidade da simulação (`10-modo-conceito/03-simulacao-sensibilidade.md`): com IC de 95%, o espectro bruto a 1 kHz só detecta defeito severo em rotação moderada ou alta (600 rpm, A=5: 21% para pista externa); o envelope a 10 kHz detecta 100% para ressonâncias até 3 kHz; ressonância acima de ~4 kHz não foi detectada de forma confiável (taxa maior não testada). Números da v1 e da v2 não são comparáveis (escala de A). Próxima: S3.

@@ -100,7 +100,9 @@ Pelas folhas de dados (09-referencias.md): o acelerômetro do MPU6050 tem banda 
 
 Na simulação sintética (`10-modo-conceito/01-simulacao-deteccao-sintetica.md`), o espectro bruto a 1 kHz detectou defeitos de severidade média e alta. Para defeito fraco com ressonância em 3 kHz, só o envelope com 10 kHz de amostragem detectou de forma consistente. A ressonância de 3 kHz é uma premissa do modelo, sem fonte.
 
-Consequência conceitual: o MPU6050 serve para 1x, 2x, BPFO e BPFI nas rotações de ensaio; análise de envelope de uma ressonância de alguns kHz pede sensor de banda larga. A banda de 6 kHz do IIS3DWB cobre a ressonância de 3 kHz assumida no modelo; a de 1,6 kHz do ADXL345 não.
+Na sensibilidade (`10-modo-conceito/03-simulacao-sensibilidade.md`), o espectro bruto a 1 kHz detectou só 21% dos defeitos de pista externa a 600 rpm com severidade A = 5, enquanto o envelope a 10 kHz detectou 100% para ressonâncias até 3 kHz.
+
+Consequência conceitual: o MPU6050 serve para 1x, 2x, BPFO e BPFI nas rotações de ensaio, com defeito severo; análise de envelope de uma ressonância de alguns kHz pede sensor de banda larga. A banda de 6 kHz do IIS3DWB cobre a ressonância de 3 kHz assumida no modelo; a de 1,6 kHz do ADXL345 não.
 
 ## 4. Roadmap de transferência Phyphox → ESP32
 

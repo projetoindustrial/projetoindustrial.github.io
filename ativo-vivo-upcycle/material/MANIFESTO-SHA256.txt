@@ -8,9 +8,10 @@ b2d7ba8fe91e551bed9f0507051fc7fd12c6d4ad3cd0dc86caf3516ec2bf47a4  ./01-listas-e-
 8f12f8bd0feff986ba6e2c6028830bb3ad5db8164c93bad39d0c4f50232bf05f  ./01-listas-e-escolha/07-review-foco-modulos-e-joystick.md
 c003e85b2384ee1f8fb0e87aca69c3f6d5d24d9c9502c55519cdda8c13b88bf1  ./02-conceito-e-visual/01-historico-ecu-reciclada-sensores.md
 52500a4e9712be5b0e0b32240c5aede5f1f78b34d0b6440148f71eda1cb842c9  ./02-conceito-e-visual/02-conceito-ativo-vivo-upcycle.md
-a31f6423556a78db77d9a0e571344e98d4a3ce6a8f392c66a999755a4ee3e330  ./03-documentacao-tecnica/01-montagem-mecanica.md
+0018a9d0b2690f52a3e353b7546e423195e27d27034e17b5aa0eb348e6ba5f41  ./03-documentacao-tecnica/01-montagem-mecanica.md
 31497e5c850f156610c8318429f9b182c4b225970793b673d45a7f35ed915f24  ./03-documentacao-tecnica/02-ligacao-ecu-esp32-sensores.md
 4e90f07d37f716dafae41e9b505236f2d63c5c21be3b7ec02bba15f098da2d7b  ./03-documentacao-tecnica/03-firmware-e-playbook.md
+a0041dab971328856f37f7e2ddc1c8b91205e1b180fea3d5313971ef3765ee70  ./03-documentacao-tecnica/geometria-6305.json
 c5b6a5db00e4c6dfffb66c69e1554c40c380ebb020671617c07ff7a4ab844299  ./04-desenho-cotado/00-LEIA_ME.md
 67b6343aa87b30f69041e03ec6be4a3379333ca4a8ad96d1f5652a6b6d89acf5  ./04-desenho-cotado/01-conjunto-vista-superior.svg
 748a51b0010a1695c30e2ab3b5458286ce0cc83d7fceb6b5e05365706889f72c  ./04-desenho-cotado/02-conjunto-vistas-frontal-lateral.svg
@@ -38,9 +39,12 @@ bd09ee87a75ff4e2ee5d5804e9137019757be061ef493550825724c246999c17  ./07-medicao-e
 097a334b00321ae2c713934cc09601da4d3c16cbcd3d93c943cddc5d580841c2  ./08-melhorias-completas/01-matriz-riscos-e-plano-acao.md
 beb7aed3c3e915bbcc8929be8aec28057fa80439eb3199c117c1281e6f2013d7  ./08-melhorias-completas/02-checklist-nr12-go-no-go.md
 7d79bb856733d82af1f5db5b5a05524ac38229c22f2dc2e0b6ab5936bccaa7f3  ./08-melhorias-completas/03-protocolo-experimental-mvp.md
-3c6fde49f8f4d39f02ad8c739e99dbf0452c851237f082d7fcd53dd83557401d  ./08-melhorias-completas/04-memorial-frequencias-6305.md
+812ce69287d46c9fe9e99ca6828ee0e3e23f5fa24e6032da50da243a9b54a38e  ./08-melhorias-completas/04-memorial-frequencias-6305.md
 7496fb79dbdb4fdf471324267ce3077922c1d88067f341a01245f51413786541  ./08-melhorias-completas/05-ficha-medicao-metrologica.md
 503d16adb8ad11c9fb88aaeebaf7389af80d59619b6e22f0996cafef252b2f25  ./08-melhorias-completas/06-instrumentacao-esp32-vs-phyphox.md
 92296291fa194b8f9a823e0e366e9b844a8483bb2fdb3bddb803e700711c0092  ./08-melhorias-completas/07-esqueleto-firmware-esp32.md
 f480a69492fd013e9820d8128c7309f9c997cc4148610a3de4a86dc36c590dcc  ./08-melhorias-completas/08-interfaces-modulos-opcionais.md
+db48a9ca11179a56f6c0e75d29188b5e24380cba46755265faee0df179f983c3  ./09-auditoria/auditoria_2026-12-19_v1.md
+5704eb44637928870c7ea6d0695680aa32df29ee20d7337cc0d2225c43882905  ./09-auditoria/auditoria_2026-12-20_v2.md
 f2f63411cdd6b2800403b6bbd9ce20dca39eda0640e6005d6b31d2cb004f8e4c  ./HANDOFF.md
+b855c9f5c00810dfb9c70956df2487289900dc264b1b28c7d191d7cab6264687  ./motor

@@ -3,11 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Simulação interativa do Ativo Vivo Upcycle: bancada de rolamentos com motor reaproveitado, ECU, ESP32 e sensores. Valores simulados; material técnico e desenho cotado disponíveis.">
 <title>Ativo Vivo Upcycle — bancada e fluxograma vivo</title>
 <style>
   :root{--hatch-widget-bg:#f8fafc;--hatch-widget-surface:#ffffff;--hatch-widget-surface-muted:#eef2f7;--hatch-widget-text:#17202a;--hatch-widget-muted:#64748b;--hatch-widget-border:#cbd5e1;--hatch-widget-accent:#0f766e;--hatch-widget-on-accent:#ffffff;--hatch-widget-shadow:rgba(15,23,42,.14)}
   @media (prefers-color-scheme:dark){:root{--hatch-widget-bg:#0f172a;--hatch-widget-surface:#17202a;--hatch-widget-surface-muted:#1e293b;--hatch-widget-text:#f8fafc;--hatch-widget-muted:#a8b3c2;--hatch-widget-border:#334155;--hatch-widget-accent:#2dd4bf;--hatch-widget-on-accent:#042f2e;--hatch-widget-shadow:rgba(0,0,0,.35)}}
   body{margin:0;padding:18px;background:var(--hatch-widget-bg)}
+  @media (prefers-reduced-motion:reduce){.spin,.spin-slow,.belt,.wire,.stream{animation:none!important}.avu-bar{transition:none!important}}
 </style>
 </head>
 <body>
@@ -270,7 +272,7 @@
     <div class="avu-feedback" id="avu-feedback">Realimentação: o playbook recomenda; o operador ajusta carga, rotação, alinhamento, lubrificação ou damper; os sensores medem a resposta.</div>
   </section>
 
-  <p class="avu-note">Desenho conceitual interativo. Os valores são simulados para mostrar a lógica da bancada; na montagem real, cada canal precisa de calibração, posição repetível e linha de base com rolamento saudável.</p>
+  <p class="avu-note">Desenho conceitual interativo. Os valores são simulados para mostrar a lógica da bancada; na montagem real, cada canal precisa de calibração, posição repetível e linha de base com rolamento saudável. Frequências do rolamento 6305 calculadas com os fatores publicados pela NTN-SNR (7 esferas; outros fabricantes diferem). Desenho cotado, riscos e protocolo: <a href="https://github.com/projetoindustrial/projetoindustrial.github.io/tree/main/ativo-vivo-upcycle/material">material do projeto</a>.</p>
 </div>
 
 <script>
@@ -300,8 +302,9 @@
     $('avu-rpm').value=rpm;$('avu-load').value=load;$('avu-fan').value=fan;
     $('avu-rpm-out').textContent=fmt(rpm,0)+' rpm';$('avu-load-out').textContent=fmt(load,0)+'%';$('avu-fan-out').textContent=fmt(fan,0)+'%';
 
-    var fr=rpm/60, ratio=7.94/39;
-    var bpfo=4.5*fr*(1-ratio), bpfi=4.5*fr*(1+ratio), bsf=(39/(2*7.94))*fr*(1-ratio*ratio), ftf=.5*fr*(1-ratio);
+    /* Fatores do 6305 NTN-SNR (7 esferas), fonte: eshop.ntn-snr.com 6305N; ver material/03-documentacao-tecnica/geometria-6305.json */
+    var fr=rpm/60;
+    var bpfo=2.574*fr, bpfi=4.426*fr, bsf=1.758*fr /* giro da esfera */, ftf=.368*fr;
     var velocity=fan*.075;
     var reCell=velocity*.006/0.0000156;
     var dp=2+velocity*velocity*1.7+(mode==='flow'?34:0);

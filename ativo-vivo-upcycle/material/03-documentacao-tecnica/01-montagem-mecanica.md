@@ -20,7 +20,7 @@ Essa escolha resolve quatro problemas:
 ### Rolamento de teste de referência
 
 - **6305:** 25 × 62 × 17 mm.
-- Fatores de frequência usados como referência inicial: FTF 0,3678×, BPFO 2,5747×, BSF 1,7591× e BPFI 4,4253× a rotação do eixo.
+- Fatores de frequência usados como referência inicial (variante NTN-SNR, 7 esferas; fonte: ficha técnica SNR 6305N, eshop.ntn-snr.com): FTF 0,368×, BPFO 2,574×, giro da esfera (BRF) 1,758× e BPFI 4,426× a rotação do eixo. Em outros fabricantes (ex.: NSK, 8 esferas) os fatores mudam; ver `geometria-6305.json` e o memorial `08-melhorias-completas/04-memorial-frequencias-6305.md`. A coluna "BSF" da tabela abaixo é o giro da esfera.
 - Mancais de apoio: **UCP205** para eixo de 25 mm, altura de centro nominal de 36,5 mm e distância entre furos de 105 mm.
 - O inserto UC205 dos apoios tem geometria diferente do 6305 de teste; isso ajuda a separar assinaturas, embora a linha de base continue obrigatória.
 
@@ -459,7 +459,7 @@ Montagem:
 ### Seção de teste
 
 - Tubo ou caixa transparente de policarbonato/acrílico de 4 mm.
-- Comprimento útil aproximado de 700 mm.
+- Comprimento do trecho transparente: 582 mm nesta implantação (ventoinha, plenum e colmeia ocupam o restante; ver `04-desenho-cotado/05-base-duto-guardas-corte.svg`).
 - Cassetes removíveis para obstáculos:
   - flange;
   - junta intrusiva;
@@ -591,7 +591,7 @@ A NR-12 trata proteções fixas, proteções móveis e dispositivos de seguranç
 | Massas de desbalanceamento | 5, 10 e 20 g | 1 jogo | fabricação |
 | Ventoinha Antminer | aprox. 120 × 120 × 38 mm, etiqueta confirmada | 1 | reaproveitada |
 | Colmeia | células aprox. 6 mm, comprimento 60 mm | 1 | compra/fabricação |
-| Duto transparente | 150 × 150 mm, comprimento útil aprox. 700 mm | 1 | fabricação |
+| Duto transparente | 150 × 150 mm, trecho transparente de 582 mm | 1 | fabricação |
 | Obstáculos do duto | flange, junta, orifício, damper | 1 jogo | fabricação |
 | Guarda transparente | policarbonato, estrutura metálica | 1 conjunto | fabricação |
 | Parafusos, calços, chavetas | M6–M12, calços de aço | 1 jogo | compra |

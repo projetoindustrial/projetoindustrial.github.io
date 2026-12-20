@@ -1,0 +1,40 @@
+{
+  "rolamento": "6305",
+  "dimensoes_mm": {
+    "d": 25,
+    "D": 62,
+    "B": 17
+  },
+  "nota": "Fatores dependem do fabricante e da série. Confirmar no rolamento real antes do ensaio. Valores em múltiplos da rotação do eixo (x fr).",
+  "padrao_do_projeto": "snr_6305",
+  "variantes": {
+    "snr_6305": {
+      "fabricante": "NTN-SNR",
+      "n_esferas": 7,
+      "fonte": "https://eshop.ntn-snr.com/en/product/6305N-SNR/6305N (frequências publicadas a 60 rpm; 6305N/6305ZZ)",
+      "fatores": {
+        "BPFO": 2.574,
+        "BPFI": 4.426,
+        "BSF_giro_da_esfera": 1.758,
+        "FTF": 0.368
+      },
+      "observacao": "A folha SNR chama de BSF o dobro do giro (3,515 Hz a 60 rpm, passagem de defeito de esfera) e de BRF o giro da esfera (1,758). Aqui BSF_giro_da_esfera = BRF."
+    },
+    "nsk_6305": {
+      "fabricante": "NSK",
+      "n_esferas": 8,
+      "diametro_esfera_mm": 10.319,
+      "diametro_primitivo_mm": 43.5,
+      "fonte": "https://www.oss.nsk.com/6305c2-apn.html (z e Dw publicados)",
+      "fatores": {
+        "BPFO": 3.051,
+        "BPFI": 4.949,
+        "BSF_giro_da_esfera": 1.989,
+        "FTF": 0.381
+      },
+      "observacao": "Dp = 43,5 mm é ESTIMATIVA ((d+D)/2); a NSK não publica Dp nas folhas consultadas. Tratar como indicativo até medir ou obter dado do fabricante."
+    }
+  },
+  "verificado_em": "2026-12-20",
+  "status": "a_confirmar_no_rolamento_real"
+}

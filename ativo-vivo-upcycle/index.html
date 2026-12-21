@@ -24,7 +24,7 @@
   .avu-controls{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
   .avu button{appearance:none;border:1px solid var(--hatch-widget-border,#cbd5e1);background:var(--hatch-widget-surface,#fff);color:var(--hatch-widget-text,#17202a);border-radius:999px;padding:9px 12px;font:700 13px/1 Inter,system-ui,sans-serif;cursor:pointer}
   .avu button:hover{border-color:var(--hatch-widget-accent,#0f766e)}
-  .avu button.active{background:var(--hatch-widget-accent,#0f766e);border-color:var(--hatch-widget-accent,#0f766e);color:var(--hatch-widget-on-accent,#fff)}
+  .avu button.active,.avu button[aria-pressed="true"]{background:var(--hatch-widget-accent,#0f766e);border-color:var(--hatch-widget-accent,#0f766e);color:var(--hatch-widget-on-accent,#fff)}
   .avu-sliders{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:0 0 12px}
   .avu-slider{padding:10px 12px;border:1px solid var(--hatch-widget-border,#cbd5e1);border-radius:16px;background:var(--hatch-widget-surface,#fff)}
   .avu-slider label{display:flex;justify-content:space-between;gap:8px;font-size:12px;font-weight:800;color:var(--hatch-widget-muted,#64748b);margin-bottom:7px}
@@ -87,6 +87,7 @@
   .avu th,.avu td{border:1px solid var(--hatch-widget-border,#cbd5e1);padding:5px 7px;text-align:left}
   .avu th{background:var(--hatch-widget-surface-muted,#eef2f7)}
   .avu-tscroll{overflow-x:auto}
+  @media(max-width:520px){.avu th,.avu td{padding:4px 5px;font-size:11px}}
   @media(max-width:820px){.avu-detgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 
@@ -118,6 +119,7 @@
   <div class="avu-opts" role="group" aria-label="Variante do rolamento 6305"><b>Rolamento 6305:</b>
     <button type="button" data-var="snr_zz" aria-pressed="true">NTN-SNR 6305ZZ</button>
     <button type="button" data-var="snr_n" aria-pressed="false">NTN-SNR 6305N</button>
+    <button type="button" data-var="fag" aria-pressed="false">Schaeffler FAG 6305-C-2Z</button>
     <button type="button" data-var="nsk" aria-pressed="false">NSK (Dp estimado)</button>
   </div>
   <p class="avu-note" id="avu-var-note" style="margin:0 2px 10px"></p>
@@ -302,7 +304,7 @@
       <div class="avu-detgrid" id="avu-det-out" role="status" aria-live="polite"></div>
       <details><summary>Pista externa por ressonância e sensor (1.200 rpm, severidade 5, amortecimento 1 ms)</summary>
         <div class="avu-tscroll"><table id="avu-s2tab"></table></div></details>
-      <p class="avu-note">Classificador discriminante linear em quatro classes (saudável, pista externa, pista interna e desalinhamento), 100 simulações de treino e 100 de teste por classe, intervalo de confiança de 95% de Wilson. Dados 100% sintéticos: ressonância de 3 kHz conhecida e ruído branco são hipóteses sem fonte, então o resultado do sensor de 10 kHz é otimista por construção. O desalinhamento é só um aumento de 2x e 3x da rotação. Detalhes e limites: <a href="https://github.com/projetoindustrial/projetoindustrial.github.io/blob/main/ativo-vivo-upcycle/material/10-modo-conceito/04-simulacao-confusao.md">matriz de confusão</a> e <a href="https://github.com/projetoindustrial/projetoindustrial.github.io/blob/main/ativo-vivo-upcycle/material/10-modo-conceito/03-simulacao-sensibilidade.md">sensibilidade</a>.</p>
+      <p class="avu-note">Classificador discriminante linear em quatro classes (saudável, pista externa, pista interna e desalinhamento), 100 simulações de treino e 100 de teste por classe, intervalo de confiança de 95% de Wilson. Dados 100% sintéticos: ressonância de 3 kHz conhecida e ruído branco são hipóteses; a literatura consultada cita ressonâncias mais altas (exemplos de 9 a 33 kHz), então o resultado do sensor de 10 kHz é otimista por construção (<a href="https://github.com/projetoindustrial/projetoindustrial.github.io/blob/main/ativo-vivo-upcycle/material/10-modo-conceito/07-premissas-e-literatura.md">premissas e literatura</a>). O desalinhamento é só um aumento de 2x e 3x da rotação. Detalhes e limites: <a href="https://github.com/projetoindustrial/projetoindustrial.github.io/blob/main/ativo-vivo-upcycle/material/10-modo-conceito/04-simulacao-confusao.md">matriz de confusão</a> e <a href="https://github.com/projetoindustrial/projetoindustrial.github.io/blob/main/ativo-vivo-upcycle/material/10-modo-conceito/03-simulacao-sensibilidade.md">sensibilidade</a>.</p>
     </div>
   </section>
 
@@ -326,8 +328,9 @@
 <script>
 (function(){
   var VARS={
-    snr_zz:{n:'NTN-SNR 6305ZZ',f:{bpfo:2.574,bpfi:4.426,bsf:1.758,ftf:.368},txt:'7 esferas; fatores publicados pela NTN-SNR para o 6305ZZ.',url:'https://docs.rs-online.com/56a1/A700000014914301.pdf',lab:'ficha técnica SNR 6305ZZ'},
-    snr_n:{n:'NTN-SNR 6305N',f:{bpfo:2.542,bpfi:4.458,bsf:1.69,ftf:.363},txt:'7 esferas; fatores publicados pela NTN-SNR para o 6305N (aberto), cerca de 1,2% abaixo no BPFO.',url:'https://eshop.ntn-snr.com/en/product/6305N-SNR/6305N',lab:'página do produto 6305N'},
+    snr_zz:{n:'NTN-SNR 6305ZZ',f:{bpfo:2.574,bpfi:4.426,bsf:1.758,ftf:.368},txt:'7 esferas (calculado: BPFO + BPFI = número de esferas; a ficha não imprime esse número); fatores publicados pela NTN-SNR para o 6305ZZ.',url:'https://docs.rs-online.com/56a1/A700000014914301.pdf',lab:'ficha técnica SNR 6305ZZ'},
+    snr_n:{n:'NTN-SNR 6305N',f:{bpfo:2.542,bpfi:4.458,bsf:1.69,ftf:.363},txt:'7 esferas (calculado: BPFO + BPFI = número de esferas); fatores publicados pela NTN-SNR para o 6305N (aberto), cerca de 1,2% abaixo no BPFO.',url:'https://eshop.ntn-snr.com/en/product/6305N-SNR/6305N',lab:'página do produto 6305N'},
+    fag:{n:'Schaeffler (FAG) 6305-C-2Z',f:{bpfo:2.5747,bpfi:4.4253,bsf:1.7591,ftf:.3678},txt:'7 esferas (calculado: BPFO + BPFI = número de esferas); fatores publicados pela Schaeffler (Bearinx) e conferidos por relatório externo de verificação, não reabertos aqui. Na Schaeffler, BSFF é o giro simples e RPFFB é o dobro.',url:'https://bearinx.schaeffler.com/catalogue/api/v1/CatalogBearing/product/basicfrequencies/pdf/ce47618715b44694993464669f663718/En_US/comma',lab:'Schaeffler Bearinx, frequências básicas'},
     nsk:{n:'NSK 6305',f:{bpfo:3.051,bpfi:4.949,bsf:1.989,ftf:0.381},txt:'8 esferas e bola de 10,319 mm (publicados pela NSK); diâmetro primitivo de 43,5 mm é estimativa, então os fatores são calculados, não publicados.',url:'https://www.oss.nsk.com/6305c2-apn.html',lab:'folha NSK 6305'}
   };
   var CONF=[{"r":600,"s":"fraca","c":"b1","m":[[37,33,30,0],[34,21,45,0],[27,24,49,0],[0,0,0,100]]},{"r":600,"s":"fraca","c":"e10","m":[[99,1,0,0],[0,100,0,0],[0,0,100,0],[0,0,0,100]]},{"r":600,"s":"forte","c":"b1","m":[[51,28,21,0],[23,60,17,0],[21,12,67,0],[0,0,0,100]]},{"r":600,"s":"forte","c":"e10","m":[[100,0,0,0],[0,100,0,0],[0,0,100,0],[0,0,0,100]]},{"r":1200,"s":"fraca","c":"b1","m":[[39,31,30,0],[34,39,27,0],[23,17,60,0],[0,0,0,100]]},{"r":1200,"s":"fraca","c":"e10","m":[[100,0,0,0],[0,100,0,0],[0,0,100,0],[0,0,0,100]]},{"r":1200,"s":"forte","c":"b1","m":[[86,13,1,0],[16,84,0,0],[1,0,99,0],[0,0,0,100]]},{"r":1200,"s":"forte","c":"e10","m":[[100,0,0,0],[0,100,0,0],[0,0,100,0],[0,0,0,100]]},{"r":1800,"s":"fraca","c":"b1","m":[[52,30,18,0],[33,56,11,0],[17,7,76,0],[0,0,0,100]]},{"r":1800,"s":"fraca","c":"e10","m":[[100,0,0,0],[0,100,0,0],[0,0,100,0],[0,0,0,100]]},{"r":1800,"s":"forte","c":"b1","m":[[97,3,0,0],[4,96,0,0],[0,0,100,0],[0,0,0,100]]},{"r":1800,"s":"forte","c":"e10","m":[[100,0,0,0],[0,100,0,0],[0,0,100,0],[0,0,0,100]]}];

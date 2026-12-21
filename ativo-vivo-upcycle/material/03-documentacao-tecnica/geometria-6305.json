@@ -5,7 +5,7 @@
     "D": 62,
     "B": 17
   },
-  "nota": "Fatores dependem do fabricante e da série. Confirmar no rolamento real antes do ensaio. Valores em múltiplos da rotação do eixo (x fr). Mesmo dentro de um fabricante os fatores mudam entre modelos (SNR 6305ZZ x 6305N).",
+  "nota": "Fatores dependem do fabricante e da série. Confirmar no rolamento real antes do ensaio. Valores em múltiplos da rotação do eixo (x fr). Mesmo dentro de um fabricante os fatores mudam entre modelos (SNR 6305ZZ x 6305N). A FAG e a marca NTN também publicam fatores diferentes; SKF e Koyo não publicam z, Dw, Dp nem fatores nas páginas consultadas.",
   "padrao_do_projeto": "snr_6305zz",
   "variantes": {
     "snr_6305zz": {
@@ -19,7 +19,12 @@
         "BSF_giro_da_esfera": 1.758,
         "FTF": 0.368
       },
-      "observacao": "A folha SNR chama de BSF o dobro do giro (3,515 Hz a 60 rpm, passagem de defeito de esfera) e de BRF o giro da esfera (1,758). Aqui BSF_giro_da_esfera = BRF."
+      "observacao": "A folha SNR chama de BSF o dobro do giro (3,515 Hz a 60 rpm, passagem de defeito de esfera) e de BRF o giro da esfera (1,758). Aqui BSF_giro_da_esfera = BRF.",
+      "n_esferas_origem": "calculado: BPFO + BPFI = número de esferas (7,000); a ficha não imprime o número de esferas",
+      "dimensoes_ficha_mm": {
+        "d1_diam_ext_anel_interno": 34,
+        "D1_diam_int_anel_externo": 53.2
+      }
     },
     "snr_6305n": {
       "fabricante": "NTN-SNR",
@@ -32,7 +37,12 @@
         "BSF_giro_da_esfera": 1.69,
         "FTF": 0.363
       },
-      "observacao": "Mesma marca, outro modelo: BPFO difere cerca de 1,2% do 6305ZZ. A SNR publica diâmetro externo do anel interno e interno do anel externo diferentes entre os dois (D1 52,6 mm no 6305N; 53,2 mm no 6305ZZ)."
+      "observacao": "Mesma marca, outro modelo: BPFO difere cerca de 1,2% do 6305ZZ. A SNR publica diâmetro externo do anel interno e interno do anel externo diferentes entre os dois (D1 52,6 mm no 6305N; 53,2 mm no 6305ZZ).",
+      "n_esferas_origem": "calculado: BPFO + BPFI = número de esferas (7,000); a ficha não imprime o número de esferas",
+      "dimensoes_ficha_mm": {
+        "d1_diam_ext_anel_interno": 33.6,
+        "D1_diam_int_anel_externo": 52.6
+      }
     },
     "nsk_6305": {
       "fabricante": "NSK",
@@ -46,9 +56,37 @@
         "BSF_giro_da_esfera": 1.989,
         "FTF": 0.381
       },
-      "observacao": "Dp = 43,5 mm é ESTIMATIVA ((d+D)/2); a NSK não publica Dp nas folhas consultadas. Tratar como indicativo até medir ou obter dado do fabricante."
+      "observacao": "Dp = 43,5 mm é ESTIMATIVA ((d+D)/2); a NSK não publica Dp nas folhas consultadas. Tratar como indicativo até medir ou obter dado do fabricante. Confirmado em 2026-12-21 (relatório externo): a NSK não publica Dp nem frequências características para o 6305 na ficha consultada."
+    },
+    "fag_6305_c_2z": {
+      "fabricante": "Schaeffler (FAG)",
+      "modelo": "6305-C-2Z (e 6305-2Z)",
+      "n_esferas": 7,
+      "n_esferas_origem": "calculado: BPFO + BPFI = 7,0000",
+      "fonte": "https://bearinx.schaeffler.com/catalogue/api/v1/CatalogBearing/product/basicfrequencies/pdf/ce47618715b44694993464669f663718/En_US/comma ; 6305-H-2Z: https://bearinx.schaeffler.com/catalogue/api/v1/CatalogBearing/product/basicfrequencies/pdf/cf3a80e0bd1b4fbe8cc0ee634b40af29/En_US/comma",
+      "fatores": {
+        "BPFO": 2.5747,
+        "BPFI": 4.4253,
+        "BSF_giro_da_esfera": 1.7591,
+        "FTF": 0.3678
+      },
+      "observacao": "Valores lidos pelo relatório externo de verificação (2026-12-21) e não reabertos aqui; coincidem com os valores usados na tabela original da montagem. Na Schaeffler, BSFF é o giro simples (1,7591) e RPFFB o dobro (3,5182): oposto do BSF da NTN-SNR. 6305-H-2Z: 2,5740 / 4,4260 / 1,7575 / 0,3677. Dimensões (Schaeffler): d1 35,45 mm; D1 51,55 mm; D2 53,8 mm."
+    },
+    "ntn_6305llu": {
+      "fabricante": "NTN (marca NTN)",
+      "modelo": "6305LLUC3/5K (6305ZZ/2AS: 0,37 / 3,66 / 2,61 / 4,39)",
+      "n_esferas": 7,
+      "n_esferas_origem": "calculado: BPFO + BPFI = 7,000",
+      "fonte": "https://shop.idm-france.com/img/cms/EN_NTN_6305LLUC3_5K.pdf ; https://downloads.kuhfussonline.com/SNR/PDF_Technical_Datasheets/EN-USC/Ball%20bearings/Radial%20ball%20bearings/Single%20row%20deep%20groove%20ball%20bearings/EN-USC-NTN-6305ZZ_2AS.pdf",
+      "fatores": {
+        "BPFO": 2.606,
+        "BPFI": 4.394,
+        "BSF_passagem_de_defeito_da_esfera": 3.659,
+        "FTF": 0.372
+      },
+      "observacao": "Cópias de terceiros de fichas NTN, lidas pelo relatório externo e não reabertas aqui. A mesma designação ZZ tem frequências diferentes entre NTN (BPFO 2,606) e NTN-SNR (2,574)."
     }
   },
-  "verificado_em": "2026-12-20",
+  "verificado_em": "2026-12-20 e 2026-12-21",
   "status": "a_confirmar_no_rolamento_real"
 }

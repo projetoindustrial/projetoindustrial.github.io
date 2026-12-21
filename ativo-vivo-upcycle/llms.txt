@@ -15,7 +15,10 @@
 - [Matriz de riscos](https://github.com/projetoindustrial/projetoindustrial.github.io/blob/main/ativo-vivo-upcycle/material/08-melhorias-completas/01-matriz-riscos-e-plano-acao.md) e [checklist NR-12](https://github.com/projetoindustrial/projetoindustrial.github.io/blob/main/ativo-vivo-upcycle/material/08-melhorias-completas/02-checklist-nr12-go-no-go.md)
 - [Sensibilidade da simulação](https://github.com/projetoindustrial/projetoindustrial.github.io/blob/main/ativo-vivo-upcycle/material/10-modo-conceito/03-simulacao-sensibilidade.md): detecção por sensor, ressonância e defeito, com intervalos de confiança (dados sintéticos)
 - [Matriz de confusão sintética](https://github.com/projetoindustrial/projetoindustrial.github.io/blob/main/ativo-vivo-upcycle/material/10-modo-conceito/04-simulacao-confusao.md): plano estatístico e classificação em quatro classes (dados sintéticos)
-- [Auditoria v2](https://github.com/projetoindustrial/projetoindustrial.github.io/blob/main/ativo-vivo-upcycle/material/09-auditoria/auditoria_2026-12-20_v2.md): estado dos achados
+- [Auditoria v5](https://github.com/projetoindustrial/projetoindustrial.github.io/blob/main/ativo-vivo-upcycle/material/09-auditoria/auditoria_2026-12-21_v5.md): estado atual dos achados
+- [Instrumentação conceitual](https://github.com/projetoindustrial/projetoindustrial.github.io/blob/main/ativo-vivo-upcycle/material/10-modo-conceito/05-instrumentacao-conceitual.md): sensores comparados por folha de dados
+- [Roteiro de apresentação](https://github.com/projetoindustrial/projetoindustrial.github.io/blob/main/ativo-vivo-upcycle/material/10-modo-conceito/06-roteiro-apresentacao.md): roteiro e perguntas prováveis
+- [Premissas e literatura](https://github.com/projetoindustrial/projetoindustrial.github.io/blob/main/ativo-vivo-upcycle/material/10-modo-conceito/07-premissas-e-literatura.md): premissas da simulação contra a literatura consultada
 
 - [Fontes e atribuições](https://github.com/projetoindustrial/projetoindustrial.github.io/blob/main/ativo-vivo-upcycle/FONTES-E-ATRIBUICOES.md): origem de cada dado, sem reivindicação de licença
 

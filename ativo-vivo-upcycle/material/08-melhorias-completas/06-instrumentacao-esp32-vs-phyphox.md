@@ -56,7 +56,7 @@
 
 | Repositório | Licença | O que oferece | Relevância |
 |---|---|---|---|
-| [phyphox/phyphox-arduino](https://github.com/phyphox/phyphox-arduino) | LGPL-3.0 | Biblioteca BLE oficial: ESP32 envia dados para o Phyphox ou recebe sensores do celular | **Alta** — caminho de menor atrito para visualização |
+| [phyphox/phyphox-arduino](https://github.com/phyphox/phyphox-arduino) | LGPL-3.0 ou posterior (COPYING.LESSER) | Biblioteca BLE oficial: ESP32 envia dados para o Phyphox ou recebe sensores do celular | **Alta** — caminho de menor atrito para visualização |
 | [HeiLaut/ble-physics-sensors](https://github.com/HeiLaut/ble-physics-sensors) | MIT | Caixas de sensores ESP32 + Phyphox para ensino | Média — ideias de montagem didática |
 
 ### 3.2 FFT e análise de vibração no ESP32
@@ -64,8 +64,8 @@
 | Repositório | Licença | O que oferece | Relevância |
 |---|---|---|---|
 | [espressif/esp-dsp](https://github.com/espressif/esp-dsp) | Apache-2.0 | Biblioteca DSP oficial Espressif (FFT otimizada para ESP32/S3) | **Alta** — base recomendada em ESP-IDF |
-| [meerzafarnoohani/KISS_FFT](https://github.com/meerzafarnoohani/KISS_FFT) | não identificada pelo GitHub; conferir o arquivo LICENSE antes de usar | FFT leve para Arduino/ESP32; exemplos de vibração e áudio | **Alta** — fácil em Arduino IDE |
-| [fakufaku/esp32-fft](https://github.com/fakufaku/esp32-fft) | sem licença declarada no repositório; não reutilizar sem autorização do autor | FFT radix-2 single-precision para ESP32 | Média |
+| [meerzafarnoohani/KISS_FFT](https://github.com/meerzafarnoohani/KISS_FFT) | MIT (LICENSE do repositório; motor original sob BSD-3-Clause) | FFT leve para Arduino/ESP32; exemplos de vibração e áudio | **Alta** — fácil em Arduino IDE |
+| [fakufaku/esp32-fft](https://github.com/fakufaku/esp32-fft) | MIT (declarada no README; sem arquivo LICENSE) | FFT radix-2 single-precision para ESP32 | Média |
 | [kosme/arduinoFFT](https://github.com/kosme/arduinoFFT) | GPL-3.0 | Biblioteca clássica Arduino FFT (muito usada em tutoriais) | Média — popular, mas menos otimizada que esp-dsp |
 
 ### 3.3 Projetos completos de vibração / falha em máquinas

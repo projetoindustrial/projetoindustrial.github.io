@@ -137,7 +137,7 @@ Sensibilidade da simulação (`10-modo-conceito/03-simulacao-sensibilidade.md`):
 
 ## Atualização 2026-12-20 — Sprint S3 concluída
 
-Plano estatístico em simulação (`10-modo-conceito/04-simulacao-confusao.md`): matriz de confusão para H, PE, PI e DES. Sensor de 1 kHz com espectro bruto: acerto de 52% a 71% com defeito fraco e de 69% a 98% com defeito forte; sensor de 10 kHz com envelope: 100%, resultado otimista por construção (ressonância conhecida, ruído branco). Plano: 100 ensaios por classe e condição, aceite com IC, relato completo. Próxima: S4 (widget e página).
+Plano estatístico em simulação (`10-modo-conceito/04-simulacao-confusao.md`): matriz de confusão para H, PE, PI e DES. Sensor de 1 kHz com espectro bruto: acerto de 52% a 71% com defeito fraco e de 70% a 98% com defeito forte; sensor de 10 kHz com envelope: 100%, resultado otimista por construção (ressonância conhecida, ruído branco). Plano: 100 ensaios por classe e condição, aceite com IC, relato completo. Próxima: S4 (widget e página).
 
 ## Atualização 2026-12-20 — Sprint S4 concluída
 
@@ -150,3 +150,7 @@ Comparação de sensores por folha de dados (`10-modo-conceito/05-instrumentacao
 ## Atualização 2026-12-20 — Sprint S6 concluída (conceito v1.0)
 
 Fechamento: roteiro de apresentação (`10-modo-conceito/06-roteiro-apresentacao.md`), auditoria v4 (`09-auditoria/auditoria_2026-12-20_v4.md`), manifesto SHA-256 regenerado (continha a linha `./motor` sem arquivo) e pacote `ativo-vivo-upcycle-conceito_2026-12-20_v1.zip` com um documento de controle. Para retomar em outra conta ou sessão: ler este HANDOFF, `10-modo-conceito/02-sprints.md` e `09-auditoria/auditoria_2026-12-20_v4.md`. Pendências na auditoria v4.
+
+## Atualização 2026-12-21 — verificação externa aplicada
+
+Relatório de verificação por LLM com navegação (`09-auditoria/verificacao-externa_2026-12-21_v1.md`) conferido e aplicado (auditoria v5): fatores por fabricante (SNR, Schaeffler, NTN, NSK), nº de esferas calculado, licenças e datas dos repositórios, edições de normas, limites de barramento do ADXL345, MPU-6050 obsoleto, preços indicativos e `07-premissas-e-literatura.md` (ressonâncias reais de 9 a 33 kHz fora do que foi simulado). Página: variante Schaeffler e estilo dos botões selecionados. Pacote v3.

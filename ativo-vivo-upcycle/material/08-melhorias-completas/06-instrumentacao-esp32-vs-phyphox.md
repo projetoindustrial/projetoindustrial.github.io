@@ -96,6 +96,8 @@
 
 ### 3.5 O que cada sensor consegue ver (conceitual)
 
+Tabela comparativa com valores, unidades e fontes: `../10-modo-conceito/05-instrumentacao-conceitual.md`. O MPU-6050 está em fim de linha, segundo a TDK.
+
 Pelas folhas de dados (09-referencias.md): o acelerômetro do MPU6050 tem banda máxima de 260 Hz e saída de 1 kHz; o ADXL345 chega a 3,2 kHz de ODR, com banda de 1,6 kHz; o IIS3DWB tem banda de 6 kHz.
 
 Na simulação sintética (`10-modo-conceito/01-simulacao-deteccao-sintetica.md`), o espectro bruto a 1 kHz detectou defeitos de severidade média e alta. Para defeito fraco com ressonância em 3 kHz, só o envelope com 10 kHz de amostragem detectou de forma consistente. A ressonância de 3 kHz é uma premissa do modelo, sem fonte.

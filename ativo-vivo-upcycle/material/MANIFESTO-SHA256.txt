@@ -41,7 +41,7 @@ e2501054f89801d89c0df5aea6fd373f72daab3fdb97ff46c3c531b479b8d8cb  ./08-melhorias
 86979a54d5c5f008ba71e63910b7ee76339b215cb44d10b2c6efabe8ca8dfb9f  ./08-melhorias-completas/03-protocolo-experimental-mvp.md
 b79b77071cacf7f9998428524e436c4e3df58330bfee6156f8d6c1f25437971a  ./08-melhorias-completas/04-memorial-frequencias-6305.md
 0a41bce3a0b6230a1814159532697ede2349e01deac8c81a249087f235d7c778  ./08-melhorias-completas/05-ficha-medicao-metrologica.md
-1b5a37fcfd929a4f0671c83d715b4aceacf6aaf939f0bb45853ff1d39adfde87  ./08-melhorias-completas/06-instrumentacao-esp32-vs-phyphox.md
+ac2535df1e1561cb32ad8593424577a3726b71a621eb0c962a7bf2983637426b  ./08-melhorias-completas/06-instrumentacao-esp32-vs-phyphox.md
 d431585724e2ed310294b99adeff62b3279d15051f43717431ff59b1a03c8e85  ./08-melhorias-completas/07-esqueleto-firmware-esp32.md
 bd0e61fdf83ab3223f195ba6172f18596f5847331b60cf726676573283a552ae  ./08-melhorias-completas/08-interfaces-modulos-opcionais.md
 51c8f279c1912992311ae4f8d78e26a8b59b33f0de686db7b51941ed1975c7ee  ./08-melhorias-completas/09-referencias.md
@@ -50,9 +50,10 @@ db48a9ca11179a56f6c0e75d29188b5e24380cba46755265faee0df179f983c3  ./09-auditoria
 e4d5d8fb7458e24dba764942ab7f228e19551a34b7b9cc476bc0b614e3f44160  ./09-auditoria/auditoria_2026-12-20_v3.md
 d0f0a1ce7f940d096920ad0bf4725aa9e0ac2e13eda35729b9791e817461f2fe  ./10-modo-conceito/00-premissas-modo-conceito.md
 9a035bc9a85c0817cb42023dc03823d5321818179c5b0d45253a263b21bc28a6  ./10-modo-conceito/01-simulacao-deteccao-sintetica.md
-92d51b9d34fe68e5bf3ab7baf92b4e6bee7e11f98721fee07f1e3e61578aada9  ./10-modo-conceito/02-sprints.md
+1b0fe80192fc717892e34b19a88a852324e4ecc92aff6a9a4019c2a99b36b404  ./10-modo-conceito/02-sprints.md
 3cb35c4902aaa9cd086bf07da9b5e55cf8a75ae1da0b7ec1b314ad53a0068a9b  ./10-modo-conceito/03-simulacao-sensibilidade.md
 2a1b1f4636f385342cf867f4c2cca8105564655fa4153f01da28ae3d412ff213  ./10-modo-conceito/04-simulacao-confusao.md
+6753e1960b1cb97a32c23bd0090a0e581f9b8ca0dd4fa88ff8acdc85e2969883  ./10-modo-conceito/05-instrumentacao-conceitual.md
 9a091f2cb7080323cb01e0cd077d3fb3af7187f5e9e72b94a2420ed40e8be1c9  ./10-modo-conceito/resultados.json
 22d7bd18e72ae911690141bd92cb6e5bff94d01975e14474edef2c7cff1a1629  ./10-modo-conceito/resultados_confusao.json
 95c05a7feb73d69945d0a1acbf9c7dc2d47a8b3385a4fd05bb588aad5071b332  ./10-modo-conceito/resultados_sens_1.json
@@ -61,5 +62,5 @@ af2f1dded847cfe7e179d5d0c278c635ca1872ec1757217b28aa984b088d4541  ./10-modo-conc
 838387e31c45c9b218b9a0d1446a3e09896bafcaaf5110472b1b1b4805064c92  ./10-modo-conceito/simulacao_confusao.py
 81905d8b7372dbf790c44b283444a4e3e1832c4b419746d79882a0c920715edf  ./10-modo-conceito/simulacao_deteccao_sintetica.py
 2fe3d8b63b3c93c63502e313300d600134aad60677d59433d5761d90a3295222  ./10-modo-conceito/simulacao_sensibilidade.py
-de6e5799796094082e052763095aaded1135b074313bc41f23f57b2fbef9f732  ./HANDOFF.md
+3414fef4eef1901fa7c7f079d92a7a2a638e0f33063428ddba75179cc004c000  ./HANDOFF.md
 b855c9f5c00810dfb9c70956df2487289900dc264b1b28c7d191d7cab6264687  ./motor

@@ -146,3 +146,7 @@ Página (`ativo-vivo-upcycle/index.html`): seletor de variante do rolamento (NTN
 ## Atualização 2026-12-20 — Sprint S5 concluída
 
 Comparação de sensores por folha de dados (`10-modo-conceito/05-instrumentacao-conceitual.md`): MPU-6050 (banda de 260 Hz, taxa de 1 kHz, fim de linha segundo a TDK), ADXL345 (ODR até 3,2 kHz, banda de 1,6 kHz) e IIS3DWB (banda de 6 kHz, ODR de 26,667 kHz, lido no original da ST). Recomendação conceitual: ADXL345 para o núcleo; IIS3DWB para envelope. Celular: nenhuma taxa assumida. Preço e disponibilidade não verificados. Próxima: S6 (fechamento v1.0).
+
+## Atualização 2026-12-20 — Sprint S6 concluída (conceito v1.0)
+
+Fechamento: roteiro de apresentação (`10-modo-conceito/06-roteiro-apresentacao.md`), auditoria v4 (`09-auditoria/auditoria_2026-12-20_v4.md`), manifesto SHA-256 regenerado (continha a linha `./motor` sem arquivo) e pacote `ativo-vivo-upcycle-conceito_2026-12-20_v1.zip` com um documento de controle. Para retomar em outra conta ou sessão: ler este HANDOFF, `10-modo-conceito/02-sprints.md` e `09-auditoria/auditoria_2026-12-20_v4.md`. Pendências na auditoria v4.

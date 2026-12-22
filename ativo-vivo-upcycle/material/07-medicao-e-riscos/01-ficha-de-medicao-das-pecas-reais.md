@@ -1,5 +1,7 @@
 # Ficha de medição das peças reais — Ativo Vivo Upcycle
 
+> **Atualização (2026-12-22):** o módulo de palma/aplauso (banca como fonte de sinal) foi removido do escopo por decisão do autor; os trechos sobre ele neste documento são históricos.
+
 **Data de criação:** 2026-12-19  
 **Objetivo:** sair do hardware imaginado. Antes de comprar, cortar, furar ou ligar, identificar e medir o que existe, o que falta e o que só entra como módulo.
 

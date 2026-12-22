@@ -1,5 +1,7 @@
 # Ativo Vivo Upcycle — ligação ECU, ESP32 e sensores
 
+> **Atualização (2026-12-22):** o módulo de palma/aplauso (banca como fonte de sinal) foi removido do escopo por decisão do autor; os trechos sobre ele neste documento são históricos.
+
 **Status:** arquitetura elétrica e de sinais de referência.  
 **Data:** 2026-12-19  
 **Limite:** os pinos físicos da ECU e do ESP32 só podem ser fechados depois de identificar placa, revisão, firmware, sensores, motor e ventoinha. Este documento define funções, domínios de tensão, condicionamento e ordem segura de energização; não substitui o manual da placa nem o projeto elétrico do laboratório.

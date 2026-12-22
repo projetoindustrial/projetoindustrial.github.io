@@ -102,6 +102,9 @@ Consultados pelo relatório externo (Parte B10); não reabertos aqui. Detalhes e
 ## 6d. Relatório de verificação externo
 `material/09-auditoria/verificacao-externa_2026-12-21_v1.md`: relatório de uma LLM com navegação livre (2026-12-21), com evidência por item. Aproveitado onde indicado acima; o que foi conferido por mim está marcado.
 
+## 6e. Teste em celular
+`material/09-auditoria/teste-celular_2026-12-22_v1.md`: relatório do Muse (2026-12-22). Usado só no que bate com a página e com os dados (ver auditoria v6).
+
 ## 7. Dados sintéticos
 A simulação (`material/10-modo-conceito/`) e o `exemplo-sintetico.csv` são do próprio projeto e não vêm de medição nem de fonte externa. As premissas do modelo (ressonância, amortecimento, ruído, escala de severidade) são hipóteses sem fonte e estão listadas nos limites do documento da simulação.
 

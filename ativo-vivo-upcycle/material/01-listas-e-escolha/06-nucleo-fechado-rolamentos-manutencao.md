@@ -1,5 +1,7 @@
 # Núcleo fechado — Lista 2: rolamentos + manutenção
 
+> **Atualização (2026-12-22):** o módulo de palma/aplauso (banca como fonte de sinal) foi removido do escopo por decisão do autor; os trechos sobre ele neste documento são históricos.
+
 **Data da decisão:** 2026-12-19  
 **Decisão:** fechar o núcleo do projeto integrador na combinação **Bancada de Rolamentos + Manutenção** da Lista 2.  
 **Nome de trabalho da bancada:** Ativo Vivo Upcycle.

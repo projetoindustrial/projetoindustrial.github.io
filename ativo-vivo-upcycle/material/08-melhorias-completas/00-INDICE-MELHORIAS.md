@@ -1,5 +1,7 @@
 # Pacote de melhorias completas — Ativo Vivo Upcycle
 
+> **Atualização (2026-12-22):** o módulo de palma/aplauso (banca como fonte de sinal) foi removido do escopo por decisão do autor; os trechos sobre ele neste documento são históricos.
+
 **Data:** 2026-12-19  
 **Versão:** 1.0  
 **Objetivo:** elevar a defensabilidade experimental, a segurança e a confiabilidade metrológica do núcleo (rolamentos + manutenção), e abrir caminho para instrumentação dedicada no ESP32 em substituição/complemento ao Phyphox.

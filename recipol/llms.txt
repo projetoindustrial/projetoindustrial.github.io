@@ -23,6 +23,11 @@
   empresas 45, anúncios 15) com matriz, etapa, unidade, fonte e status.
   PVC/cloro em PP/PE: NÃO ENCONTRADO em fonte aberta.
 
+## Conceitos
+- [Mapa das fichas de conceito](fichas.html): 104 fichas derivadas dos documentos
+  de origem, em 17 grupos, com busca e relações por menção de ID. Conceito
+  exploratório, não decidido; nenhuma ficha autoriza projeto, compra ou ensaio.
+
 ## Blocos vizinhos
 - ID Polímero: identificação FT-IR no navegador.
 - Simulador de rotas: PET para carbono sólido, pirólise/equilíbrio com limite por número.

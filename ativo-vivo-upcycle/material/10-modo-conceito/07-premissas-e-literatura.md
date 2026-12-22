@@ -14,3 +14,6 @@ Fonte: relatório externo de verificação (`../09-auditoria/verificacao-externa
 - A conclusão "o envelope com taxa de 10 kHz detecta bem" vale para ressonâncias de até cerca de 3 a 4 kHz. Para ressonâncias de 9 a 33 kHz, que a literatura consultada cita, o sensor e a taxa recomendados (IIS3DWB, banda de 6 kHz) podem não bastar.
 - A banda ENV4 (5 a 40 kHz) exigiria amostragem acima de 80 kHz (cálculo próprio, Nyquist); nenhum sensor da tabela de `05-instrumentacao-conceitual.md` cobre isso.
 - Os números das simulações continuam sendo do modelo; a literatura só situa as premissas.
+
+## Atualização S7
+As ressonâncias de 9, 15 e 33 kHz foram simuladas em `08-simulacao-alta-ressonancia.md`: uma cadeia de 6,3 kHz detecta mal acima de 9 kHz. As leituras acima sobre ressonâncias não simuladas ficam superadas por esse resultado.

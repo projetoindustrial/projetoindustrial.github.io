@@ -3,7 +3,7 @@
 Escopo: projeto somente conceito, sem hardware. Cada sprint termina com entrega verificável e atualiza HANDOFF e manifesto. Regras que valem em todas: toda afirmação com fonte; premissa sem fonte é rotulada como premissa; simulação não é dado real.
 
 ## Status
-S0 a S6 concluídas (S1: pasta 08 com fontes; S2: `03-simulacao-sensibilidade.md`; S3: `04-simulacao-confusao.md`; S4: página com seletor de variante, painel de detecção e acessibilidade; S5: `05-instrumentacao-conceitual.md`). S6: `06-roteiro-apresentacao.md`, `09-auditoria/auditoria_2026-12-20_v4.md` e pacote zip. Conceito v1.0 fechado.
+S0 a S6 concluídas (S1: pasta 08 com fontes; S2: `03-simulacao-sensibilidade.md`; S3: `04-simulacao-confusao.md`; S4: página com seletor de variante, painel de detecção e acessibilidade; S5: `05-instrumentacao-conceitual.md`). S6: `06-roteiro-apresentacao.md`, `09-auditoria/auditoria_2026-12-20_v4.md` e pacote zip. Conceito v1.0 fechado. S7 (2026-12-22): `08-simulacao-alta-ressonancia.md`.
 
 ## S0 — Fechamento da base
 - Mesclar o PR #32 (modo conceito e simulação v1).

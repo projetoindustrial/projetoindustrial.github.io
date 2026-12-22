@@ -158,3 +158,7 @@ Relatório de verificação por LLM com navegação (`09-auditoria/verificacao-e
 ## Atualização 2026-12-22 — palma/aplauso removido e teste no celular
 
 Decisão do autor: o cenário de palma/aplauso da banca é desnecessário e foi removido da página e do escopo. Teste no celular (Muse) conferido: painel e variantes batem com os dados; corrigidos slider da ventoinha, retorno de link externo, rodapé e ponte severidade 5 = forte. Auditoria v6. Pacote v4.
+
+## Atualização 2026-12-22 — S7, ressonâncias altas
+
+`10-modo-conceito/08-simulacao-alta-ressonancia.md`: cadeia de 6,3 kHz detecta 100% em 3 kHz, só com defeito forte em 9 kHz e falha em 15 e 33 kHz; banda larga (100 kHz) detecta 100% (otimista). Recomendação de sensor vale até cerca de 3 kHz de ressonância. Auditoria v7. Pacote v5.

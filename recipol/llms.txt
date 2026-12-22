@@ -1,0 +1,33 @@
+# RECIPOL — roteamento de resíduos poliméricos
+
+> Pesquisa e dataset aberto sobre decisão por lote para resíduo plástico pós-consumo:
+> separar, formular, dissolver, converter termicamente ou rejeitar, por custo por kg
+> aprovado contra especificação verificável. Estado: pesquisa, sem lote real, sem
+> comprador localizado para composto PP/PE misto, limite PVC/cloro em peça NÃO ENCONTRADO.
+
+## Dados
+- [Dataset v0.6 (CSV, 498 linhas)](dataset-v0.csv): evidências com matriz, etapa, unidade,
+  condição, origem, escopo, uso e confiabilidade. 382 linhas A_AUDITAR; nenhuma linha
+  aprova kg de lote sozinha; nenhum preço é transação.
+- [LEIA_ME do dataset](LEIA_ME-dataset.md): composição, rótulos e o que o dataset não é.
+
+## Método
+- BLQ04: nenhum número entra sem matriz, etapa, unidade e condição. Alegação não vira
+  medição; contagem não vira massa sem tamanho/forma/densidade; null não é zero.
+- ACC (Árvore Custo-Consciente): custo total = equipamento + operação + preparação +
+  erros + resíduos, erro assimétrico; pureza sem recuperação não é resultado.
+
+## Limites
+- [Biblioteca de limites](limites.html): 112 linhas (matriz 18, normas 34,
+  empresas 45, anúncios 15) com matriz, etapa, unidade, fonte e status.
+  PVC/cloro em PP/PE: NÃO ENCONTRADO em fonte aberta.
+
+## Conceitos
+- [Mapa das fichas de conceito](fichas.html): 108 fichas derivadas dos documentos
+  de origem, em 17 grupos, com busca e relações por menção de ID. Conceito
+  exploratório, não decidido; nenhuma ficha autoriza projeto, compra ou ensaio.
+
+## Blocos vizinhos
+- ID Polímero: identificação FT-IR no navegador (biblioteca embutida inclui PVC, com 2 espectros de uma única fonte).
+- Simulador de rotas: PET para carbono sólido, pirólise/equilíbrio com limite por número.
+- [Método ACC+BLQ04](metodo-acc-blq04.md): evidência admissível, bloqueios BLQ01-BLQ18, custo total com erro assimétrico.

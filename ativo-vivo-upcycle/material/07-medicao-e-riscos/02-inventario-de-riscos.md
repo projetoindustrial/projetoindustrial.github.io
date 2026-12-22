@@ -1,5 +1,7 @@
 # Inventário de riscos — Ativo Vivo Upcycle
 
+> **Atualização (2026-12-22):** o módulo de palma/aplauso (banca como fonte de sinal) foi removido do escopo por decisão do autor; os trechos sobre ele neste documento são históricos.
+
 **Data:** 2026-12-19  
 **Status:** inventário inicial para apreciação de risco. Não é laudo, não declara conformidade e não substitui responsável técnico/SENAI.
 

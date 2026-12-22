@@ -154,3 +154,7 @@ Fechamento: roteiro de apresentação (`10-modo-conceito/06-roteiro-apresentacao
 ## Atualização 2026-12-21 — verificação externa aplicada
 
 Relatório de verificação por LLM com navegação (`09-auditoria/verificacao-externa_2026-12-21_v1.md`) conferido e aplicado (auditoria v5): fatores por fabricante (SNR, Schaeffler, NTN, NSK), nº de esferas calculado, licenças e datas dos repositórios, edições de normas, limites de barramento do ADXL345, MPU-6050 obsoleto, preços indicativos e `07-premissas-e-literatura.md` (ressonâncias reais de 9 a 33 kHz fora do que foi simulado). Página: variante Schaeffler e estilo dos botões selecionados. Pacote v3.
+
+## Atualização 2026-12-22 — palma/aplauso removido e teste no celular
+
+Decisão do autor: o cenário de palma/aplauso da banca é desnecessário e foi removido da página e do escopo. Teste no celular (Muse) conferido: painel e variantes batem com os dados; corrigidos slider da ventoinha, retorno de link externo, rodapé e ponte severidade 5 = forte. Auditoria v6. Pacote v4.

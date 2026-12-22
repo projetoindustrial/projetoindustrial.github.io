@@ -1,5 +1,7 @@
 # Ativo Vivo Upcycle — desenho do firmware e do playbook
 
+> **Atualização (2026-12-22):** o módulo de palma/aplauso (banca como fonte de sinal) foi removido do escopo por decisão do autor; os trechos sobre ele neste documento são históricos.
+
 **Status:** arquitetura de firmware e lógica de decisão de referência.  
 **Data:** 2026-12-19  
 **Escopo:** ECU aberta, ESP32 original, celular/Phyphox, servidor/telão, controle de videogame e playbook de diagnóstico/ajuste.

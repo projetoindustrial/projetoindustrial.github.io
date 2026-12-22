@@ -19,6 +19,8 @@ Nada aqui é dado medido. Onde há fonte publicada, ela vem citada; onde não h�
 | 9 | Celular e taxa do Phyphox | Nenhuma taxa assumida. A simulação varre 1, 2, 5 e 10 kHz (ver `01-simulacao-deteccao-sintetica.md`). |
 | 10 | Laboratório SENAI | Fora do escopo conceitual. |
 
+| 11 | Palma/aplauso da banca | Removido do escopo por decisão do autor em 2026-12-22; a página não tem mais esse cenário. |
+
 ## O que fica adiado
 - `07-medicao-e-riscos/` (fichas de medição das peças reais): só se um dia houver hardware.
 - Checklist go/no-go de `08-melhorias-completas/` e protocolo experimental MVP 0.1/0.2: viram descrição de como o ensaio seria feito, não tarefas em andamento.

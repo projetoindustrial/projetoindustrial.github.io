@@ -52,7 +52,7 @@
   .avu-playbook p{margin:0;color:var(--hatch-widget-muted,#64748b);line-height:1.5;font-size:14px}
   .avu-evidence{margin:12px 0 0;padding:0;list-style:none;display:grid;gap:7px}
   .avu-evidence li{padding:8px 10px;border-radius:12px;background:var(--hatch-widget-surface-muted,#eef2f7);font-size:13px;line-height:1.35}
-  .avu-flow{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:22px;padding:16px 14px 12px;align-items:stretch}
+  .avu-flow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:22px;padding:16px 14px 12px;align-items:stretch}
   .avu-node{position:relative;padding:11px 9px;border:1.5px solid var(--hatch-widget-border,#cbd5e1);border-radius:16px;background:var(--hatch-widget-surface-muted,#eef2f7);text-align:center;min-height:86px;display:flex;flex-direction:column;justify-content:center;transition:.25s ease}
   .avu-node:not(:last-child)::after{content:"";position:absolute;right:-18px;top:50%;width:13px;height:2px;background:var(--hatch-widget-muted,#94a3b8);box-shadow:5px 0 0 -1px var(--hatch-widget-muted,#94a3b8)}
   .avu-node b{font-size:13px;line-height:1.15}.avu-node span{margin-top:5px;color:var(--hatch-widget-muted,#64748b);font-size:11px;line-height:1.3}
@@ -107,13 +107,12 @@
     <button type="button" data-mode="bpfo" aria-pressed="false">Defeito pista externa</button>
     <button type="button" data-mode="misalign" aria-pressed="false">Desalinhamento</button>
     <button type="button" data-mode="flow" aria-pressed="false">Fluxo turbulento</button>
-    <button type="button" data-mode="clap" aria-pressed="false">Palma / aplauso</button>
   </div>
 
   <div class="avu-sliders">
     <div class="avu-slider"><label>Rotação do eixo <output id="avu-rpm-out"></output></label><input id="avu-rpm" type="range" min="300" max="2400" step="50" aria-label="Rotação do eixo"></div>
     <div class="avu-slider"><label>Carga radial <output id="avu-load-out"></output></label><input id="avu-load" type="range" min="0" max="100" step="5" aria-label="Carga radial"></div>
-    <div class="avu-slider"><label>Ventoinha / damper <output id="avu-fan-out"></output></label><input id="avu-fan" type="range" min="0" max="100" step="5" aria-label="Ventoinha e damper"></div>
+    <div class="avu-slider"><label>Ventoinha / damper <output id="avu-fan-out"></output></label><input id="avu-fan" type="range" min="0" max="100" step="1" aria-label="Ventoinha e damper"></div>
   </div>
 
   <div class="avu-opts" role="group" aria-label="Variante do rolamento 6305"><b>Rolamento 6305:</b>
@@ -303,7 +302,8 @@
         <button type="button" data-dcfg="e10" aria-pressed="false">10 kHz, bruto + envelope</button></div>
       <div class="avu-detgrid" id="avu-det-out" role="status" aria-live="polite"></div>
       <details><summary>Pista externa por ressonância e sensor (1.200 rpm, severidade 5, amortecimento 1 ms)</summary>
-        <div class="avu-tscroll"><table id="avu-s2tab"></table></div></details>
+        <div class="avu-tscroll"><table id="avu-s2tab"></table></div>
+        <p class="avu-note">Severidade 5 é a "forte" dos cartões (e "fraca" é 2). A tabela mede só a detecção de pista externa com 5% de falso alarme; os cartões mostram a classificação em quatro classes, por isso os números diferem.</p></details>
       <p class="avu-note">Classificador discriminante linear em quatro classes (saudável, pista externa, pista interna e desalinhamento), 100 simulações de treino e 100 de teste por classe, intervalo de confiança de 95% de Wilson. Dados 100% sintéticos: ressonância de 3 kHz conhecida e ruído branco são hipóteses; a literatura consultada cita ressonâncias mais altas (exemplos de 9 a 33 kHz), então o resultado do sensor de 10 kHz é otimista por construção (<a href="https://github.com/projetoindustrial/projetoindustrial.github.io/blob/main/ativo-vivo-upcycle/material/10-modo-conceito/07-premissas-e-literatura.md">premissas e literatura</a>). O desalinhamento é só um aumento de 2x e 3x da rotação. Detalhes e limites: <a href="https://github.com/projetoindustrial/projetoindustrial.github.io/blob/main/ativo-vivo-upcycle/material/10-modo-conceito/04-simulacao-confusao.md">matriz de confusão</a> e <a href="https://github.com/projetoindustrial/projetoindustrial.github.io/blob/main/ativo-vivo-upcycle/material/10-modo-conceito/03-simulacao-sensibilidade.md">sensibilidade</a>.</p>
     </div>
   </section>
@@ -311,7 +311,6 @@
   <section class="avu-panel" aria-label="Fluxograma vivo">
     <div class="avu-panel-title">Fluxograma vivo <span>o sinal atravessa a bancada e volta como ajuste</span></div>
     <div class="avu-flow">
-      <div class="avu-node" data-node="clap"><b>Palma</b><span>sincroniza relógios</span></div>
       <div class="avu-node" data-node="sensors"><b>Sensores + Phyphox</b><span>CKP · ECT · MAP · FFT</span></div>
       <div class="avu-node" data-node="ecu"><b>ECU aberta</b><span>limites e diagnóstico</span></div>
       <div class="avu-node" data-node="esp"><b>ESP32</b><span>PWM · eventos · controle</span></div>
@@ -321,7 +320,7 @@
     <div class="avu-feedback" id="avu-feedback">Realimentação: o playbook recomenda; o operador ajusta carga, rotação, alinhamento, lubrificação ou damper; os sensores medem a resposta.</div>
   </section>
 
-  <p class="avu-note">Desenho conceitual interativo. Os valores são simulados para mostrar a lógica da bancada; na montagem real, cada canal precisa de calibração, posição repetível e linha de base com rolamento saudável. Frequências do rolamento 6305 calculadas com os fatores publicados pela NTN-SNR para o 6305ZZ (7 esferas; outros fabricantes e modelos diferem). Desenho cotado, riscos e protocolo: <a href="https://github.com/projetoindustrial/projetoindustrial.github.io/tree/main/ativo-vivo-upcycle/material">material do projeto</a>. Origem dos dados: <a href="https://github.com/projetoindustrial/projetoindustrial.github.io/blob/main/ativo-vivo-upcycle/FONTES-E-ATRIBUICOES.md">fontes e atribuições</a>.</p>
+  <p class="avu-note">Desenho conceitual interativo. Os valores são simulados para mostrar a lógica da bancada; na montagem real, cada canal precisa de calibração, posição repetível e linha de base com rolamento saudável. Frequências do rolamento 6305 calculadas com os fatores da variante de rolamento escolhida acima (a nota da variante traz os fatores e a fonte); fabricantes e modelos diferentes publicam fatores diferentes. Desenho cotado, riscos e protocolo: <a href="https://github.com/projetoindustrial/projetoindustrial.github.io/tree/main/ativo-vivo-upcycle/material">material do projeto</a>. Origem dos dados: <a href="https://github.com/projetoindustrial/projetoindustrial.github.io/blob/main/ativo-vivo-upcycle/FONTES-E-ATRIBUICOES.md">fontes e atribuições</a>.</p>
 </div>
 </main>
 
@@ -341,6 +340,7 @@
   var root=document.getElementById('avu-root');
   function $(id){return document.getElementById(id)}
   function fmt(n,d){return Number(n).toLocaleString('pt-BR',{minimumFractionDigits:d,maximumFractionDigits:d})}
+  window.addEventListener('pageshow',function(ev){if(ev.persisted)render()});
   function save(next){state=Object.assign({},defaults,next);if(bridge&&bridge.setState)bridge.setState(state);render()}
   function setMode(mode){
     var next=Object.assign({},state,{mode:mode});
@@ -374,7 +374,7 @@
   window.addEventListener('hatch-widget-state',function(e){if(e.detail&&e.detail.state){state=Object.assign({},defaults,e.detail.state);render()}});
 
   function render(){
-    var mode=state.mode,rpm=Number(state.rpm),load=Number(state.load),fan=Number(state.fan);
+    var mode=(['healthy','bpfo','misalign','flow'].indexOf(state.mode)<0)?'healthy':state.mode,rpm=Number(state.rpm),load=Number(state.load),fan=Number(state.fan);
     root.querySelectorAll('[data-mode]').forEach(function(btn){btn.classList.toggle('active',btn.dataset.mode===mode);btn.setAttribute('aria-pressed',String(btn.dataset.mode===mode))});
     $('avu-rpm').value=rpm;$('avu-load').value=load;$('avu-fan').value=fan;
     $('avu-rpm-out').textContent=fmt(rpm,0)+' rpm';$('avu-load-out').textContent=fmt(load,0)+'%';$('avu-fan-out').textContent=fmt(fan,0)+'%';
@@ -389,7 +389,7 @@
     var reCell=velocity*.006/0.0000156;
     var dp=2+velocity*velocity*1.7+(mode==='flow'?34:0);
     var temp=36+load*.16+rpm/240+(mode==='bpfo'?8:mode==='misalign'?5:mode==='flow'?-3:0);
-    var vibBase={healthy:.75,bpfo:3.9,misalign:2.7,flow:1.15,clap:.85}[mode];
+    var vibBase={healthy:.75,bpfo:3.9,misalign:2.7,flow:1.15}[mode];
     var vib=vibBase*(0.72+rpm/2400*.45+load/260);
     $('avu-m-rpm').textContent=fmt(rpm,0)+' rpm';
     $('avu-m-bpfo').textContent=fmt(bpfo,1)+' Hz';
@@ -412,8 +412,7 @@
       healthy:{status:'NORMAL',cls:'',title:'Ativo saudável',action:'Manter operação, registrar a linha de base e repetir nas mesmas rotação e carga.',evidence:['Espectro sem família dominante de defeito.','Temperatura e vibração compatíveis com a base.','Fluxo ordenado após colmeia e telas.'],nodes:['sensors','ecu','esp','server','screen'],fft:'linha de base'},
       bpfo:{status:'ALERTA',cls:'bad',title:'Hipótese: defeito na pista externa',action:'Reduzir carga, inspecionar o alojamento e programar a substituição do cartucho. Não concluir só pelo ruído.',evidence:['Pico repetido próximo de BPFO ('+fmt(bpfo,1)+' Hz) e harmônicos.','Knock e microfone sobem antes da temperatura.','A assinatura acompanha a rotação do eixo.'],nodes:['sensors','ecu','esp','server','screen'],fft:'BPFO + harmônicos'},
       misalign:{status:'ATENÇÃO',cls:'warn',title:'Hipótese: desalinhamento / carga lateral',action:'Parar, conferir alinhamento, fixação dos mancais e tensão da correia; repetir o ensaio após o ajuste.',evidence:['Energia forte em 1× e 2× a rotação.','Vibração responde à carga radial.','Temperatura sobe sem família BPFO dominante.'],nodes:['sensors','ecu','esp','server','screen'],fft:'1× / 2× rotação'},
-      flow:{status:'FLUXO',cls:'info',title:'Transição para turbulência',action:'Reduzir damper ou remover a obstrução e comparar Reynolds, perda de carga e imagem do escoamento.',evidence:['Filamentos deixam de ser paralelos após o obstáculo.','Perda de carga sobe para '+fmt(dp,0)+' Pa na simulação.','Reynolds da célula indica regime de transição/turbulento.'],nodes:['sensors','esp','server','screen'],fft:'ruído aerodinâmico amplo'},
-      clap:{status:'SINCRONIZADO',cls:'info',title:'Palma detectada',action:'Marcar o mesmo instante no celular, ESP32, ECU e servidor. No fim, contar palmas e medir energia do aplauso.',evidence:['Impulso acústico curto e reconhecível.','FFT mostra evento transitório, não defeito do rolamento.','A banca vira fonte de sinal mensurável.'],nodes:['clap','sensors','esp','server','screen'],fft:'transitório acústico'}
+      flow:{status:'FLUXO',cls:'info',title:'Transição para turbulência',action:'Reduzir damper ou remover a obstrução e comparar Reynolds, perda de carga e imagem do escoamento.',evidence:['Filamentos deixam de ser paralelos após o obstáculo.','Perda de carga sobe para '+fmt(dp,0)+' Pa na simulação.','Reynolds da célula indica regime de transição/turbulento.'],nodes:['sensors','esp','server','screen'],fft:'ruído aerodinâmico amplo'}
     }[mode];
     $('avu-status').textContent=info.status;$('avu-status').className='avu-status '+info.cls;
     $('avu-diagnosis').textContent=info.title;$('avu-action').textContent=info.action;$('avu-fft-label').textContent=info.fft;
@@ -423,7 +422,7 @@
       node.classList.toggle('on',on);
       node.classList.toggle('alert',mode==='bpfo'&&on&&(node.dataset.node==='ecu'||node.dataset.node==='screen'));
     });
-    $('avu-feedback').textContent=mode==='bpfo'?'Realimentação: playbook manda reduzir carga e inspecionar; ao trocar o cartucho, BPFO deve desaparecer do espectro.':mode==='flow'?'Realimentação: fechar o damper ou retirar o obstáculo deve reorganizar os filamentos e derrubar a perda de carga.':mode==='clap'?'Realimentação: a palma alinha os relógios; as palmas finais viram contagem, energia e espectro do aplauso.':'Realimentação: o playbook recomenda; o operador ajusta carga, rotação, alinhamento, lubrificação ou damper; os sensores medem a resposta.';
+    $('avu-feedback').textContent=mode==='bpfo'?'Realimentação: playbook manda reduzir carga e inspecionar; ao trocar o cartucho, BPFO deve desaparecer do espectro.':mode==='flow'?'Realimentação: fechar o damper ou retirar o obstáculo deve reorganizar os filamentos e derrubar a perda de carga.':'Realimentação: o playbook recomenda; o operador ajusta carga, rotação, alinhamento, lubrificação ou damper; os sensores medem a resposta.';
 
     var spectrum=$('avu-spectrum');
     spectrum.setAttribute('role','img');spectrum.setAttribute('aria-label','Espectro simulado, 0 a 250 Hz: '+info.fft);
@@ -438,7 +437,6 @@
       if(mode==='bpfo'){peak(bpfo,2.4,82);peak(bpfo*2,3,54);peak(bpfo*3,3.6,32)}
       if(mode==='healthy'){peak(bpfo,3,7);peak(bpfi,3,5)}
       if(mode==='flow'){h+=18+22*Math.sin(i/5)*Math.sin(i/5)}
-      if(mode==='clap'){h+=34*Math.exp(-Math.pow(f-118,2)/(2*42*42))}
       var bar=document.createElement('div');bar.className='avu-bar';
       bar.style.height=Math.min(132,h)+'px';
       if(mode==='bpfo'&&Math.abs(f-bpfo)<5)bar.classList.add('hot');

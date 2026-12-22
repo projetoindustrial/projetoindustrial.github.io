@@ -1,5 +1,7 @@
 # Ativo Vivo Upcycle — ECU, mineradora, máquina de lavar e rolamento real
 
+> **Atualização (2026-12-22):** o módulo de palma/aplauso (banca como fonte de sinal) foi removido do escopo por decisão do autor; os trechos sobre ele neste documento são históricos.
+
 **Status:** conceito livre para desenvolvimento; nenhum tema foi fechado.  
 **Data:** 2026-12-19
 

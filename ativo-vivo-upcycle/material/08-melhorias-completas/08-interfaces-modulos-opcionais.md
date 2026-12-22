@@ -1,5 +1,7 @@
 # Interfaces dos módulos opcionais
 
+> **Atualização (2026-12-22):** o módulo de palma/aplauso (banca como fonte de sinal) foi removido do escopo por decisão do autor; os trechos sobre ele neste documento são históricos.
+
 > **Modo conceito (2026-12-20):** o projeto é somente conceito; não há hardware nem ensaio previsto. Este documento descreve como seria feito, não é tarefa em andamento. Ver `10-modo-conceito/00-premissas-modo-conceito.md`.
 
 **Regra de arquitetura:** o núcleo (Configuração 0 = rolamentos + manutenção) funciona sem estes módulos. Cada módulo só é ligado quando houver driver, feedback, limite, deadman (quando aplicável) e permissivo.

@@ -16,7 +16,7 @@ th,td{border:1px solid #ccc;padding:5px 7px;text-align:left;vertical-align:top}
 th{position:sticky;top:0;background:inherit}
 .tag{display:inline-block;padding:0 6px;border:1px solid #999;border-radius:8px;font-size:.75rem}
 table{display:block;max-width:100%;overflow-x:auto}body{overflow-wrap:break-word}
-input,select{max-width:100%;box-sizing:border-box}.dica{display:none;font-size:.85rem;opacity:.8}@media(max-width:700px){.dica{display:block}}
+input,select{max-width:100%;box-sizing:border-box}.dica{display:none;font-size:.85rem;opacity:.8}td:nth-child(-n+3){white-space:nowrap}
 </style>
 </head>
 <body>
@@ -25,15 +25,15 @@ input,select{max-width:100%;box-sizing:border-box}.dica{display:none;font-size:.
 separar, formular, dissolver, converter termicamente ou rejeitar — por custo por kg
 aprovado contra especificação verificável, com pureza e recuperação juntas.</p>
 
-<div class="aviso"><strong>Estado honesto:</strong> dataset v0.6 com <strong>498 linhas</strong>
+<div class="aviso"><strong>Estado honesto:</strong> dataset v0.7 com <strong>498 linhas</strong>
 de evidência coletada de fontes públicas. 382 linhas estão <span class="tag">A_AUDITAR</span>;
 nenhuma linha aprova kg de lote sozinha; não há preço de transação na base (preços são
 pedido, índice sem método ou mínimo de leilão); comprador de composto PP/PE misto e limite
 numérico de PVC/cloro em peça seguem <strong>NÃO ENCONTRADOS</strong>. Ferramenta de
 pesquisa e ensino — não use para decisão de segurança, conformidade ou compra.</div>
 
-<h2>Dataset v0 — buscar e filtrar</h2>
-<p>Baixar: <a href="dataset-v0.csv">dataset-v0.csv</a> ·
+<h2>Dataset v0.7 — buscar e filtrar</h2>
+<p>Baixar: <a href="dataset-v0.csv">CSV (v0.7)</a> ·
 <a href="LEIA_ME-dataset.md">LEIA_ME do dataset</a> ·
 <a href="llms.txt">llms.txt</a></p>
 <div class="controls">
@@ -93,17 +93,21 @@ else if(c==='\n'){row.push(cur);out.push(row);row=[];cur=''}
 else if(c!=='\r')cur+=c}
 if(cur||row.length){row.push(cur);out.push(row)}return out}
 function esc(s){return s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
+function leg(s){return s.replace(/_/g,' ')}
+function dica(){const t=document.querySelector('table');document.querySelector('.dica').style.display=t.scrollWidth>t.clientWidth+1?'block':'none'}
+addEventListener('resize',dica);
 function render(){
  const term=q.value.toLowerCase(),b=baseSel.value,cf=confSel.value;
  const f=rows.filter(r=>(!b||r.origem_base===b)&&(!cf||r.confiabilidade===cf)&&
   (!term||Object.values(r).join(' ').toLowerCase().includes(term)));
  count.textContent=f.length+' de '+rows.length+' linhas';
  tb.innerHTML=f.slice(0,200).map(r=>'<tr><td>'+esc(r.id)+'</td><td>'+esc(r.origem_base)+
- '</td><td>'+esc(r.no)+'</td><td>'+esc(r.matriz.slice(0,80))+'</td><td>'+esc(r.metrica.slice(0,80))+
- '</td><td>'+esc(r.valor||r.valor_texto)+'</td><td>'+esc(r.unidade)+'</td><td>'+
+ '</td><td>'+esc(r.no)+'</td><td>'+esc(leg(r.matriz.slice(0,80)))+'</td><td>'+esc(leg(r.metrica.slice(0,80)))+
+ '</td><td>'+esc(leg(r.valor||r.valor_texto))+'</td><td>'+esc(r.unidade)+'</td><td>'+
  (r.fonte_url?'<a href="'+esc(r.fonte_url)+'">'+esc(r.fonte.slice(0,60))+'</a>':esc(r.fonte.slice(0,60)))+
  '</td><td>'+esc(r.confiabilidade)+'</td></tr>').join('');
  more.textContent=f.length>200?'Mostrando 200 de '+f.length+' — refine a busca ou baixe o CSV.':'';
+ dica();
 }
 fetch('dataset-v0.csv').then(r=>r.text()).then(t=>{
  const p=parseCSV(t),h=p[0];

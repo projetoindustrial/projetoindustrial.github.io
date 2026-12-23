@@ -26,6 +26,12 @@
       "ordem": 4,
       "titulo": "Dados e normas",
       "descricao": "Bases abertas, ferramentas e normas com licença resumida."
+    },
+    {
+      "id": "oleo-gas-offshore",
+      "ordem": 5,
+      "titulo": "Óleo & Gás Offshore",
+      "descricao": "Recursos, carreiras e bolsas em petróleo, gás e offshore."
     }
   ],
   "tarefas": [
@@ -282,14 +288,14 @@
     },
     {
       "id": "recursos",
-      "tipo": "conteudo",
+      "tipo": "ferramenta",
       "nome": "Recursos O&G",
       "url": "recursos.html",
-      "familia": "vagas-educacao",
+      "familia": "oleo-gas-offshore",
       "tarefas": [
         "emprego"
       ],
-      "descricao_repo": null,
+      "descricao_repo": "Grupos, canais, portais, dados e normas de petróleo e gás offshore.",
       "rotulo_qf": "Recursos O&G",
       "texto_qf": "Grupos, canais, portais, dados e normas de petróleo e gás offshore.",
       "ordem_qf": 3,
@@ -297,14 +303,14 @@
     },
     {
       "id": "carreiras",
-      "tipo": "conteudo",
+      "tipo": "ferramenta",
       "nome": "Carreiras e Bolsas",
       "url": "carreiras.html",
-      "familia": "vagas-educacao",
+      "familia": "oleo-gas-offshore",
       "tarefas": [
         "emprego"
       ],
-      "descricao_repo": null,
+      "descricao_repo": "Carreiras, bolsas e portais; grupos e canais de vagas.",
       "rotulo_qf": "Carreiras e Bolsas",
       "texto_qf": "Carreiras, bolsas e portais; grupos e canais de vagas.",
       "ordem_qf": 4,
@@ -462,7 +468,7 @@
       }
     ],
     "familias_titulo": "Ferramentas por tema",
-    "familias_subtitulo": "Tudo organizado em quatro áreas. Escolha a que faz sentido agora.",
+    "familias_subtitulo": "Tudo organizado em cinco áreas. Escolha a que faz sentido agora.",
     "familias_botao": "Ver ferramentas",
     "tarefa_titulo": "Prefere escolher pelo que precisa fazer?",
     "tarefa_botao": "Qual ferramenta usar",
@@ -500,18 +506,6 @@
       {
         "label": "Óleo & Gás Offshore",
         "items": [
-          {
-            "id": "recursos",
-            "label": "Recursos O&G",
-            "href": "/recursos.html",
-            "icon": "<ellipse cx=\"12\" cy=\"5\" rx=\"9\" ry=\"3\"/><path d=\"M21 12c0 1.66-4 3-9 3s-9-1.34-9-3\"/><path d=\"M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5\"/>"
-          },
-          {
-            "id": "carreiras",
-            "label": "Carreiras & Bolsas",
-            "href": "/carreiras.html",
-            "icon": "<rect x=\"2\" y=\"7\" width=\"20\" height=\"14\" rx=\"2\"/><path d=\"M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2\"/>"
-          },
           {
             "id": "vagas-comunidades",
             "label": "Vagas & Comunidades",
@@ -560,7 +554,8 @@
             "href": "/tema.html?t=petroquimica",
             "icon": "<path d=\"M9 3h6v4H9zM9 11h6v10H9zM5 7h14v4H5z\"/>"
           }
-        ]
+        ],
+        "familia": "oleo-gas-offshore"
       }
     ],
     "paginas_com_menu": [

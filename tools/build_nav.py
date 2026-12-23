@@ -81,6 +81,9 @@ def nav_model(fam):
                for i in fam["itens"] if i["familia"] == f["id"] and i["tipo"] == "ferramenta"]
         its.insert(0, {"id": "familia-" + f["id"], "label": "Visão geral", "url": f"familias/{f['id']}/",
                        "icon": fam["menu"]["icone_visao_geral"]})
+        for x in fam["menu"]["grupos_extras"]:
+            if x.get("familia") == f["id"]:
+                its += [{"id": e["id"], "label": e["label"], "url": e["href"].lstrip("/"), "icon": e["icon"]} for e in x["items"]]
         grupos.append({"id": f["id"], "label": f["titulo"], "items": its})
     return grupos
 
@@ -89,7 +92,7 @@ def shell_nav_json(fam):
     m = fam["menu"]
     def it(x):
         return {"id": x["id"], "label": x["label"], "href": "/" + x["url"], "icon": x["icon"]}
-    groups = [{"label": g["label"], "items": [it(x) for x in g["items"]]} for g in nav_model(fam)] + m["grupos_extras"]
+    groups = [{"label": g["label"], "items": [it(x) for x in g["items"]]} for g in nav_model(fam)] + [g for g in m["grupos_extras"] if not g.get("familia")]
     return json.dumps({"version": 2, "logo": m["logo"], "items": [m["inicio"]] + m.get("extra_itens", []), "groups": groups}, ensure_ascii=False, indent=1) + "\n"
 
 

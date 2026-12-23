@@ -78,6 +78,28 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   });
 
+  // ===== Busca do topo: ferramentas do menu (Enter abre a primeira que combina) =====
+  const busca = document.querySelector('.search-bar input:not(#globalSearch)');
+  if (busca) {
+    const itens = Array.from(document.querySelectorAll('.sidebar-nav a.nav-item'));
+    const lista = document.createElement('datalist');
+    lista.id = 'busca-ferramentas';
+    itens.forEach((a) => {
+      const o = document.createElement('option');
+      o.value = a.textContent.trim();
+      if (o.value !== 'Visão geral') lista.appendChild(o);
+    });
+    document.body.appendChild(lista);
+    busca.setAttribute('list', lista.id);
+    busca.addEventListener('keydown', (e) => {
+      const q = busca.value.trim().toLowerCase();
+      if (e.key !== 'Enter' || !q) return;
+      const nome = (a) => a.textContent.trim().toLowerCase();
+      const alvo = itens.find((a) => nome(a) === q) || itens.find((a) => nome(a).includes(q));
+      if (alvo) window.location.href = alvo.href;
+    });
+  }
+
   // ===== Active nav item baseado no scroll (simples) =====
   // Pode ser expandido depois com Intersection Observer
 });

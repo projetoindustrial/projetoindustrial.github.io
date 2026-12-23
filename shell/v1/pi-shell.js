@@ -114,6 +114,11 @@
         }
       });
       var sIn = root.querySelector('.pi-search-in');
+      if (sIn) sIn.addEventListener('keydown', function (e) {
+        if (e.key !== 'Enter' || !sIn.value.trim()) return;
+        var links = root.querySelectorAll('.pi-nav .pi-item');
+        for (var i = 0; i < links.length; i++) if (links[i].style.display !== 'none' && links[i].href) { window.location.href = links[i].href; return; }
+      });
       if (sIn) sIn.addEventListener('input', function () {
         var q = sIn.value.trim().toLowerCase();
         var links = root.querySelectorAll('.pi-nav .pi-item');

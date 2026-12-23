@@ -4,11 +4,11 @@
   "metricas": [
     {
       "id": "cursos_ofertas_atuais",
-      "valor": 4824,
+      "valor": 7888,
       "unidade": "registros",
-      "escopo": "registros atuais no catálogo: 3.261 cursos/módulos com curso específico, 1.548 programas de referência e 15 alternativas de idioma",
-      "data": "2026-12-19",
-      "fonte": "projetoindustrial/catalogo-cursos-gratuitos dados/cursos.csv (contagem por situação e papel, conferida em 19/12/2026 pela auditoria do portal)",
+      "escopo": "registros atuais no catálogo: 4.654 cursos/módulos com curso específico, 3.219 programas de referência e 15 alternativas de idioma",
+      "data": "2026-09-30",
+      "fonte": "projetoindustrial/catalogo-cursos-gratuitos dados/cursos.csv (catálogo de 30/09/2026; contado em 23/12/2026)",
       "exibir_em": [
         "qual-ferramenta"
       ]
@@ -27,11 +27,11 @@
     },
     {
       "id": "cursos_atuais_com_curso",
-      "valor": 3261,
+      "valor": 4654,
       "unidade": "cursos",
       "escopo": "cursos e módulos atuais com curso específico (papel módulo), sem os programas de referência",
-      "data": "2026-12-19",
-      "fonte": "projetoindustrial/catalogo-cursos-gratuitos dados/cursos.csv (contagem por situação e papel, conferida em 19/12/2026 pela auditoria do portal)",
+      "data": "2026-09-30",
+      "fonte": "projetoindustrial/catalogo-cursos-gratuitos dados/cursos.csv (catálogo de 30/09/2026; contado em 23/12/2026)",
       "exibir_em": [
         "home",
         "qual-ferramenta"
@@ -39,11 +39,11 @@
     },
     {
       "id": "cursos_programas_referencia",
-      "valor": 1548,
+      "valor": 3219,
       "unidade": "programas",
       "escopo": "programas e referências atuais sem curso específico (papel referência)",
-      "data": "2026-12-19",
-      "fonte": "projetoindustrial/catalogo-cursos-gratuitos dados/cursos.csv (contagem por situação e papel, conferida em 19/12/2026 pela auditoria do portal)",
+      "data": "2026-09-30",
+      "fonte": "projetoindustrial/catalogo-cursos-gratuitos dados/cursos.csv (catálogo de 30/09/2026; contado em 23/12/2026)",
       "exibir_em": [
         "home",
         "qual-ferramenta"
@@ -62,11 +62,11 @@
     },
     {
       "id": "cursos_registros_publicados",
-      "valor": 13411,
+      "valor": 16475,
       "unidade": "registros",
       "escopo": "contagem técnica de linhas do cursos.csv (atuais + censo PNP 2023); não é número de cursos",
-      "data": "2026-12-19",
-      "fonte": "projetoindustrial/catalogo-cursos-gratuitos dados/cursos.csv (contagem por situação e papel, conferida em 19/12/2026 pela auditoria do portal)",
+      "data": "2026-09-30",
+      "fonte": "projetoindustrial/catalogo-cursos-gratuitos dados/cursos.csv (catálogo de 30/09/2026; contado em 23/12/2026)",
       "soma_de": [
         "cursos_ofertas_atuais",
         "cursos_censo_pnp_2023"

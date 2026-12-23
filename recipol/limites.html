@@ -16,6 +16,7 @@ th,td{border:1px solid #ccc;padding:5px 7px;text-align:left;vertical-align:top}
 th{position:sticky;top:0;background:inherit}
 .tag{display:inline-block;padding:0 6px;border:1px solid #999;border-radius:8px;font-size:.75rem}
 table{display:block;max-width:100%;overflow-x:auto}body{overflow-wrap:break-word}
+input,select{max-width:100%;box-sizing:border-box}.dica{display:none;font-size:.85rem;opacity:.8}@media(max-width:700px){.dica{display:block}}
 </style>
 </head>
 <body>
@@ -50,6 +51,7 @@ teto comercial. ABNT: nenhum limite de contaminação localizado.</li>
 <select id="fonte"><option value="">Todas as frentes</option></select>
 <span id="count"></span>
 </div>
+<p class="dica">Deslize a tabela para o lado para ver todas as colunas →</p>
 <table><thead><tr><th>Frente</th><th>Matriz/material</th><th>Contaminante/propriedade</th><th>Limite</th><th>Unidade</th><th>Etapa</th><th>Origem</th><th>Status</th></tr></thead>
 <tbody id="tb"></tbody></table>
 <script>
@@ -66,7 +68,7 @@ function render() {
   const termo = q.value.trim().toLowerCase();
   const sel = LINHAS.filter(l => (!fonte.value || l.fonte === fonte.value)
                               && (!termo || l.busca.includes(termo)));
-  count.textContent = sel.length + " de " + LINHAS.length + " linhas";
+  count.textContent = sel.length + " de " + LINHAS.length + " linhas" + (sel.length ? "" : " · nenhuma linha com esse filtro; limpe a busca ou troque a fonte");
   tb.innerHTML = sel.map(l => "<tr>" +
     `<td>${esc(l.fonte)}${l.id ? " " + esc(l.id) : ""}</td><td>${esc(l.matriz)}</td>` +
     `<td>${esc(l.item)}</td><td>${esc(l.limite) || "—"}</td><td>${esc(l.unidade)}</td>` +

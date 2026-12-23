@@ -1,6 +1,6 @@
 {
  "schema_version": "1.3",
- "generated_at": "2026-12-19T00:00:00Z",
+ "generated_at": "2026-12-23T00:00:00Z",
  "blocks": [
   {
    "id": "recursos",
@@ -412,6 +412,139 @@
    "items_url": null,
    "purpose": "Índice de metadados e resumos de TCCs de graduação (via OAI-PMH), com cobertura e lacunas declaradas. Em desenvolvimento.",
    "status": "experimental",
+   "pwa": false,
+   "last_verified": null,
+   "valid_until": null,
+   "counts": {
+    "total": null
+   },
+   "datasets": [],
+   "layers": [
+    "curated"
+   ]
+  },
+  {
+   "id": "carreiras",
+   "name": "Carreiras e Bolsas",
+   "url": "https://projetoindustrial.github.io/carreiras.html",
+   "fallback_url": null,
+   "items_url": null,
+   "purpose": "Carreiras, bolsas e portais; grupos e canais de vagas.",
+   "status": "active",
+   "pwa": false,
+   "last_verified": null,
+   "valid_until": null,
+   "counts": {
+    "total": null
+   },
+   "datasets": [],
+   "layers": [
+    "curated"
+   ]
+  },
+  {
+   "id": "radar-inovacao",
+   "name": "Radar de inovação",
+   "url": "https://projetoindustrial.github.io/radar-inovacao/",
+   "fallback_url": null,
+   "items_url": null,
+   "purpose": "Mapa interativo de problemas e desafios de inovação da indústria química e petroquímica, com links para as fontes.",
+   "status": "active",
+   "pwa": false,
+   "last_verified": null,
+   "valid_until": null,
+   "counts": {
+    "total": null
+   },
+   "datasets": [],
+   "layers": [
+    "curated"
+   ]
+  },
+  {
+   "id": "simulador-rotas",
+   "name": "Simulador de rotas",
+   "url": "https://projetoindustrial.github.io/simulador-rotas/",
+   "fallback_url": null,
+   "items_url": null,
+   "purpose": "Resultados de modelos verificados para transformar resíduos plásticos em carbono sólido, carvão ativado e monômeros, com a fonte e o limite ",
+   "status": "active",
+   "pwa": false,
+   "last_verified": null,
+   "valid_until": null,
+   "counts": {
+    "total": null
+   },
+   "datasets": [],
+   "layers": [
+    "curated"
+   ]
+  },
+  {
+   "id": "laboratorios-virtuais",
+   "name": "Laboratórios Virtuais",
+   "url": "https://projetoindustrial.github.io/laboratorios-virtuais/",
+   "fallback_url": null,
+   "items_url": null,
+   "purpose": "Referências de simulação e projetos interativos em engenharia, eletrônica, robótica, automação, processos e controle.",
+   "status": "active",
+   "pwa": false,
+   "last_verified": null,
+   "valid_until": null,
+   "counts": {
+    "total": null
+   },
+   "datasets": [],
+   "layers": [
+    "curated"
+   ]
+  },
+  {
+   "id": "recipol",
+   "name": "RECIPOL",
+   "url": "https://projetoindustrial.github.io/recipol/",
+   "fallback_url": null,
+   "items_url": null,
+   "purpose": "Dataset aberto de evidências sobre valorização de resíduos poliméricos, com método e limites.",
+   "status": "active",
+   "pwa": false,
+   "last_verified": null,
+   "valid_until": null,
+   "counts": {
+    "total": null
+   },
+   "datasets": [],
+   "layers": [
+    "curated"
+   ]
+  },
+  {
+   "id": "ativo-vivo-upcycle",
+   "name": "Ativo Vivo Upcycle",
+   "url": "https://projetoindustrial.github.io/ativo-vivo-upcycle/",
+   "fallback_url": null,
+   "items_url": null,
+   "purpose": "Simulação interativa de um conceito de bancada de rolamentos com motor reaproveitado, ainda não construída. Valores simulados.",
+   "status": "experimental",
+   "pwa": false,
+   "last_verified": null,
+   "valid_until": null,
+   "counts": {
+    "total": null
+   },
+   "datasets": [],
+   "layers": [
+    "curated"
+   ]
+  },
+  {
+   "id": "simulados",
+   "name": "Central de Estudos",
+   "url": "https://projetoindustrial.github.io/simulados/",
+   "fallback_url": null,
+   "items_url": null,
+   "purpose": "Concursos: questões, simulados e revisão técnica de Operação de Sistemas Petroquímicos.",
+   "status": "active",
    "pwa": false,
    "last_verified": null,
    "valid_until": null,

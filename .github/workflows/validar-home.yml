@@ -1,9 +1,9 @@
 name: Validar home (dados, geração e links)
 on:
   push:
-    paths: ['data/families.json', 'data/metricas.json', 'data/atualizacoes.json', 'atualizacoes.xml', 'css/**', 'tools/**', 'index.html', 'qual-ferramenta.html', 'familias/**', 'shell/nav.json', 'sitemap.xml']
+    paths: ['data/families.json', 'llms.txt', 'catalog.json', 'data/metricas.json', 'data/atualizacoes.json', 'atualizacoes.xml', 'css/**', 'tools/**', 'index.html', 'qual-ferramenta.html', 'familias/**', 'shell/nav.json', 'sitemap.xml']
   pull_request:
-    paths: ['data/families.json', 'data/metricas.json', 'data/atualizacoes.json', 'atualizacoes.xml', 'css/**', 'tools/**', 'index.html', 'qual-ferramenta.html', 'familias/**', 'shell/nav.json', 'sitemap.xml']
+    paths: ['data/families.json', 'llms.txt', 'catalog.json', 'data/metricas.json', 'data/atualizacoes.json', 'atualizacoes.xml', 'css/**', 'tools/**', 'index.html', 'qual-ferramenta.html', 'familias/**', 'shell/nav.json', 'sitemap.xml']
 jobs:
   validar:
     runs-on: ubuntu-latest
@@ -13,6 +13,8 @@ jobs:
         with: { python-version: '3.12' }
       - name: Páginas geradas estão em dia com os dados
         run: python3 tools/build_nav.py --root . --check
+      - name: Índices de máquina em dia com families.json
+        run: python3 tools/gerar_indices.py --check
       - name: Atualizações recentes (testes do gerador e da validação)
         run: python3 tools/teste_atualizacoes.py
       - name: Dados, números, menções e links

@@ -3,32 +3,40 @@
 > Portal em português com ferramentas e catálogos para formação e trabalho na indústria (petroquímica, óleo e gás, processos, manutenção). Cada site tem versão em texto simples, legível sem JavaScript.
 
 ## Sites
-- [Recursos O&G em texto](https://projetoindustrial.github.io/recursos/): 350 grupos, canais, portais e dados
-- [Painel de Vagas](https://projetoindustrial.github.io/vagas/llms.txt): vagas e empresas do setor
-- [Bancada Industrial](https://projetoindustrial.github.io/umi/llms.txt): ferramentas, bases de dados e normas
-- [Manutenção preditiva](https://projetoindustrial.github.io/manutencao/llms.txt): fontes de dado de manutenção preditiva
-- [Fontes de dados industriais](https://projetoindustrial.github.io/fontes-industriais/llms.txt): fontes abertas por tema
-- [Portal Rede Federal](https://projetoindustrial.github.io/portal-rede-federal/llms.txt): instituições e cursos da Rede Federal EPCT
-- [Catálogo de cursos gratuitos](https://projetoindustrial.github.io/catalogo-cursos-gratuitos/llms.txt): cerca de 4,7 mil cursos gratuitos atuais (mais programas de referência) em 62 trilhas, catálogo de 30/09/2026
-- [IndústriaEDU](https://projetoindustrial.github.io/industriaedu/llms.txt): trilhas, perfis CNCT e empresas
-- [Caderno de cálculo](https://projetoindustrial.github.io/caderno/llms.txt): 61 módulos de processo e hidráulica
-- [Editor de fluxograma](https://projetoindustrial.github.io/editor-fluxograma/llms.txt): editor de fluxogramas de processo
-- [Planta virtual](https://projetoindustrial.github.io/planta-virtual-site/llms.txt): planta petroquímica simulada
-- [ID Polímero](https://projetoindustrial.github.io/id-polimero/llms.txt): identificação de polímeros por FT-IR
-- [Simulador de rolamentos](https://projetoindustrial.github.io/bancada-rolamentos/llms.txt): simulador didático de rolamentos com som, vibração e diagnóstico assistido (dados sintéticos)
-- [Playbooks de ativo](https://projetoindustrial.github.io/playbooks-de-ativo/llms.txt): guia de consulta por equipamento: falhas típicas, diagnóstico, dados abertos e lacunas
-- [Eventos industriais](https://projetoindustrial.github.io/eventos-industriais/llms.txt): fontes de palestras, webinars e eventos de formação técnica (a agenda com datas ainda está em formação)
+- [Catálogo de cursos](https://projetoindustrial.github.io/catalogo-cursos-gratuitos/llms.txt): Cursos gratuitos em 6 blocos e 62 trilhas (ofertas atuais + censo PNP 2023).
+- [Portal Rede Federal](https://projetoindustrial.github.io/portal-rede-federal/llms.txt): Cursos e matrículas das instituições da Rede Federal EPCT (catálogo 2026 + censo PNP 2023).
+- [Eventos industriais](https://projetoindustrial.github.io/eventos-industriais/llms.txt): Agenda e fontes de palestras, webinars e treinamentos para a indústria brasileira.
+- [IndústriaEDU](https://projetoindustrial.github.io/industriaedu/llms.txt): Trilhas de carreira, perfis técnicos CNCT, empresas e normas para a indústria brasileira.
+- [Vagas](https://projetoindustrial.github.io/vagas/llms.txt): Vagas e canais de candidatura de empresas de petroquímica, química e O&G.
+- [Caderno](https://projetoindustrial.github.io/caderno/llms.txt): Módulos de cálculo de processo e hidráulica, offline e didáticos.
+- [Editor de fluxograma](https://projetoindustrial.github.io/editor-fluxograma/llms.txt): Editor visual de fluxogramas de processo (ativos, equipamentos e conexões).
+- [Planta Virtual](https://projetoindustrial.github.io/planta-virtual-site/llms.txt): Planta petroquímica virtual simulada: unidades, equipamentos e cenários de falha.
+- [Manutenção](https://projetoindustrial.github.io/manutencao/llms.txt): Fontes de dado para manutenção preditiva, com verificação graduada e risco legal.
+- [Playbooks de ativo](https://projetoindustrial.github.io/playbooks-de-ativo/llms.txt): Guia por equipamento: falhas típicas, diagnóstico, dados abertos e lacunas.
+- [Bancada de Rolamentos](https://projetoindustrial.github.io/bancada-rolamentos/llms.txt): Simulador didático de rolamentos: som, vibração e diagnóstico assistido (dados sintéticos).
+- [ID Polímero](https://projetoindustrial.github.io/id-polimero/llms.txt): Identificação de polímeros comuns por espectros FT-IR, localmente no navegador.
+- [Fontes industriais](https://projetoindustrial.github.io/fontes-industriais/llms.txt): Fontes abertas de dados industriais por tema, com licença resumida.
+- [Bancada Industrial](https://projetoindustrial.github.io/umi/llms.txt): Ferramentas, bases de dados e normas de engenharia de processos, materiais e dados industriais.
+- [Recursos O&G](https://projetoindustrial.github.io/recursos.html): Grupos, canais, portais, dados e normas de petróleo e gás offshore.
+- [Carreiras e Bolsas](https://projetoindustrial.github.io/carreiras.html): Carreiras, bolsas e portais; grupos e canais de vagas.
+- [Radar de inovação](https://projetoindustrial.github.io/radar-inovacao/llms.txt): Mapa interativo de problemas e desafios de inovação da indústria química e petroquímica, com links para as fontes.
+- [SINPAC](https://projetoindustrial.github.io/sinpac-site/llms.txt): Índice de metadados e resumos de TCCs de graduação dos repositórios institucionais, com cobertura e lacunas declaradas (em desenvolvimento).
+- [Simulador de rotas](https://projetoindustrial.github.io/simulador-rotas/llms.txt): Resultados de modelos verificados para transformar resíduos plásticos em carbono sólido, carvão ativado e monômeros, com a fonte e o limite de cada número.
+- [Laboratórios Virtuais](https://projetoindustrial.github.io/laboratorios-virtuais/llms.txt): Referências de simulação e projetos interativos em engenharia, eletrônica, robótica, automação, processos e controle.
+- [RECIPOL](https://projetoindustrial.github.io/recipol/llms.txt): Dataset aberto de evidências sobre valorização de resíduos poliméricos, com método e limites.
+- [Ativo Vivo Upcycle](https://projetoindustrial.github.io/ativo-vivo-upcycle/llms.txt): Simulação interativa de um conceito de bancada de rolamentos com motor reaproveitado, ainda não construída. Valores simulados.
+- [Central de Estudos](https://projetoindustrial.github.io/simulados/llms.txt): Concursos: questões, simulados e revisão técnica de Operação de Sistemas Petroquímicos.
 
-- [Qual ferramenta usar](https://projetoindustrial.github.io/qual-ferramenta.html): os 15 blocos agrupados pelo que você quer fazer.
+- [Qual ferramenta usar](https://projetoindustrial.github.io/qual-ferramenta.html): os blocos agrupados pelo que você quer fazer.
 
 ## Famílias (como os sites se complementam)
-- Simulação e cálculo: [Caderno](https://projetoindustrial.github.io/caderno/llms.txt), [Editor de fluxograma](https://projetoindustrial.github.io/editor-fluxograma/llms.txt), [Planta Virtual](https://projetoindustrial.github.io/planta-virtual-site/llms.txt). O Caderno calcula o equipamento ou a tubulação, o Editor monta o fluxograma e a Planta Virtual apresenta a simulação da planta.
-- Equipamentos e manutenção: [Manutenção preditiva](https://projetoindustrial.github.io/manutencao/llms.txt), [Playbooks de Ativo](https://projetoindustrial.github.io/playbooks-de-ativo/llms.txt), [Simulador de Rolamentos](https://projetoindustrial.github.io/bancada-rolamentos/llms.txt), [ID Polímero](https://projetoindustrial.github.io/id-polimero/llms.txt). Dos dados de manutenção ao diagnóstico por equipamento e aos simuladores didáticos.
-- Dados e normas: [Fontes de dados industriais](https://projetoindustrial.github.io/fontes-industriais/llms.txt), [Bancada Industrial](https://projetoindustrial.github.io/umi/llms.txt). As bases abertas que alimentam as demais ferramentas, com licença resumida.
-- Vagas e educação: [Catálogo de cursos gratuitos](https://projetoindustrial.github.io/catalogo-cursos-gratuitos/llms.txt), [Portal Rede Federal](https://projetoindustrial.github.io/portal-rede-federal/llms.txt), [Eventos Industriais](https://projetoindustrial.github.io/eventos-industriais/llms.txt), [IndústriaEDU](https://projetoindustrial.github.io/industriaedu/llms.txt), [Painel de Vagas](https://projetoindustrial.github.io/vagas/llms.txt). Para aprender, use os cursos, a Rede Federal e a agenda de eventos; o IndústriaEDU organiza a carreira e o Painel de Vagas mostra onde se candidatar.
+- Vagas e educação: [Catálogo de cursos](https://projetoindustrial.github.io/catalogo-cursos-gratuitos/llms.txt), [Portal Rede Federal](https://projetoindustrial.github.io/portal-rede-federal/llms.txt), [Eventos industriais](https://projetoindustrial.github.io/eventos-industriais/llms.txt), [IndústriaEDU](https://projetoindustrial.github.io/industriaedu/llms.txt), [Vagas](https://projetoindustrial.github.io/vagas/llms.txt), [Recursos O&G](https://projetoindustrial.github.io/recursos.html), [Carreiras e Bolsas](https://projetoindustrial.github.io/carreiras.html), [Radar de inovação](https://projetoindustrial.github.io/radar-inovacao/llms.txt), [Central de Estudos](https://projetoindustrial.github.io/simulados/llms.txt). Cursos, carreira e vagas da indústria química e O&G.
+- Simulação e cálculo: [Caderno](https://projetoindustrial.github.io/caderno/llms.txt), [Editor de fluxograma](https://projetoindustrial.github.io/editor-fluxograma/llms.txt), [Planta Virtual](https://projetoindustrial.github.io/planta-virtual-site/llms.txt), [Simulador de rotas](https://projetoindustrial.github.io/simulador-rotas/llms.txt), [Laboratórios Virtuais](https://projetoindustrial.github.io/laboratorios-virtuais/llms.txt). Calcule o equipamento, desenhe o fluxograma e simule a planta.
+- Equipamentos e manutenção: [Manutenção](https://projetoindustrial.github.io/manutencao/llms.txt), [Playbooks de ativo](https://projetoindustrial.github.io/playbooks-de-ativo/llms.txt), [Bancada de Rolamentos](https://projetoindustrial.github.io/bancada-rolamentos/llms.txt), [ID Polímero](https://projetoindustrial.github.io/id-polimero/llms.txt), [Ativo Vivo Upcycle](https://projetoindustrial.github.io/ativo-vivo-upcycle/llms.txt). Diagnóstico, dados de manutenção e simuladores didáticos.
+- Dados e normas: [Fontes industriais](https://projetoindustrial.github.io/fontes-industriais/llms.txt), [Bancada Industrial](https://projetoindustrial.github.io/umi/llms.txt), [SINPAC](https://projetoindustrial.github.io/sinpac-site/llms.txt), [RECIPOL](https://projetoindustrial.github.io/recipol/llms.txt). Bases abertas, ferramentas e normas com licença resumida.
 
 ## Catálogo comum (dados)
-- [catalog.json](https://projetoindustrial.github.io/catalog.json): 15 blocos e 13 datasets, com contagens, status e data de verificação (null = desconhecido)
+- [catalog.json](https://projetoindustrial.github.io/catalog.json): 23 blocos e 13 datasets, com contagens, status e data de verificação (null = desconhecido)
 - [items.jsonl](https://projetoindustrial.github.io/items.jsonl): itens com licença e nível de verificação (Manutenção, Fontes, Bancada, Recursos O&G, Playbooks)
 - [catalog.schema.json](https://projetoindustrial.github.io/catalog.schema.json): schema v1.3
 Gerado em 2026-11-26 a partir dos CSV/JSONL públicos; `last_verified` é a data da fonte, não a da geração. Confirme na fonte antes de citar.

@@ -369,6 +369,51 @@
       "texto_qf": "Referências de simulação e projetos interativos em engenharia, eletrônica, robótica, automação, processos e controle.",
       "ordem_qf": 5,
       "icone": "<path d=\"M9 3h6M10 3v6L4 20h16l-6-11V3\"/>"
+    },
+    {
+      "id": "recipol",
+      "tipo": "ferramenta",
+      "nome": "RECIPOL",
+      "url": "recipol/",
+      "familia": "dados-normas",
+      "tarefas": [
+        "dados"
+      ],
+      "descricao_repo": "Dataset aberto de evidências sobre valorização de resíduos poliméricos, com método e limites.",
+      "rotulo_qf": "RECIPOL",
+      "texto_qf": "Dataset aberto de evidências sobre valorização de resíduos poliméricos, com método e limites.",
+      "ordem_qf": 9,
+      "icone": "<circle cx=\"12\" cy=\"12\" r=\"9\"/>"
+    },
+    {
+      "id": "ativo-vivo-upcycle",
+      "tipo": "ferramenta",
+      "nome": "Ativo Vivo Upcycle",
+      "url": "ativo-vivo-upcycle/",
+      "familia": "equipamentos-manutencao",
+      "tarefas": [
+        "manutencao"
+      ],
+      "descricao_repo": "Simulação interativa de um conceito de bancada de rolamentos com motor reaproveitado, ainda não construída. Valores simulados.",
+      "rotulo_qf": "Ativo Vivo Upcycle",
+      "texto_qf": "Simulação interativa de um conceito de bancada de rolamentos com motor reaproveitado, ainda não construída. Valores simulados.",
+      "ordem_qf": 9,
+      "icone": "<circle cx=\"12\" cy=\"12\" r=\"9\"/>"
+    },
+    {
+      "id": "simulados",
+      "tipo": "ferramenta",
+      "nome": "Central de Estudos",
+      "url": "simulados/",
+      "familia": "vagas-educacao",
+      "tarefas": [
+        "curso"
+      ],
+      "descricao_repo": "Concursos: questões, simulados e revisão técnica de Operação de Sistemas Petroquímicos.",
+      "rotulo_qf": "Central de Estudos",
+      "texto_qf": "Concursos: questões, simulados e revisão técnica de Operação de Sistemas Petroquímicos.",
+      "ordem_qf": 9,
+      "icone": "<circle cx=\"12\" cy=\"12\" r=\"9\"/>"
     }
   ],
   "textos": {

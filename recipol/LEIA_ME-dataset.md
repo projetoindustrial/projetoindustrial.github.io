@@ -31,7 +31,7 @@ sem apagar linha nenhuma e sem fingir auditoria que não houve.
 
 ## O que este dataset NÃO é
 
-- Não é base auditada: 262 linhas aguardam conferência BLQ04.
+- Não é base auditada: 178 linhas seguem com BLQ04 incompleto.
 - Não tem preço de transação: preços são pedido, índice sem método ou mínimo de leilão.
 - Não fecha nenhuma lacuna: LAC02/03/04/05/06/10 e pré-N0 seguem abertas.
 - Composição costeira é majoritariamente contagem, não massa (BLQ07).
@@ -93,3 +93,7 @@ Estado: SIM 298, NAO 200, NAO_VERIFICADO 0 — fila BLQ04 zerada.
 Overlay `aplicar_g10.py`: 10 links explícitos preenchidos (5 DOI,
 5 URL em observação), 67 marcados NÃO ENCONTRADO no registro.
 Relatório em `RELATORIO_G10_fonte-url_2026-12-22.md`.
+
+## v0.7 — sincronização A1–A9 (23/12/2026)
+25 linhas A1–A9 atualizadas a partir da base rc20 (etapa, BLQ04, condição, fonte, matriz e unidade). Demais linhas sem mudança.
+Estado: BLQ04 SIM 320, NAO 178; A_AUDITAR 382. O arquivo mantém o nome `dataset-v0.csv`.

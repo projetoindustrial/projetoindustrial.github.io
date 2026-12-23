@@ -250,7 +250,7 @@ def build(root):
       </section>''')
     cards = []
     for f in familias:
-        nomes = "".join(f'<li>{E(i["nome"])}</li>' for i in itens if i["familia"] == f["id"] and i["tipo"] == "ferramenta")
+        nomes = "".join(f'<li>{E(i["nome"])}{" (em desenvolvimento)" if i["id"] == "sinpac-site" else ""}</li>' for i in itens if i["familia"] == f["id"] and i["tipo"] == "ferramenta")
         cards.append(f'''          <article class="intencao">
             <h3>{E(f["titulo"])}</h3>
             <p>{E(f["descricao"])}</p>

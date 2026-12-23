@@ -64,6 +64,12 @@
      "label": "Radar de inovação",
      "href": "/radar-inovacao/",
      "icon": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18\"/>"
+    },
+    {
+     "id": "simulados",
+     "label": "Central de Estudos",
+     "href": "/simulados/",
+     "icon": "<circle cx=\"12\" cy=\"12\" r=\"9\"/>"
     }
    ]
   },
@@ -140,6 +146,12 @@
      "label": "ID Polímero",
      "href": "/id-polimero/",
      "icon": "<path d=\"M9 3h6M10 3v6L4 19a2 2 0 0 0 2 3h12a2 2 0 0 0 2-3l-6-10V3\"/>"
+    },
+    {
+     "id": "ativo-vivo-upcycle",
+     "label": "Ativo Vivo Upcycle",
+     "href": "/ativo-vivo-upcycle/",
+     "icon": "<circle cx=\"12\" cy=\"12\" r=\"9\"/>"
     }
    ]
   },
@@ -169,6 +181,12 @@
      "label": "SINPAC",
      "href": "/sinpac-site/",
      "icon": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18\"/>"
+    },
+    {
+     "id": "recipol",
+     "label": "RECIPOL",
+     "href": "/recipol/",
+     "icon": "<circle cx=\"12\" cy=\"12\" r=\"9\"/>"
     }
    ]
   },

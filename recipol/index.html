@@ -16,6 +16,7 @@ th,td{border:1px solid #ccc;padding:5px 7px;text-align:left;vertical-align:top}
 th{position:sticky;top:0;background:inherit}
 .tag{display:inline-block;padding:0 6px;border:1px solid #999;border-radius:8px;font-size:.75rem}
 table{display:block;max-width:100%;overflow-x:auto}body{overflow-wrap:break-word}
+input,select{max-width:100%;box-sizing:border-box}.dica{display:none;font-size:.85rem;opacity:.8}@media(max-width:700px){.dica{display:block}}
 </style>
 </head>
 <body>
@@ -41,6 +42,7 @@ pesquisa e ensino — não use para decisão de segurança, conformidade ou comp
 <select id="conf"><option value="">Toda confiabilidade</option></select>
 <span id="count"></span>
 </div>
+<p class="dica">Deslize a tabela para o lado para ver todas as colunas →</p>
 <table><thead><tr><th>ID</th><th>Base</th><th>Nó</th><th>Matriz</th><th>Métrica</th><th>Valor</th><th>Unidade</th><th>Fonte</th><th>Confiabilidade</th></tr></thead>
 <tbody id="tb"></tbody></table>
 <p id="more"></p>

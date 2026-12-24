@@ -4,6 +4,9 @@ on:
     paths: ['data/families.json', 'llms.txt', 'catalog.json', 'data/metricas.json', 'data/atualizacoes.json', 'atualizacoes.xml', 'css/**', 'tools/**', 'index.html', 'qual-ferramenta.html', 'familias/**', 'shell/nav.json', 'sitemap.xml']
   pull_request:
     paths: ['data/families.json', 'llms.txt', 'catalog.json', 'data/metricas.json', 'data/atualizacoes.json', 'atualizacoes.xml', 'css/**', 'tools/**', 'index.html', 'qual-ferramenta.html', 'familias/**', 'shell/nav.json', 'sitemap.xml']
+permissions:
+  contents: read
+
 jobs:
   validar:
     runs-on: ubuntu-latest

@@ -227,7 +227,7 @@ def build(root):
     cta_svg = re.search(r"<svg.*?</svg>", cta_svg.group(1), re.S).group(0) if cta_svg and "<svg" in cta_svg.group(1) else ""
     hero = H["hero"]
     p = []
-    p.append('<main class="main-content">')
+    p.append('<main class="main-content" id="conteudo">')
     p.append(f'''      <section class="hero">
         <div class="hero-slides" aria-hidden="true"><span></span><span></span><span></span></div>
         <div class="hero-content">

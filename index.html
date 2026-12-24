@@ -23,6 +23,8 @@
 <link rel="alternate" type="application/atom+xml" href="https://projetoindustrial.github.io/atualizacoes.xml" title="Atualizações recentes">
 </head>
 <body>
+<style>.pular{position:absolute;left:8px;top:-99px;z-index:100;background:#fff;color:#0b3d4f;padding:10px 14px;border:2px solid #0b3d4f;border-radius:6px}.pular:focus{top:8px}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #c77700;outline-offset:2px}</style>
+<a class="pular" href="#conteudo" onclick="var m=document.getElementById('conteudo');m.tabIndex=-1;m.focus();m.scrollIntoView();return false">Pular para o conteúdo</a>
   <!-- Sidebar -->
   <aside class="sidebar" id="sidebar">
     <div class="sidebar-header">
@@ -131,7 +133,7 @@
     </header>
 
     <!-- Main content area -->
-    <main class="main-content">
+    <main class="main-content" id="conteudo">
       <section class="hero">
         <div class="hero-slides" aria-hidden="true"><span></span><span></span><span></span></div>
         <div class="hero-content">

@@ -11,7 +11,8 @@ body{font-family:system-ui,sans-serif;margin:0 auto;max-width:1100px;padding:16p
 h1{font-size:1.6rem} .aviso{border:1px solid #c90;padding:10px 14px;border-radius:8px;margin:14px 0}
 .controls{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
 input,select{padding:8px;font-size:1rem}
-table{border-collapse:collapse;width:100%;font-size:.85rem;margin:8px 0}
+table{display:block;max-width:100%;overflow-x:auto;border-collapse:collapse;font-size:.85rem;margin:8px 0}
+@media print{table{display:table;width:100%}}
 th,td{border:1px solid #ccc;padding:5px 7px;text-align:left;vertical-align:top}
 .tag{display:inline-block;padding:0 6px;border:1px solid #999;border-radius:8px;font-size:.75rem}
 details{border:1px solid #ccc;border-radius:8px;padding:8px 12px;margin:8px 0}
@@ -47,10 +48,11 @@ const q = document.getElementById("q"), grupo = document.getElementById("grupo")
   grupo.appendChild(o);
 });
 function esc(s) { return s.replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])); }
+function semAcento(s) { return s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase(); }
 function render() {
-  const termo = q.value.trim().toLowerCase();
+  const termo = semAcento(q.value.trim());
   const sel = FICHAS.filter(f => (!grupo.value || f.grupo === grupo.value)
-                              && (!termo || f.busca.includes(termo)));
+                              && (!termo || semAcento(f.busca).includes(termo)));
   count.textContent = sel.length + " de " + FICHAS.length + " fichas";
   lista.innerHTML = sel.map(f =>
     `<details id="f-${esc(f.id)}"><summary><strong>${esc(f.id)}</strong> — ${esc(f.titulo.replace(/^[^—]+— /, ""))} <span class="tag">${esc(f.grupo)}</span> <span class="tag">${esc(f.tipo)}</span></summary>` +

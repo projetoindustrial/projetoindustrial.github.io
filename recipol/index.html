@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>RECIPOL — roteamento de resíduos poliméricos | Projeto Industrial</title>
-<meta name="description" content="Dataset aberto de evidências sobre valorização de resíduos poliméricos: 498 linhas com matriz, etapa, unidade, condição e natureza da fonte. Nenhuma linha aprova kg de lote sozinha.">
+<meta name="description" content="Pesquisa sobre o destino de resíduo plástico por lote. Resultado atual: nenhum caso aprovado, com o dado que falta declarado.">
 <style>
-body{font-family:system-ui,sans-serif;margin:0 auto;max-width:1100px;padding:16px;line-height:1.5;color:#1a1a1a;background:#fff}
+body{font-family:system-ui,sans-serif;margin:0 auto;max-width:640px;padding:16px;line-height:1.5;color:#1a1a1a;background:#fff}
 @media(prefers-color-scheme:dark){body{color:#e8e8e8;background:#161616}a{color:#8ab4f8}th,td{border-color:#444}}
 h1{font-size:1.6rem} .aviso{border:1px solid #c90;padding:10px 14px;border-radius:8px;margin:14px 0}
 .controls{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
@@ -20,103 +20,36 @@ input,select{max-width:100%;box-sizing:border-box}.dica{display:none;font-size:.
 </style>
 </head>
 <body>
-<h1>RECIPOL — roteamento de resíduos poliméricos</h1>
-<p>Pesquisa sobre como decidir, lote a lote, o destino de resíduo plástico pós-consumo:
-separar, formular, dissolver, converter termicamente ou rejeitar — por custo por kg
-aprovado contra especificação verificável, com pureza e recuperação juntas.</p>
+<h1>RECIPOL</h1>
+<p><strong>A pergunta:</strong> para um lote de plástico descartado, qual destino entrega material dentro de uma especificação verificável, com o menor custo por kg aprovado?</p>
 
-<div class="aviso"><strong>Estado honesto:</strong> dataset v0.7 com <strong>498 linhas</strong>
-de evidência coletada de fontes públicas. 382 linhas estão <span class="tag">A_AUDITAR</span>;
-nenhuma linha aprova kg de lote sozinha; não há preço de transação na base (preços são
-pedido, índice sem método ou mínimo de leilão); comprador de composto PP/PE misto e limite
-numérico de PVC/cloro em peça seguem <strong>NÃO ENCONTRADOS</strong>. Ferramenta de
-pesquisa e ensino — não use para decisão de segurança, conformidade ou compra.</div>
+<div class="aviso"><strong>Resultado até 23/12/2026: nenhum caso aprovado.</strong><br>
+Cada caso termina em <em>aprovado</em> ou <em>não decidível</em>, com o dado que falta. A regra de aprovação não é afrouxada para fechar a conta.</div>
 
-<h2>Dataset v0.7 — buscar e filtrar</h2>
-<p>Baixar: <a href="dataset-v0.csv">CSV (v0.7)</a> ·
-<a href="LEIA_ME-dataset.md">LEIA_ME do dataset</a> ·
-<a href="llms.txt">llms.txt</a></p>
-<div class="controls">
-<input id="q" type="search" placeholder="Buscar (ex.: PVC, flotação, costeiro)" size="34">
-<select id="base"><option value="">Todas as bases</option></select>
-<select id="conf"><option value="">Toda confiabilidade</option></select>
-<span id="count"></span>
-</div>
-<p class="dica">Deslize a tabela para o lado para ver todas as colunas →</p>
-<table><thead><tr><th>ID</th><th>Base</th><th>Nó</th><th>Matriz</th><th>Métrica</th><th>Valor</th><th>Unidade</th><th>Fonte</th><th>Confiabilidade</th></tr></thead>
-<tbody id="tb"></tbody></table>
-<p id="more"></p>
+<h2>Como decide</h2>
+<ol>
+<li>Caracterizar o lote e a especificação que ele precisa atender.</li>
+<li>Testar, nesta ordem: separar, formular, dissolver, converter termicamente ou destinar.</li>
+<li>Qualificar o material. Só o que passa entra na comparação de custo.</li>
+</ol>
 
-<h2>Método em resumo</h2>
-<p>Documento completo: <a href="metodo-acc-blq04.md">ACC + BLQ04 — método de evidência e custo</a>.</p>
+<h2>O que falta</h2>
 <ul>
-<li><strong>BLQ04:</strong> nenhum número entra sem matriz, etapa, unidade e condição.
-Alegação não vira medição; contagem não vira massa sem tamanho, forma e densidade;
-null não é zero; conflito não resolvido trava.</li>
-<li><strong>ACC (Árvore Custo-Consciente):</strong> custo total = equipamento + operação +
-preparação + erros + resíduos, com custo de erro assimétrico — errar PVC como PET não
-custa o mesmo que errar PE como PP. Pureza sem recuperação não é resultado.</li>
-<li><strong>Rótulos:</strong> cada linha carrega origem, escopo, uso e confiabilidade.
-A_AUDITAR significa exatamente isso: ainda não conferido linha a linha.</li>
+<li>Limite numérico de PVC ou cloro em peça de PP/PE: não encontrado em fonte aberta.</li>
+<li>Comprador de composto misto de PP/PE: não encontrado.</li>
+<li>Preço de transação: não há na base.</li>
+<li>Caso do filme de PE: faltam ensaios numéricos dos sacos, cloro e limite de odor.</li>
+<li>Caso dos tubos de PEAD: falta o teor de reciclado das amostras.</li>
 </ul>
 
-<h2>Biblioteca de limites</h2>
-<p><a href="limites.html">Limites de contaminação cruzada</a> — 112 linhas com
-matriz, etapa, unidade, fonte e status: matriz par a par, normas internacionais,
-especificações de empresas e anúncios. Limite numérico de PVC/cloro em PP/PE
-segue NÃO ENCONTRADO em fonte aberta.</p>
-
-<h2>Fichas de conceito</h2>
-<p><a href="fichas.html">Mapa das 104 fichas de conceito</a> — arquiteturas,
-mecanismos, frentes e unidades funcionais derivadas dos documentos de origem,
-com busca e relações por menção. Conceito exploratório, não decidido; nenhuma
-ficha autoriza projeto, compra ou ensaio.</p>
-
-<h2>Blocos vizinhos</h2>
+<h2>Consultar</h2>
 <ul>
-<li><a href="../id-polimero/">ID Polímero</a> — identificação por FT-IR no navegador.</li>
-<li><a href="../simulador-rotas/">Simulador de rotas</a> — PET → carbono sólido,
-pirólise e equilíbrio com fonte e limite por número.</li>
-<li><a href="../">Projeto Industrial</a> — portal.</li>
+<li><a href="dados.html">Dados e evidências</a> (498 linhas, a maior parte ainda não auditada)</li>
+<li><a href="limites.html">Limites de contaminação</a></li>
+<li><a href="fichas.html">Fichas de conceito</a></li>
+<li><a href="metodo-acc-blq04.md">Método</a></li>
+<li><a href="../id-polimero/">ID Polímero</a> · <a href="../simulador-rotas/">Simulador de rotas</a> · <a href="../">Projeto Industrial</a></li>
 </ul>
-
-<script>
-const tb=document.getElementById('tb'),q=document.getElementById('q'),
-baseSel=document.getElementById('base'),confSel=document.getElementById('conf'),
-count=document.getElementById('count'),more=document.getElementById('more');
-let rows=[];
-function parseCSV(t){const out=[];let row=[],cur='',ins=false;
-for(let i=0;i<t.length;i++){const c=t[i];
-if(ins){if(c==='"'){if(t[i+1]==='"'){cur+='"';i++}else ins=false}else cur+=c}
-else if(c==='"')ins=true;else if(c===','){row.push(cur);cur=''}
-else if(c==='\n'){row.push(cur);out.push(row);row=[];cur=''}
-else if(c!=='\r')cur+=c}
-if(cur||row.length){row.push(cur);out.push(row)}return out}
-function esc(s){return s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
-function leg(s){return s.replace(/_/g,' ')}
-function dica(){const t=document.querySelector('table');document.querySelector('.dica').style.display=t.scrollWidth>t.clientWidth+1?'block':'none'}
-addEventListener('resize',dica);
-function render(){
- const term=q.value.toLowerCase(),b=baseSel.value,cf=confSel.value;
- const f=rows.filter(r=>(!b||r.origem_base===b)&&(!cf||r.confiabilidade===cf)&&
-  (!term||Object.values(r).join(' ').toLowerCase().includes(term)));
- count.textContent=f.length+' de '+rows.length+' linhas';
- tb.innerHTML=f.slice(0,200).map(r=>'<tr><td>'+esc(r.id)+'</td><td>'+esc(r.origem_base)+
- '</td><td>'+esc(r.no)+'</td><td>'+esc(leg(r.matriz.slice(0,80)))+'</td><td>'+esc(leg(r.metrica.slice(0,80)))+
- '</td><td>'+esc(leg(r.valor||r.valor_texto))+'</td><td>'+esc(r.unidade)+'</td><td>'+
- (r.fonte_url?'<a href="'+esc(r.fonte_url)+'">'+esc(r.fonte.slice(0,60))+'</a>':esc(r.fonte.slice(0,60)))+
- '</td><td>'+esc(r.confiabilidade)+'</td></tr>').join('');
- more.textContent=f.length>200?'Mostrando 200 de '+f.length+' — refine a busca ou baixe o CSV.':'';
- dica();
-}
-fetch('dataset-v0.csv').then(r=>r.text()).then(t=>{
- const p=parseCSV(t),h=p[0];
- rows=p.slice(1).filter(r=>r.length>1).map(r=>Object.fromEntries(h.map((k,i)=>[k,r[i]||''])));
- [...new Set(rows.map(r=>r.origem_base))].forEach(v=>baseSel.add(new Option(v,v)));
- [...new Set(rows.map(r=>r.confiabilidade))].forEach(v=>confSel.add(new Option(v,v)));
- render();
-}).catch(e=>{count.textContent='Não foi possível carregar o dataset: '+e});
-[q,baseSel,confSel].forEach(el=>el.addEventListener('input',render));
-</script>
+<p><small>Ferramenta de pesquisa e ensino. Não use para decisão de segurança, conformidade ou compra.</small></p>
 </body>
 </html>

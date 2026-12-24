@@ -6,6 +6,7 @@
 > comprador localizado para composto PP/PE misto, limite PVC/cloro em peça NÃO ENCONTRADO.
 
 ## Dados
+- [Página de busca nos dados](dados.html). Resultado atual do projeto: nenhum caso aprovado.
 - [Dataset v0.7 (CSV, 498 linhas)](dataset-v0.csv): evidências com matriz, etapa, unidade,
   condição, origem, escopo, uso e confiabilidade. 382 linhas A_AUDITAR; nenhuma linha
   aprova kg de lote sozinha; nenhum preço é transação.

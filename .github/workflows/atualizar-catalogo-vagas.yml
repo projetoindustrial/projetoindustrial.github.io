@@ -1,0 +1,35 @@
+# Copia para o catalog.json os números do Painel de Vagas publicado. Valida antes de gravar; sem mudança, não faz commit.
+# Em pull request roda em modo de teste (não grava).
+name: Atualizar números de vagas no catálogo
+on:
+  schedule:
+    - cron: "23 12 * * *"   # todo dia, 12:23 UTC (09:23 em Brasília)
+  workflow_dispatch:
+  pull_request:
+    paths: ['tools/catalogo/atualizar_vagas.py', '.github/workflows/atualizar-catalogo-vagas.yml']
+permissions:
+  contents: write
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Atualizar e validar
+        run: |
+          pip install --quiet jsonschema
+          python3 tools/catalogo/atualizar_vagas.py
+          python3 tools/catalogo/validar_catalogo.py
+          python3 tools/build_nav.py --root . --check
+          python3 tools/gerar_indices.py --check
+          python3 tools/validar_fase1.py data --nav shell/nav.json --home index.html --site .
+      - name: Gravar
+        if: github.event_name != 'pull_request'
+        run: |
+          git diff --quiet catalog.json && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -qm "catalog: números do Painel de Vagas (automático)" catalog.json
+          git push -q

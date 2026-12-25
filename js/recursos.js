@@ -3,8 +3,6 @@
 (function () {
   let allRecursos = [];
   let filtered = [];
-  let currentTema = 'todos';
-  let paginasTematicas = {};
   const PAGE = 24;
   let shown = PAGE;
 
@@ -29,7 +27,6 @@
       const data = await res.json();
 
       allRecursos = data.recursos || [];
-      paginasTematicas = data.paginas_tematicas || {};
 
       if (totalCount) totalCount.textContent = data.meta?.total || allRecursos.length;
 
@@ -73,52 +70,6 @@
     addOptions(filterCategoria, filtros.categorias, 'categoria');
   }
 
-  // ===== Thematic filter logic =====
-  function matchesTema(recurso, tema) {
-    if (tema === 'todos') return true;
-    const config = paginasTematicas[tema];
-    if (!config || !config.filtros_sugeridos) return true;
-
-    const f = config.filtros_sugeridos;
-
-    // Plataformas
-    if (f.plataformas && f.plataformas.length) {
-      if (f.plataformas.includes(recurso.plataforma)) return true;
-    }
-
-    // Tags contains
-    if (f.tags_contem && f.tags_contem.length) {
-      const tags = (recurso.tags || []).map(t => t.toLowerCase());
-      if (f.tags_contem.some(t => tags.some(rt => rt.includes(t.toLowerCase())))) return true;
-    }
-
-    // Categorias
-    if (f.categorias && f.categorias.length) {
-      if (f.categorias.includes(recurso.categoria)) return true;
-    }
-
-    // If no specific match rules hit, check tags more loosely for known themes
-    const tagsStr = (recurso.tags || []).join(' ').toLowerCase() + ' ' +
-                    (recurso.categoria || '').toLowerCase() + ' ' +
-                    (recurso.area || '').toLowerCase() + ' ' +
-                    (recurso.observacoes || '').toLowerCase();
-
-    const keywords = {
-      'vagas-comunidades': ['whatsapp', 'telegram', 'discord', 'grupo whatsapp', 'canal', 'vagas offshore', 'vagas de emprego', 'boarding vacancy', 'grupo de vagas', 'grupo de empregos', 'página de vagas', 'pagina de vagas'],
-      'manutencao-pcm': ['manutenção', 'manutencao', 'pcm', 'confiabilidade'],
-      'hse-seguranca': ['hse', 'segurança', 'seguranca', 'sms', 'sesmt'],
-      'dados-regulacao': ['anp', 'bsee', 'boem', 'dados', 'regulação', 'regulacao', 'estatíst'],
-      'empresas-carreiras': ['carreira', 'carreiras', 'vagas', 'emprego', 'operadora'],
-      'normas-certificacao': ['norma', 'certificação', 'certificacao', 'acredit'],
-      'subsea-integridade': ['subsea', 'integridade', 'inspeção', 'inspecao'],
-      'portos-logistica': ['porto', 'portos', 'logística', 'logistica', 'terminal'],
-      'petroquimica': ['petroquím', 'petroquim']
-    };
-
-    const keys = keywords[tema] || [];
-    return keys.some(k => tagsStr.includes(k));
-  }
-
   // ===== Main filter =====
   function applyFilters() {
     shown = PAGE;
@@ -129,7 +80,6 @@
 
     filtered = allRecursos.filter(r => {
       // Thematic
-      if (!matchesTema(r, currentTema)) return false;
 
       // Platform
       if (plat && r.plataforma !== plat) return false;
@@ -217,7 +167,6 @@
     if (filterPlataforma) filterPlataforma.value = '';
     if (filterTipo) filterTipo.value = '';
     if (filterCategoria) filterCategoria.value = '';
-    currentTema = 'todos';
     document.querySelectorAll('.tema-chip').forEach(c => c.classList.remove('active'));
     document.querySelector('.tema-chip[data-tema="todos"]')?.classList.add('active');
     applyFilters();
@@ -234,14 +183,13 @@
   tematicasBar?.addEventListener('click', (e) => {
     const chip = e.target.closest('.tema-chip');
     if (!chip) return;
-    // Links navigate to subpages; only buttons with data-tema filter in-place
+    // Links abrem as páginas de tema (regra em paginas_tematicas, ver tema.js); o botão "Todos" só reaplica os filtros
     if (chip.tagName === 'A' && chip.getAttribute('href') && !chip.dataset.tema) {
       return; // allow default navigation
     }
     e.preventDefault();
     document.querySelectorAll('.tema-chip').forEach(c => c.classList.remove('active'));
     chip.classList.add('active');
-    currentTema = chip.dataset.tema || 'todos';
     applyFilters();
   });
 

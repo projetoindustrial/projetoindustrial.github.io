@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Gera a lista de blocos de llms.txt, catalog.json e sitemap.xml a partir de data/families.json.
+"""Gera a lista de blocos de llms.txt, catalog.json, sitemap.xml e mapa-dos-sites.html a partir de data/families.json.
 Uso: python3 tools/gerar_indices.py [--check]. Blocos novos entram no catalog.json com contagem null (desconhecida)."""
-import json,pathlib,re,sys
+import html,json,pathlib,re,sys
 R=pathlib.Path(__file__).resolve().parent.parent; B='https://projetoindustrial.github.io/'
 rd=lambda f:(R/f).read_text(encoding='utf-8')
 d=json.loads(rd('data/families.json')); out={}
@@ -28,6 +28,13 @@ for i in d['itens']:
     u=B+i['url']+'sitemap.xml'
     if i['url'].endswith('/') and u not in sm: sm=sm.replace('</sitemapindex>',f'  <sitemap><loc>{u}</loc></sitemap>\n</sitemapindex>')
 out['sitemap.xml']=sm
+e=lambda t:html.escape(t,quote=False)
+secs=''
+for n,f in enumerate(sorted(d['familias'],key=lambda f:f['ordem'])):
+    lis=''.join(f'<li><a href="{B}{i["url"]}">{e(i["nome"])}</a> <span>— {e(i.get("texto_mapa") or i["texto_qf"])}</span></li>\n' for i in d['itens'] if i['familia']==f['id'])
+    secs+=f'<section><h2>{chr(65+n)}. {e(f["titulo"])}</h2><ul>\n{lis}</ul></section>\n'
+mapa=rd('mapa-dos-sites.html'); ini,fim='<!-- mapa:inicio (gerado por tools/gerar_indices.py) -->\n','<!-- mapa:fim -->'
+out['mapa-dos-sites.html']=mapa[:mapa.index(ini)+len(ini)]+secs+mapa[mapa.index(fim):]
 dif=[f for f,t in out.items() if rd(f)!=t]
 if '--check' in sys.argv: sys.exit(f"desatualizados: {dif}" if dif else 0)
 for f in dif:(R/f).write_text(out[f],encoding='utf-8')

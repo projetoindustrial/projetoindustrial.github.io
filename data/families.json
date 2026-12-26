@@ -44,7 +44,7 @@
       "id": "curso",
       "ordem": 2,
       "titulo": "Fazer um curso gratuito",
-      "nota": "As {m:cursos_censo_pnp_2023} linhas do censo PNP 2023 aparecem nos dois; não some os números."
+      "nota": "O histórico do censo PNP 2023 aparece nos dois catálogos; não some os totais."
     },
     {
       "id": "calcular",
@@ -55,7 +55,7 @@
       "id": "planta",
       "ordem": 4,
       "titulo": "Desenhar ou simular uma planta",
-      "nota": "O Editor monta e exporta o fluxograma; a Planta Virtual apresenta o projeto de simulação, cujos motores não são públicos."
+      "nota": "O Editor monta e exporta o fluxograma. A Planta Virtual mostra a simulação da planta (o motor de cálculo não é aberto ao público)."
     },
     {
       "id": "manutencao",
@@ -287,7 +287,6 @@
       "id": "umi",
       "tipo": "ferramenta",
       "nome": "Bancada Industrial",
-      "subtitulo": "Catálogo UMI",
       "url": "umi/",
       "familia": "dados-normas",
       "tarefas": [
@@ -446,7 +445,7 @@
     }
   ],
   "textos": {
-    "nota_numeros": "Os números de cursos mudam conforme o recorte e a data: o Catálogo de cursos gratuitos tem {m:cursos_atuais_com_curso} cursos atuais com curso específico e {m:cursos_programas_referencia} programas de referência (catálogo de 30/09/2026); o arquivo técnico tem {m:cursos_registros_publicados} linhas porque inclui as {m:cursos_censo_pnp_2023} ofertas do censo PNP 2023 (histórico, de {m:cursos_censo_pnp_cursos} cursos distintos), que não são cursos oferecidos hoje; a lista de cursos sugeridos no Painel de Vagas vem de outra versão do catálogo (15/10/2026); o IndústriaEDU usa o banco v226, de 22/07/2026. Não some os totais.",
+    "nota_numeros": "Os números de cursos mudam conforme o recorte e a data de cada ferramenta. O Treinamento lista os cursos disponíveis agora; o histórico do censo PNP 2023 é outra base e não deve ser somado. O Painel de Vagas usa recorte próprio, atualizado em data diferente. Não some os totais.",
     "qf_subtitulo": "As ferramentas do Projeto Industrial, agrupadas pelo que você quer fazer.",
     "qf_por_tema": "Por tema"
   },

@@ -498,9 +498,9 @@
     "destaques": [
       {
         "item": "catalogo-cursos-gratuitos",
-        "rotulo": "Catálogo de cursos",
-        "titulo": "{m:cursos_atuais_com_curso} cursos gratuitos atuais",
-        "texto": "Mais {m:cursos_programas_referencia} programas de referência e {m:cursos_censo_pnp_2023} ofertas do censo PNP 2023 (histórico) · {m:cursos_blocos} blocos · {m:cursos_trilhas} trilhas · catálogo de 30/09/2026",
+        "rotulo": "Treinamento",
+        "titulo": "{m:cursos_ofertas_atuais} ofertas de cursos gratuitos agora · catálogo de 30/09/2026",
+        "texto": "Cursos abertos, Rede Federal, eventos e concursos · {m:cursos_blocos} áreas · {m:cursos_trilhas} trilhas",
         "link": "Ver catálogo"
       },
       {

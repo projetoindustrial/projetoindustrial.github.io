@@ -100,6 +100,18 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
+  // ===== Busca no menu: mostra só os itens que combinam =====
+  const buscaMenu = document.querySelector('.sidebar-search input');
+  if (buscaMenu) {
+    const semAcento = (s) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
+    buscaMenu.addEventListener('input', () => {
+      const q = semAcento(buscaMenu.value);
+      document.querySelectorAll('.sidebar-nav a.nav-item').forEach((a) => {
+        a.style.display = !q || semAcento(a.textContent).includes(q) ? '' : 'none';
+      });
+    });
+  }
+
   // ===== Active nav item baseado no scroll (simples) =====
   // Pode ser expandido depois com Intersection Observer
 });

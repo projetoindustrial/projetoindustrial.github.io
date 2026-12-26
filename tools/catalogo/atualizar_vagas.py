@@ -9,10 +9,10 @@ def atualizar(s, d):
     v = d["vag"]; n = len(v)
     if n < 500 or len(d["emp"]) < 100: raise SystemExit("ERRO: dados do painel pequenos demais (%d vagas); catálogo mantido" % n)
     ult = max(str(x[6]) for x in v if x[6]); iso = "%s-%s-%s" % (ult[:4], ult[4:6], ult[6:8])
-    fora = 0   # o painel publica só Brasil (e local não informado)
+    fora = sum(x[4] == 0 for x in v); br = sum(x[4] == 2 for x in v)   # 2 Brasil, 1 local não informado, 0 fora
     a = s.index('"id": "vagas"'); b = s.index('"ds-vagas-', a); bloco = s[a:b]
     for k, val in [("total", n), ("vagas", n), ("empresas_monitoradas", len(d["emp"])), ("empresas_com_vaga", len({x[1] for x in v})),
-                   ("vagas_brasil", n - fora), ("vagas_fora_do_brasil", fora)]:
+                   ("vagas_brasil", br), ("vagas_fora_do_brasil", fora)]:
         bloco, c = re.subn(r'"%s": \d+' % k, '"%s": %d' % (k, val), bloco)
         if c != 1: raise SystemExit("ERRO: campo %s não encontrado no bloco de vagas" % k)
     bloco = re.sub(r'"last_verified": "[\d-]+"', '"last_verified": "%s"' % iso, bloco)

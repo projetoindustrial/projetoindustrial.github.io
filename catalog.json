@@ -38,16 +38,16 @@
    "purpose": "Vagas e canais de candidatura de empresas de petroquímica, química e O&G.",
    "status": "active",
    "pwa": true,
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-24",
    "valid_until": null,
    "counts": {
-    "total": 2250,
+    "total": 5783,
     "by_unit": {
-     "vagas": 2250,
-     "empresas_monitoradas": 332,
-     "empresas_com_vaga": 137,
+     "vagas": 5783,
+     "empresas_monitoradas": 368,
+     "empresas_com_vaga": 131,
      "empresas_duplicata_com_pagina": 4,
-     "vagas_brasil": 2250,
+     "vagas_brasil": 5783,
      "vagas_fora_do_brasil": 0
     }
    },
@@ -576,8 +576,8 @@
    "url": "https://projetoindustrial.github.io/vagas/",
    "license": "unknown",
    "license_url": null,
-   "retrieved_at": "2026-12-23",
-   "methodology": "Leitura de páginas oficiais das empresas; vagas com publicação até 23/12/2026.",
+   "retrieved_at": "2026-12-24",
+   "methodology": "Leitura de páginas oficiais das empresas; vagas com publicação até 24/12/2026.",
    "notes": "Nível e área são estimativas por palavras do título."
   },
   {

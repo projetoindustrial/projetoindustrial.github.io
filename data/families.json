@@ -499,8 +499,8 @@
       {
         "item": "catalogo-cursos-gratuitos",
         "rotulo": "Treinamento",
-        "titulo": "{m:cursos_ofertas_atuais} ofertas de cursos gratuitos agora · catálogo de 30/09/2026",
-        "texto": "Cursos abertos, Rede Federal, eventos e concursos · {m:cursos_blocos} áreas · {m:cursos_trilhas} trilhas",
+        "titulo": "{m:cursos_ofertas_atuais} registros no catálogo de 30/09/2026",
+        "texto": "Cursos abertos e Rede Federal · {m:cursos_blocos} áreas · {m:cursos_trilhas} trilhas",
         "link": "Ver catálogo"
       },
       {

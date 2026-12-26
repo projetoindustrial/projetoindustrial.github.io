@@ -31,7 +31,7 @@ sem apagar linha nenhuma e sem fingir auditoria que não houve.
 
 ## O que este dataset NÃO é
 
-- Não é base auditada: 178 linhas seguem com BLQ04 incompleto.
+- Não é base auditada: 163 linhas seguem com BLQ04 incompleto.
 - Não tem preço de transação: preços são pedido, índice sem método ou mínimo de leilão.
 - Não fecha nenhuma lacuna: LAC02/03/04/05/06/10 e pré-N0 seguem abertas.
 - Composição costeira é majoritariamente contagem, não massa (BLQ07).
@@ -97,3 +97,7 @@ Relatório em `RELATORIO_G10_fonte-url_2026-12-22.md`.
 ## v0.7 — sincronização A1–A9 (23/12/2026)
 25 linhas A1–A9 atualizadas a partir da base rc20 (etapa, BLQ04, condição, fonte, matriz e unidade). Demais linhas sem mudança.
 Estado: BLQ04 SIM 320, NAO 178; A_AUDITAR 382. O arquivo mantém o nome `dataset-v0.csv`.
+
+## v0.8 — sincronização A1–A9 (26/12/2026)
+21 linhas A1–A9 atualizadas a partir da base do `recipol` (lotes de 24/12). Demais linhas sem mudança.
+Estado: BLQ04 SIM 335, NAO 163; A_AUDITAR 382.

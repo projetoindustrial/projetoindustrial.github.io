@@ -109,6 +109,8 @@ def sidebar_nav_html(fam, ativo=None):
         out += [a(x["id"], x["label"], x["url"], x["icon"]) for x in g["items"]]
         out.append("</details>")
     for g in m["grupos_extras"]:
+        if g.get("familia"):
+            continue  # já entrou no grupo da família (nav_model)
         abre = " open" if ativo and ativo in [x["id"] for x in g["items"]] else ""
         out.append(f'<details class="nav-group"{abre}><summary>{E(g["label"])}</summary>')
         for x in g["items"]:

@@ -109,6 +109,14 @@ document.addEventListener('DOMContentLoaded', () => {
       document.querySelectorAll('.sidebar-nav a.nav-item').forEach((a) => {
         a.style.display = !q || semAcento(a.textContent).includes(q) ? '' : 'none';
       });
+      // grupos recolhidos: abre os que têm resultado, esconde os vazios e restaura ao limpar
+      document.querySelectorAll('.sidebar-nav details.nav-group').forEach((g) => {
+        if (g.dataset.aberto === undefined) g.dataset.aberto = g.open ? '1' : '';
+        const achou = [...g.querySelectorAll('a.nav-item')].some((a) => a.style.display !== 'none');
+        g.style.display = !q || achou ? '' : 'none';
+        g.open = q ? achou : g.dataset.aberto === '1';
+        if (!q) delete g.dataset.aberto;
+      });
     });
   }
 

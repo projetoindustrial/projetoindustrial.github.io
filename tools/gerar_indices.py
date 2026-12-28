@@ -33,6 +33,8 @@ secs=''
 for n,f in enumerate(sorted(d['familias'],key=lambda f:f['ordem'])):
     lis=''.join(f'<li><a href="{B}{i["url"]}">{e(i["nome"])}</a> <span>— {e(i.get("texto_mapa") or i["texto_qf"])}</span></li>\n' for i in d['itens'] if i['familia']==f['id'])
     secs+=f'<section><h2>{chr(65+n)}. {e(f["titulo"])}</h2><ul>\n{lis}</ul></section>\n'
+temas=[i for g in json.loads(rd('shell/nav.json'))['groups'] for i in g['items'] if i['href'].startswith('/tema.html?')]
+secs+='<section><h2>Temas de óleo e gás</h2><ul>\n'+''.join(f'<li><a href="{B.rstrip("/")}{i["href"]}">{e(i["label"])}</a></li>\n' for i in temas)+'</ul></section>\n'
 mapa=rd('mapa-dos-sites.html'); ini,fim='<!-- mapa:inicio (gerado por tools/gerar_indices.py) -->\n','<!-- mapa:fim -->'
 out['mapa-dos-sites.html']=mapa[:mapa.index(ini)+len(ini)]+secs+mapa[mapa.index(fim):]
 dif=[f for f,t in out.items() if rd(f)!=t]

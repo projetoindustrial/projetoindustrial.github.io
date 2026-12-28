@@ -3,7 +3,7 @@
 > Portal em português com ferramentas e catálogos para formação e trabalho na indústria (petroquímica, óleo e gás, processos, manutenção). Cada site tem versão em texto simples, legível sem JavaScript.
 
 ## Sites
-- [Catálogo de cursos](https://projetoindustrial.github.io/catalogo-cursos-gratuitos/llms.txt): Cursos gratuitos em 6 blocos e 62 trilhas (ofertas atuais + censo PNP 2023).
+- [Catálogo de cursos](https://projetoindustrial.github.io/catalogo-cursos-gratuitos/llms.txt): Cursos gratuitos em 6 áreas e 62 trilhas (ofertas atuais + censo PNP 2023).
 - [Portal Rede Federal](https://projetoindustrial.github.io/portal-rede-federal/llms.txt): Cursos e matrículas das instituições da Rede Federal EPCT (catálogo 2026 + censo PNP 2023).
 - [Eventos industriais](https://projetoindustrial.github.io/eventos-industriais/llms.txt): Agenda e fontes de palestras, webinars e treinamentos para a indústria brasileira.
 - [IndústriaEDU](https://projetoindustrial.github.io/industriaedu/llms.txt): Trilhas de carreira, perfis técnicos CNCT, empresas e normas para a indústria brasileira.

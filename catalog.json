@@ -185,7 +185,7 @@
    "url": "https://projetoindustrial.github.io/catalogo-cursos-gratuitos/",
    "fallback_url": "https://projetoindustrial.github.io/catalogo-cursos-gratuitos/trilhas/",
    "items_url": "https://projetoindustrial.github.io/catalogo-cursos-gratuitos/dados/cursos.jsonl",
-   "purpose": "Cursos gratuitos em 6 blocos e 62 trilhas (ofertas atuais + censo PNP 2023).",
+   "purpose": "Cursos gratuitos em 6 áreas e 62 trilhas (ofertas atuais + censo PNP 2023).",
    "status": "active",
    "pwa": false,
    "last_verified": null,
@@ -643,7 +643,7 @@
    "license": "unknown",
    "license_url": null,
    "retrieved_at": null,
-   "methodology": "4.824 ofertas atuais em 6 blocos.",
+   "methodology": "4.824 ofertas atuais em 6 áreas.",
    "notes": null
   },
   {

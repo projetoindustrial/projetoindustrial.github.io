@@ -90,3 +90,9 @@ html.pi-mode-fab .pi-fab{display:inline-flex}
 .pi-search-in:focus-visible{outline:2px solid var(--pi-ac);outline-offset:2px}
 
 .pi-mapa{max-width:960px;margin:24px auto 0;padding:12px 16px 24px;font-size:.85rem;text-align:center;opacity:.85}.pi-mapa a{display:inline-block;padding:4px 2px;min-height:24px;box-sizing:border-box}
+
+.pi-mapa p{margin:0 0 4px}.pi-mapa a{text-decoration:underline;color:inherit}
+.pi-crumb{grid-column:1/-1;font-size:.82rem;line-height:1.5;margin:0 0 8px;padding:4px 12px;overflow-wrap:anywhere}
+.pi-crumb a{text-decoration:underline;color:inherit}
+@media print{.pi-crumb{display:none}}
+.pi-crumb{display:block!important;position:static!important;background:none!important;text-align:left!important}.pi-crumb a{display:inline!important;min-height:0!important;padding:0!important;margin:0!important;border:0!important}.pi-crumb span{display:inline!important;padding:0!important;margin:0!important}

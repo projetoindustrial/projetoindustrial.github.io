@@ -132,16 +132,51 @@
       });
       document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && root.classList.contains('pi-open')) setOpen(false); });
 
-      /* Rodapé com o mapa dos sites (só no modo full e se a página ainda não tiver um) */
-      if (mode === 'full' && document.body && !document.querySelector('.pi-mapa')) {
-        var ft = document.createElement('nav');
-        ft.className = 'pi-mapa'; ft.setAttribute('aria-label', 'Mapa dos sites');
-        ft.innerHTML = '<a href="/mapa-dos-sites.html">Mapa dos sites</a> · <a href="/">Projeto Industrial</a>';
-        document.body.appendChild(ft);
-      }
+      addCrumb(nav);
+      addFooter();
       html.classList.add('pi-mode-' + mode);
       if (mode === 'full') html.classList.add('pi-full');
       html.classList.add('pi-ready');
+    }
+
+    /* Aplicativos de tela cheia: sem trilha, para não mexer no layout. */
+    var APPS = ['editor-fluxograma', 'vagas', 'caderno'];
+
+    /* Trilha "Projeto Industrial / Família / Página", tirada do nav.json.
+       Opcional no <script>: data-pi-crumb="none" e data-pi-footer="none". */
+    function addCrumb(nav) {
+      if (el.getAttribute('data-pi-crumb') === 'none' || document.querySelector('.pi-crumb, .page-breadcrumb')) return;
+      var fam = '', page = '';
+      (nav.groups || []).forEach(function (g) {
+        g.items.forEach(function (it) { if (!page && isActive(it)) { fam = g.label; page = it.label; } });
+      });
+      var main = document.querySelector('main, [role="main"]');
+      if (!page || !main || APPS.indexOf(activeId) > -1) return;
+      var c = document.createElement('nav');
+      c.className = 'pi-crumb'; c.setAttribute('aria-label', 'Trilha de navegação');
+      c.innerHTML = '<a href="/">Projeto Industrial</a> / ' + esc(fam) + ' / <span aria-current="page">' +
+        esc(page === 'Visão geral' ? fam : page) + '</span>';
+      /* Se o título está fora e antes do <main>, a trilha vai acima do título. */
+      var h1 = document.querySelector('h1');
+      if (h1 && !main.contains(h1) && (h1.compareDocumentPosition(main) & 4)) {
+        var alvo = h1;
+        while (alvo.parentNode !== document.body && /flex|grid/.test(getComputedStyle(alvo.parentNode).display)) alvo = alvo.parentNode;
+        alvo.parentNode.insertBefore(c, alvo);
+      } else main.insertBefore(c, main.firstChild);
+    }
+
+    /* Rodapé comum. Não entra em aplicativos de tela cheia (página sem rolagem). */
+    function addFooter() {
+      if (el.getAttribute('data-pi-footer') === 'none' || activeId === 'editor-fluxograma' || activeId === 'vagas' || document.querySelector('.pi-mapa')) return;
+      var bs = getComputedStyle(document.body);
+      if (bs.overflowY === 'hidden' || getComputedStyle(html).overflowY === 'hidden') return;
+      if (/flex|grid/.test(bs.display) && !(bs.display.indexOf('flex') > -1 && bs.flexDirection === 'column')) return;
+      var ft = document.createElement('nav');
+      ft.className = 'pi-mapa'; ft.setAttribute('aria-label', 'Rodapé do Projeto Industrial');
+      ft.innerHTML = '<p>© ' + new Date().getFullYear() + ' Projeto Industrial. Projetos independentes, sem vínculo com as empresas citadas.</p>' +
+        '<a href="/qual-ferramenta.html">Qual ferramenta usar</a> · <a href="/dados-abertos/">Dados abertos</a> · ' +
+        '<a href="/privacidade.html">Privacidade</a> · <a href="https://github.com/projetoindustrial">GitHub</a>';
+      document.body.appendChild(ft);
     }
 
     function start(nav) {

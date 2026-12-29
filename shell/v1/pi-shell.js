@@ -25,6 +25,12 @@
     var navUrl = new URL('nav.json', base).href;
     var html = document.documentElement;
 
+    /* Assuntos que levam a uma ferramenta mesmo sem estarem no nome. */
+    var PALAVRAS = { 'bancada-rolamentos': 'rolamento vibracao', 'playbooks': 'rolamento bomba compressor valvula', 'playbooks-de-ativo': 'rolamento bomba compressor valvula',
+      'caderno': 'calculo perda de carga hidraulica', 'catalogo-cursos-gratuitos': 'curso', 'portal-rede-federal': 'curso instituto', 'industriaedu': 'curso',
+      'vagas': 'emprego', 'id-polimero': 'ftir plastico' };
+    function semAcento(t) { return t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase(); }
+
     var FALLBACK = { logo: { title: 'PROJETO', sub: 'INDUSTRIAL', href: '/' },
       items: [{ id: 'index', label: 'Início', href: '/', icon: '<path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>' }], groups: [] };
 
@@ -56,7 +62,7 @@
         '<path d="M11 22V10h6a4 4 0 0 1 0 8h-3" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>' +
         '<span>' + esc(nav.logo.title) + '<em>' + esc(nav.logo.sub) + '</em></span></a>';
       function link(it) {
-        return '<a class="pi-item' + (isActive(it) ? ' pi-active' : '') + '" href="' + esc(it.href) + '"' +
+        return '<a class="pi-item' + (isActive(it) ? ' pi-active' : '') + '" data-id="' + esc(it.id) + '" href="' + esc(it.href) + '"' +
           (isActive(it) ? ' aria-current="page"' : '') + '>' + svg(it.icon, 18) + esc(it.label) + '</a>';
       }
       var items = nav.items.map(link).join('');
@@ -72,15 +78,18 @@
       root.id = 'pi-root'; root.className = 'pi-root';
       root.innerHTML =
         '<div class="pi-bar">' +
-          '<button class="pi-btn" type="button" data-pi="open" aria-label="Abrir menu" aria-expanded="false">' + menuIcon + '</button>' +
-          logo + '<span class="pi-spacer"></span>' +
+          logo + '<nav class="pi-fams" aria-label="Famílias">' + (nav.groups || []).map(function (g) {
+            return '<a href="' + esc(g.items[0].href) + '"' + (g.items.some(isActive) ? ' aria-current="true"' : '') + '>' + esc(g.label) + '</a>';
+          }).join('') + '</nav><span class="pi-spacer"></span>' +
           (themeBtn ? '<button class="pi-btn" type="button" data-pi="theme" aria-label="Alternar tema claro/escuro">' + themeIcon + '</button>' : '') +
+          '<button class="pi-btn" type="button" data-pi="search" aria-label="Buscar no portal">' + svg('<circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/>', 20) + '</button>' +
+          '<button class="pi-btn" type="button" data-pi="open" aria-label="Abrir menu" aria-expanded="false">' + menuIcon + '</button>' +
         '</div>' +
         (mode === 'fab' ? '<button class="pi-btn pi-fab" type="button" data-pos="' + esc(pos) + '" data-pi="open" aria-label="Abrir menu do Projeto Industrial" aria-expanded="false">' + menuIcon + '</button>' : '') +
         '<div class="pi-overlay" data-pi="close"></div>' +
         '<aside class="pi-drawer" aria-label="Menu do Projeto Industrial">' +
           '<div class="pi-dhead">' + logo + '<button class="pi-btn" type="button" data-pi="close" aria-label="Fechar menu">' + closeIcon + '</button></div>' +
-          '<div class="pi-search"><input class="pi-search-in" type="search" placeholder="Buscar no menu" aria-label="Buscar no menu" autocomplete="off"></div>' +
+          '<div class="pi-search"><input class="pi-search-in" type="search" placeholder="Buscar ferramenta ou assunto" aria-label="Buscar ferramenta ou assunto" autocomplete="off"><p class="pi-vazio" role="status" hidden>Nada encontrado. Tente outra palavra.</p></div>' +
           '<nav class="pi-nav">' + items + groups + '</nav>' +
           (themeBtn ? '<div class="pi-dfoot"><span class="pi-theme-lbl">Tema claro/escuro</span><button class="pi-btn" type="button" data-pi="theme" aria-label="Alternar tema claro/escuro">' + themeIcon + '</button></div>' : '') +
         '</aside>';
@@ -105,6 +114,7 @@
         if (!t) return;
         var a = t.getAttribute('data-pi');
         if (a === 'open') setOpen(true);
+        else if (a === 'search') { setOpen(true); var si = root.querySelector('.pi-search-in'); setTimeout(function () { si.focus(); }, 60); }
         else if (a === 'close') setOpen(false);
         else if (a === 'theme') {
           var next = resolveScheme() === 'light' ? 'dark' : 'light';
@@ -120,9 +130,15 @@
         for (var i = 0; i < links.length; i++) if (links[i].style.display !== 'none' && links[i].href) { window.location.href = links[i].href; return; }
       });
       if (sIn) sIn.addEventListener('input', function () {
-        var q = sIn.value.trim().toLowerCase();
+        var q = semAcento(sIn.value.trim());
+        var achou = 0;
         var links = root.querySelectorAll('.pi-nav .pi-item');
-        for (var i = 0; i < links.length; i++) links[i].style.display = (!q || links[i].textContent.toLowerCase().indexOf(q) > -1) ? '' : 'none';
+        for (var i = 0; i < links.length; i++) {
+          var alvo = semAcento(links[i].textContent + ' ' + (PALAVRAS[links[i].getAttribute('data-id')] || ''));
+          var ok = !q || alvo.indexOf(q) > -1;
+          links[i].style.display = ok ? '' : 'none'; if (ok) achou++;
+        }
+        root.querySelector('.pi-vazio').hidden = achou > 0;
         var gs = root.querySelectorAll('.pi-nav .pi-group');
         for (var g = 0; g < gs.length; g++) {
           var any = gs[g].querySelector('.pi-item:not([style*="none"])');

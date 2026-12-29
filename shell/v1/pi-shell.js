@@ -89,7 +89,7 @@
         '<div class="pi-overlay" data-pi="close"></div>' +
         '<aside class="pi-drawer" aria-label="Menu do Projeto Industrial">' +
           '<div class="pi-dhead">' + logo + '<button class="pi-btn" type="button" data-pi="close" aria-label="Fechar menu">' + closeIcon + '</button></div>' +
-          '<div class="pi-search"><input class="pi-search-in" type="search" placeholder="Buscar ferramenta ou assunto" aria-label="Buscar ferramenta ou assunto" autocomplete="off"><p class="pi-vazio" role="status" hidden>Nada encontrado. Tente outra palavra.</p></div>' +
+          '<div class="pi-search"><input class="pi-search-in" type="search" placeholder="Buscar ferramenta" aria-label="Buscar ferramenta ou assunto" autocomplete="off"><p class="pi-vazio" role="status" hidden>Nada encontrado. Tente outra palavra.</p></div>' +
           '<nav class="pi-nav">' + items + groups + '</nav>' +
           (themeBtn ? '<div class="pi-dfoot"><span class="pi-theme-lbl">Tema claro/escuro</span><button class="pi-btn" type="button" data-pi="theme" aria-label="Alternar tema claro/escuro">' + themeIcon + '</button></div>' : '') +
         '</aside>';

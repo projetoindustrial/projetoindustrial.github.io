@@ -789,3 +789,4 @@ img {
 /* Correção mobile (nov/2026, Home 360 px): o campo de busca do cabeçalho tinha largura mínima própria e empurrava a página 30 px (70 px em 320 px). */
 .search-bar{min-width:0}
 .search-bar input{min-width:0;width:100%}
+.footer-links{flex-wrap:wrap;justify-content:center;min-width:0;max-width:100%}

@@ -96,3 +96,11 @@ html.pi-mode-fab .pi-fab{display:inline-flex}
 .pi-crumb a{text-decoration:underline;color:inherit}
 @media print{.pi-crumb{display:none}}
 .pi-crumb{display:block!important;position:static!important;background:none!important;text-align:left!important}.pi-crumb a{display:inline!important;min-height:0!important;padding:0!important;margin:0!important;border:0!important}.pi-crumb span{display:inline!important;padding:0!important;margin:0!important}
+
+/* Cabeçalho: logo, famílias (telas largas), busca e menu. */
+.pi-fams{display:none;gap:4px;overflow:hidden;white-space:nowrap}.pi-fams a{padding:8px 10px;border-radius:8px;font-size:.85rem;color:var(--pi-tx2)}.pi-fams a:hover,.pi-fams a[aria-current]{background:var(--pi-soft);color:var(--pi-ac)}
+.pi-bar .pi-btn{width:44px;height:44px;flex-shrink:0}
+.pi-vazio{margin:8px 2px 0;color:var(--pi-tx2);font-size:.85rem}
+@media (min-width:1100px){html.pi-mode-bar .pi-fams{display:flex}}
+@media (max-width:1099.98px){.pi-drawer{left:auto;right:0;transform:translateX(102%);border-right:0;border-left:1px solid var(--pi-bd)}}
+.pi-dhead{padding-left:10px;padding-right:8px}.pi-dhead .pi-logo{font-size:.82rem;min-width:0}.pi-dhead .pi-btn{flex-shrink:0}

@@ -104,3 +104,5 @@ html.pi-mode-fab .pi-fab{display:inline-flex}
 @media (min-width:1100px){html.pi-mode-bar .pi-fams{display:flex}}
 @media (max-width:1099.98px){.pi-drawer{left:auto;right:0;transform:translateX(102%);border-right:0;border-left:1px solid var(--pi-bd)}}
 .pi-dhead{padding-left:10px;padding-right:8px}.pi-dhead .pi-logo{font-size:.82rem;min-width:0}.pi-dhead .pi-btn{flex-shrink:0}
+/* Menu lateral fixo não anima ao carregar. */
+@media (min-width:1100px){html.pi-full .pi-drawer{transition:none}}

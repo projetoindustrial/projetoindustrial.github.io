@@ -106,3 +106,6 @@ html.pi-mode-fab .pi-fab{display:inline-flex}
 .pi-dhead{padding-left:10px;padding-right:8px}.pi-dhead .pi-logo{font-size:.82rem;min-width:0}.pi-dhead .pi-btn{flex-shrink:0}
 /* Menu lateral fixo não anima ao carregar. */
 @media (min-width:1100px){html.pi-full .pi-drawer{transition:none}}
+
+.pi-skip{position:absolute;left:-9999px;top:0;z-index:100000;padding:10px 14px;background:#fff;color:#0b3d91;border:2px solid #0b3d91;border-radius:6px;font:600 14px/1.2 system-ui,sans-serif}
+.pi-skip:focus{left:8px;top:8px}

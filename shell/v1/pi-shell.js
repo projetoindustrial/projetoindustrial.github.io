@@ -148,6 +148,7 @@
       });
       document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && root.classList.contains('pi-open')) setOpen(false); });
 
+      addSkip();
       addCrumb(nav);
       addFooter();
       html.classList.add('pi-mode-' + mode);
@@ -160,6 +161,24 @@
 
     /* Trilha "Projeto Industrial / Família / Página", tirada do nav.json.
        Opcional no <script>: data-pi-crumb="none" e data-pi-footer="none". */
+    /* Link "Pular para o conteúdo" como primeiro item focável, quando a página não tem um.
+       O alvo é procurado na hora do clique, porque aplicativos trocam o <main> ao carregar. */
+    function addSkip() {
+      if (activeId === 'vagas' || activeId === 'editor-fluxograma') return;
+      var ja = [].some.call(document.querySelectorAll('a[href^="#"]'), function (a) { return /pular/i.test(a.textContent); });
+      function alvo() { return document.getElementById('root') || document.querySelector('main, [role="main"]'); }
+      if (ja || !alvo()) return;
+      var s = document.createElement('a');
+      s.className = 'pi-skip'; s.textContent = 'Pular para o conteúdo';
+      if (!alvo().id) alvo().id = 'conteudo';
+      s.href = '#' + alvo().id;
+      s.addEventListener('click', function (ev) {
+        ev.preventDefault();
+        var t = alvo(); t.setAttribute('tabindex', '-1'); t.focus(); t.scrollIntoView();
+      });
+      document.body.insertBefore(s, document.body.firstChild);
+    }
+
     function addCrumb(nav) {
       if (el.getAttribute('data-pi-crumb') === 'none' || document.querySelector('.pi-crumb, .page-breadcrumb')) return;
       var fam = '', page = '';
@@ -167,14 +186,17 @@
         g.items.forEach(function (it) { if (!page && isActive(it)) { fam = g.label; page = it.label; } });
       });
       var main = document.querySelector('main, [role="main"]');
-      if (!page || !main || APPS.indexOf(activeId) > -1) return;
+      var root = document.getElementById('root');
+      if (!page || !(main || root) || APPS.indexOf(activeId) > -1) return;
       var c = document.createElement('nav');
       c.className = 'pi-crumb'; c.setAttribute('aria-label', 'Trilha de navegação');
       c.innerHTML = '<a href="/">Projeto Industrial</a> / ' + esc(fam) + ' / <span aria-current="page">' +
         esc(page === 'Visão geral' ? fam : page) + '</span>';
       /* Se o título está fora e antes do <main>, a trilha vai acima do título. */
       var h1 = document.querySelector('h1');
-      if (h1 && !main.contains(h1) && (h1.compareDocumentPosition(main) & 4)) {
+      /* Aplicativo que redesenha a própria área: a trilha fica fora dela. */
+      if (root && (!main || root.contains(main))) root.parentNode.insertBefore(c, root);
+      else if (h1 && !main.contains(h1) && (h1.compareDocumentPosition(main) & 4)) {
         var alvo = h1;
         while (alvo.parentNode !== document.body && /flex|grid/.test(getComputedStyle(alvo.parentNode).display)) alvo = alvo.parentNode;
         alvo.parentNode.insertBefore(c, alvo);

@@ -50,7 +50,8 @@
           },
           "descricao": {
             "type": "string"
-          }
+          },
+          "links": {"type": "array", "items": {"type": "object", "required": ["tarefa", "rotulo", "texto", "url"], "additionalProperties": false, "properties": {"tarefa": {"type": "string"}, "rotulo": {"type": "string"}, "texto": {"type": "string"}, "url": {"type": "string"}}}}
         },
         "additionalProperties": false
       }

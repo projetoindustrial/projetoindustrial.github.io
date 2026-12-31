@@ -31,7 +31,10 @@
       "id": "oleo-gas-offshore",
       "ordem": 5,
       "titulo": "Óleo & Gás Offshore",
-      "descricao": "Recursos, carreiras e bolsas em petróleo, gás e offshore."
+      "descricao": "Recursos, carreiras e bolsas em petróleo, gás e offshore.",
+      "links": [
+        {"tarefa": "emprego", "rotulo": "Vagas offshore", "texto": "Painel de Vagas já filtrado por Offshore / O&G.", "url": "vagas/#s:aba=vagas&sg=Offshore+%2F+O%26G"}
+      ]
     }
   ],
   "tarefas": [

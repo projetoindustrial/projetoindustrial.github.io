@@ -298,10 +298,12 @@ def build(root):
         secs = []
         for t in tarefas:
             g = sorted((i for i in its if t["id"] in i["tarefas"]), key=lambda i: i.get("ordem_qf", 99))
-            if not g:
+            extras = [x for x in f.get("links", []) if x["tarefa"] == t["id"]]
+            if not g and not extras:
                 continue
             nota = f'<p class="qf-nota">{E(fill(t["nota"], met))}</p>' if t.get("nota") else ""
             secs.append(f'<section class="qf-sec" id="{t["id"]}"><h2>{E(t["titulo"])}</h2><ul class="qf-lista">'
+                        + "".join(f'<li><a href="{E(x["url"])}">{E(x["rotulo"])}</a><span>{E(x["texto"])}</span></li>' for x in extras)
                         + "".join(li_item(i) for i in g) + f"</ul>{nota}</section>")
         outras = "".join(f'<li><a href="familias/{o["id"]}/">{E(o["titulo"])}</a><span>{E(o["descricao"])}</span></li>'
                          for o in familias if o["id"] != f["id"])

@@ -83,6 +83,7 @@
       "nome": "Catálogo de cursos",
       "url": "catalogo-cursos-gratuitos/",
       "familia": "vagas-educacao",
+      "relacionados": [{"para": "Para seguir uma trilha de carreira", "id": "industriaedu"}, {"para": "Para comparar instituições", "id": "portal-rede-federal"}],
       "tarefas": [
         "curso"
       ],
@@ -99,6 +100,7 @@
       "nome": "Portal Rede Federal",
       "url": "portal-rede-federal/",
       "familia": "vagas-educacao",
+      "relacionados": [{"para": "Para buscar cursos por área", "id": "catalogo-cursos-gratuitos"}, {"para": "Para seguir uma trilha", "id": "industriaedu"}],
       "tarefas": [
         "curso"
       ],
@@ -131,6 +133,7 @@
       "nome": "IndústriaEDU",
       "url": "industriaedu/",
       "familia": "vagas-educacao",
+      "relacionados": [{"para": "Para encontrar cursos gratuitos", "id": "catalogo-cursos-gratuitos"}, {"para": "Para estudar para concurso", "id": "simulados"}],
       "tarefas": [
         "emprego"
       ],

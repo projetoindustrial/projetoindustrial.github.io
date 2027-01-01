@@ -261,5 +261,43 @@
     }
    ]
   }
- ]
+ ],
+ "relacionados": {
+  "catalogo-cursos-gratuitos": [
+   {
+    "para": "Para seguir uma trilha de carreira",
+    "label": "IndústriaEDU",
+    "href": "/industriaedu/"
+   },
+   {
+    "para": "Para comparar instituições",
+    "label": "Portal Rede Federal",
+    "href": "/portal-rede-federal/"
+   }
+  ],
+  "portal-rede-federal": [
+   {
+    "para": "Para buscar cursos por área",
+    "label": "Catálogo de cursos",
+    "href": "/catalogo-cursos-gratuitos/"
+   },
+   {
+    "para": "Para seguir uma trilha",
+    "label": "IndústriaEDU",
+    "href": "/industriaedu/"
+   }
+  ],
+  "industriaedu": [
+   {
+    "para": "Para encontrar cursos gratuitos",
+    "label": "Catálogo de cursos",
+    "href": "/catalogo-cursos-gratuitos/"
+   },
+   {
+    "para": "Para estudar para concurso",
+    "label": "Central de Estudos",
+    "href": "/simulados/"
+   }
+  ]
+ }
 }

@@ -148,7 +148,8 @@
           },
           "icone": {
             "type": "string"
-          }
+          },
+          "relacionados": {"type": "array", "items": {"type": "object", "required": ["para", "id"], "additionalProperties": false, "properties": {"para": {"type": "string"}, "id": {"type": "string"}}}}
         },
         "additionalProperties": false
       }

@@ -109,3 +109,6 @@ html.pi-mode-fab .pi-fab{display:inline-flex}
 
 .pi-skip{position:absolute;left:-9999px;top:0;z-index:100000;padding:10px 14px;background:#fff;color:#0b3d91;border:2px solid #0b3d91;border-radius:6px;font:600 14px/1.2 system-ui,sans-serif}
 .pi-skip:focus{left:8px;top:8px}
+
+.pi-rel{max-width:720px;margin:24px auto;padding:0 16px;font-size:.9rem;line-height:1.6}
+.pi-rel ul{margin:6px 0 0;padding-left:18px}

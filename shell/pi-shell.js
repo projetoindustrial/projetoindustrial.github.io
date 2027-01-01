@@ -150,6 +150,7 @@
 
       addSkip();
       addCrumb(nav);
+      addRelated(nav);
       addFooter();
       html.classList.add('pi-mode-' + mode);
       if (mode === 'full') html.classList.add('pi-full');
@@ -204,6 +205,24 @@
     }
 
     /* Rodapé comum. Não entra em aplicativos de tela cheia (página sem rolagem). */
+    /* Bloco "Relacionados", vindo do nav.json (fonte: data/families.json). */
+    function addRelated(nav) {
+      var lista = nav.relacionados && nav.relacionados[activeId];
+      var root = document.getElementById('root'), main = document.querySelector('main, [role="main"]');
+      var depois = root && (!main || root.contains(main)) ? root : main;
+      if (!lista || !depois || document.querySelector('.pi-rel')) return;
+      var n = document.createElement('nav');
+      n.className = 'pi-rel'; n.setAttribute('aria-label', 'Relacionados');
+      var t = document.createElement('strong'); t.textContent = 'Relacionados'; n.appendChild(t);
+      var ul = document.createElement('ul');
+      lista.forEach(function (r) {
+        var li = document.createElement('li'), a = document.createElement('a');
+        a.href = r.href; a.textContent = r.label;
+        li.appendChild(document.createTextNode(r.para + ' → ')); li.appendChild(a); ul.appendChild(li);
+      });
+      n.appendChild(ul); depois.parentNode.insertBefore(n, depois.nextSibling);
+    }
+
     function addFooter() {
       if (el.getAttribute('data-pi-footer') === 'none' || activeId === 'editor-fluxograma' || activeId === 'vagas' || document.querySelector('.pi-mapa')) return;
       var bs = getComputedStyle(document.body);

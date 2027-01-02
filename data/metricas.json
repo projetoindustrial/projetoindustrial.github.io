@@ -4,11 +4,11 @@
   "metricas": [
     {
       "id": "cursos_ofertas_atuais",
-      "valor": 7888,
+      "valor": 8618,
       "unidade": "registros",
-      "escopo": "registros atuais no catálogo: 4.654 cursos/módulos com curso específico, 3.219 programas de referência e 15 alternativas de idioma",
-      "data": "2026-09-30",
-      "fonte": "projetoindustrial/catalogo-cursos-gratuitos dados/cursos.csv (catálogo de 30/09/2026; contado em 23/12/2026)",
+      "escopo": "registros atuais no catálogo: 5.385 cursos/módulos com curso específico, 3.218 programas de referência e 15 alternativas de idioma",
+      "data": "2027-01-02",
+      "fonte": "projetoindustrial/catalogo-cursos-gratuitos dados/cursos.csv (catálogo de 02/01/2027; contado em 02/01/2027)",
       "exibir_em": [
         "home",
         "qual-ferramenta"
@@ -28,11 +28,11 @@
     },
     {
       "id": "cursos_atuais_com_curso",
-      "valor": 4654,
+      "valor": 5385,
       "unidade": "cursos",
       "escopo": "cursos e módulos atuais com curso específico (papel módulo), sem os programas de referência",
-      "data": "2026-09-30",
-      "fonte": "projetoindustrial/catalogo-cursos-gratuitos dados/cursos.csv (catálogo de 30/09/2026; contado em 23/12/2026)",
+      "data": "2027-01-02",
+      "fonte": "projetoindustrial/catalogo-cursos-gratuitos dados/cursos.csv (catálogo de 02/01/2027; contado em 02/01/2027)",
       "exibir_em": [
         "home",
         "qual-ferramenta"
@@ -40,11 +40,11 @@
     },
     {
       "id": "cursos_programas_referencia",
-      "valor": 3219,
+      "valor": 3218,
       "unidade": "programas",
       "escopo": "programas e referências atuais sem curso específico (papel referência)",
-      "data": "2026-09-30",
-      "fonte": "projetoindustrial/catalogo-cursos-gratuitos dados/cursos.csv (catálogo de 30/09/2026; contado em 23/12/2026)",
+      "data": "2027-01-02",
+      "fonte": "projetoindustrial/catalogo-cursos-gratuitos dados/cursos.csv (catálogo de 02/01/2027; contado em 02/01/2027)",
       "exibir_em": [
         "home",
         "qual-ferramenta"
@@ -63,11 +63,11 @@
     },
     {
       "id": "cursos_registros_publicados",
-      "valor": 16475,
+      "valor": 17205,
       "unidade": "registros",
       "escopo": "contagem técnica de linhas do cursos.csv (atuais + censo PNP 2023); não é número de cursos",
-      "data": "2026-09-30",
-      "fonte": "projetoindustrial/catalogo-cursos-gratuitos dados/cursos.csv (catálogo de 30/09/2026; contado em 23/12/2026)",
+      "data": "2027-01-02",
+      "fonte": "projetoindustrial/catalogo-cursos-gratuitos dados/cursos.csv (catálogo de 02/01/2027; contado em 02/01/2027)",
       "soma_de": [
         "cursos_ofertas_atuais",
         "cursos_censo_pnp_2023"
@@ -81,7 +81,7 @@
       "valor": 16504,
       "unidade": "registros",
       "escopo": "tabela cat_cursos do D1 fato-portal-db-v2 (vitrine v19c, usada pelo IndústriaEDU e pelo painel de vagas); inclui o mesmo censo de 8.587",
-      "data": "2026-09-30",
+      "data": "2027-01-02",
       "fonte": "painel-vagas-scripts integracao/INTEGRACAO_PORTAL.md; industriaedu portal/views/ViewCatalogoCursos.jsx",
       "composicao": {
         "ok": 5096,

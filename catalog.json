@@ -191,18 +191,18 @@
    "last_verified": null,
    "valid_until": null,
    "counts": {
-    "total": 16475,
+    "total": 17205,
     "historical": 8587,
     "by_unit": {
-     "atuais": 7888,
+     "atuais": 8618,
      "historico_pnp_2023": 8587,
      "trilhas": 62,
      "Saúde": 279,
-     "Empreendedorismo e Gestão": 870,
+     "Empreendedorismo e Gestão": 916,
      "Governo e Administração Pública": 1026,
-     "Educação Superior e Extensão": 1417,
-     "Educação Profissional e Tecnológica": 10029,
-     "Treinamento Corporativo e Setorial": 2854
+     "Educação Superior e Extensão": 1720,
+     "Educação Profissional e Tecnológica": 10267,
+     "Treinamento Corporativo e Setorial": 2997
     }
    },
    "datasets": [

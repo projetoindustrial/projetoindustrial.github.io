@@ -87,7 +87,7 @@
       "tarefas": [
         "curso"
       ],
-      "descricao_repo": "Catálogo de cursos gratuitos e abertos: cerca de 4,7 mil cursos atuais com curso específico (mais programas de referência), em 6 áreas e 62 trilhas, com busca. Fonte: cursos.csv (catálogo de 30/09/2026).",
+      "descricao_repo": "Catálogo de cursos gratuitos e abertos: cerca de 4,7 mil cursos atuais com curso específico (mais programas de referência), em 6 áreas e 62 trilhas, com busca. Fonte: cursos.csv (catálogo de 02/01/2027).",
       "rotulo_qf": "Catálogo de cursos gratuitos",
       "texto_qf": "Cursos gratuitos em 6 áreas e 62 trilhas (ofertas atuais + censo PNP 2023).",
       "ordem_qf": 1,
@@ -504,7 +504,7 @@
       {
         "item": "catalogo-cursos-gratuitos",
         "rotulo": "Treinamento",
-        "titulo": "{m:cursos_ofertas_atuais} registros no catálogo de 30/09/2026",
+        "titulo": "{m:cursos_ofertas_atuais} registros no catálogo de 02/01/2027",
         "texto": "Cursos abertos e Rede Federal · {m:cursos_blocos} áreas · {m:cursos_trilhas} trilhas",
         "link": "Ver catálogo"
       },
